@@ -114,7 +114,7 @@ lead: {
   },
   keywords: [
     { words: ["launch", "merch", "my own store", "store setup", "build my business", "website for my business"], go: "launch" },
-    { words: ["cost", "price", "charge", "expensive", "fee"], go: "cost" },
+    { words: ["cost", "price", "charge", "expensive", " fee ", "fees", "payroll", "sales tax"], go: "cost" },
     { words: ["tax", "cpa", "1099", "file"], go: "taxes" },
     { words: ["free", "review"], go: "freereview" },
     { words: ["behind", "catch up", "messy", "backlog"], go: "behind" },
@@ -308,6 +308,14 @@ store: {
     shipping: {
       say: "We don't ship anything ourselves — the retailer ships it. Free-shipping notes and their conditions are printed on each card."
     },
+    returns: {
+      say: "For finds bought at a retailer, returns and refunds go through that retailer — check the policy on the retailer's product page. For our own digital products on Ko-fi: if a file arrives broken or it's the wrong item, we fix it or refund you.",
+      buttons: [{ label: "Our own products", go: "products" }]
+    },
+    travel: {
+      say: "Travel — trip gear, bags and on-the-road finds:",
+      links: [{ label: "Travel Finds", href: "/travel-finds/" }]
+    },
     buy: {
       say: "We don't push anyone to buy through our links — the page shows what we verified (the price we checked, the retailer, and the date) so you can judge for yourself. Here's where to look:",
       buttons: [{ label: "See everything", go: "everything" }]
@@ -324,23 +332,29 @@ store: {
   keywords: [
     { words: ["pet portrait", "portrait", "doll", "santa", "bedtime story"], go: "portraits" },
     { words: ["sleep club", "sleep", "podcast feed", "membership"], go: "sleepclub" },
-    { words: ["workbook", "ko-fi", "kofi", "your products", "digital product", "templates pack", "landlord"], go: "products" },
+    { words: ["workbook", "ko-fi", "kofi", "your products", "own products", "digital product", "templates pack", "landlord"], go: "products" },
     { words: ["launch", "my business", "store setup", "merch store", "sell my logo"], go: "launch" },
     { words: ["merch", "hats", "beanie", "shirt", "hoodie", "mug", "t-shirt", "tshirt", "tee", "tees", "cap", "caps", "sweatshirt", "apparel", "clothing"], go: "merch" },
-    { words: ["farm", "horse", "livestock", "saddle", "feed store", "chicken"], go: "farm" },
+    { words: ["farm", "horse", "livestock", "saddle", "feed store", "chicken", "tractor"], go: "farm" },
     { words: ["shelter", "homeless", "sober", "recovery", "crisis", "988"], go: "resources" },
     { words: ["referral", "refer a", "referrals"], go: "referrals" },
     { words: ["newsletter", "email list", "sign up", "deals by email", "alerts"], go: "dealsemail" },
+    { words: ["bookkeeping cost", "bookkeeping price", "cleanup cost", "cleanup price", "how much is bookkeeping", "how much does bookkeeping", "bookkeeping fees"], go: "bk" },
+    { words: ["tax prep", "tax return", "do my taxes"], go: "more" },
+    { words: ["refund", "return", "money back", "exchange"], go: "returns" },
     { words: ["price", "cost", "how much", "expensive", "cheap"], go: "price" },
     { words: ["ship", "deliver"], go: "shipping" },
     { words: ["gift", "christmas", "present", "holiday"], go: "gifts" },
-    { words: ["tool", "drill", "safety"], go: "tools" },
+    { words: ["tool", "drill", "safety", "snow", "winter"], go: "tools" },
     { words: ["tv", "television", "gaming", "game", "electronics", "xbox", "playstation"], go: "tech" },
-    { words: ["toy", "kid", "baby", "pet", "dog", "cat"], go: "kids" },
-    { words: ["kitchen", "furniture", "appliance", "fridge", "washer"], go: "home" },
+    { words: ["travel", "vacation", "luggage", "suitcase"], go: "travel" },
+    { words: ["carpet", "vacuum"], go: "home" },
+    { words: ["located", "location", "address", "where are you"], go: "about" },
+    { words: ["toy", "kid", "baby", "pet", "dog", "cat", "lego"], go: "kids" },
+    { words: ["kitchen", "furniture", "appliance", "fridge", "washer", "coffee"], go: "home" },
     { words: ["bookkeep", "books", "accounting"], go: "bk" },
     { words: ["buy", "deal", "worth"], go: "buy" },
-    { words: ["human", "person", "call", "phone", "contact", "email", "talk"], go: "contact" },
+    { words: ["human", "person", "call", "phone", "contact", "email", "talk", "hours"], go: "contact" },
     { words: ["everything", "all stores", "browse"], go: "everything" }
   ]
 },
