@@ -89,6 +89,13 @@ lead: {
         { label: "Request the free review", go: "FORM" },
         { label: "Talk to a person", go: "person" }
       ]
+    },
+    thanks: {
+      say: "You're welcome — glad to help. Anything else about the bookkeeping?",
+      buttons: [
+        { label: "What does cleanup cost?", go: "cost" },
+        { label: "Request the free review", go: "FORM" }
+      ]
     }
   },
   form: {
@@ -121,7 +128,8 @@ lead: {
     { words: ["include", "cover"], go: "included" },
     { words: ["fast", "start", "begin", "soon"], go: "howfast" },
     { words: ["human", "person", "call", "phone", "talk", "email"], go: "person" },
-    { words: ["office", "located", "location", "where", "address", "visit", "hastings"], go: "office" }
+    { words: ["office", "located", "location", "where", "address", "visit", "hastings"], go: "office" },
+    { words: ["thank", "thanks", "thx"], go: "thanks" }
   ]
 },
 store: {
@@ -327,11 +335,15 @@ store: {
     contact: {
       say: "This helper is automated, so nobody is watching this chat live. To reach a person: call or text (651) 314-9387, or email hello@ownersinchq.com.",
       links: [{ label: "Call or text (651) 314-9387", href: "tel:+16513149387" }]
+    },
+    thanks: {
+      say: "You're welcome — glad to help. Anything else you're looking for?",
+      buttons: [{ label: "See everything", go: "everything" }]
     }
   },
   keywords: [
     { words: ["pet portrait", "portrait", "doll", "santa", "bedtime story"], go: "portraits" },
-    { words: ["sleep club", "sleep", "sleap", "podcast feed", "membership"], go: "sleepclub" },
+    { words: ["sleep club", "sleep", "sleap", "podcast feed", "podcast", "membership"], go: "sleepclub" },
     { words: ["workbook", "ko-fi", "kofi", "your products", "own products", "digital product", "templates pack", "landlord"], go: "products" },
     { words: ["launch", "my business", "store setup", "merch store", "sell my logo"], go: "launch" },
     { words: ["merch", "hats", "beanie", "shirt", "hoodie", "mug", "t-shirt", "tshirt", "tee", "tees", "cap", "caps", "sweatshirt", "apparel", "clothing"], go: "merch" },
@@ -341,20 +353,26 @@ store: {
     { words: ["newsletter", "email list", "sign up", "deals by email", "alerts"], go: "dealsemail" },
     { words: ["bookkeeping cost", "bookkeeping price", "cleanup cost", "cleanup price", "how much is bookkeeping", "how much does bookkeeping", "bookkeeping fees"], go: "bk" },
     { words: ["tax prep", "tax return", "do my taxes"], go: "more" },
-    { words: ["refund", "refnd", "return", "money back", "exchange"], go: "returns" },
+    { words: ["refund", "refnd", "refun", "return", "money back", "exchange"], go: "returns" },
+    { words: ["order status", "tracking", "track my", "where is my order", "my package"], go: "shipping" },
+    { words: ["coupon", "promo", "discount code", "voucher"], go: "buy" },
     { words: ["price", "cost", "how much", "expensive", "cheap"], go: "price" },
     { words: ["ship", "deliver"], go: "shipping" },
-    { words: ["gift", "christmas", "present", "holiday"], go: "gifts" },
+    { words: ["gift", "christmas", "present", "holiday", "holidy"], go: "gifts" },
+    { words: ["fishing", "golf", "hunting", "camping", "e-bike", "ebike"], go: "outdoors" },
+    { words: ["beauty", "makeup", "skincare", "skin care", "cosmetic"], go: "beauty" },
+    { words: ["office", "walmart", "temu"], go: "everyday" },
     { words: ["tool", "drill", "safety", "snow", "winter"], go: "tools" },
     { words: ["tv", "television", "gaming", "game", "electronics", "xbox", "playstation"], go: "tech" },
     { words: ["travel", "vacation", "luggage", "suitcase"], go: "travel" },
     { words: ["carpet", "vacuum"], go: "home" },
     { words: ["located", "location", "address", "where are you"], go: "about" },
-    { words: ["toy", "kid", "baby", "pet", "dog", "cat", "lego"], go: "kids" },
-    { words: ["kitchen", "furniture", "appliance", "fridge", "washer", "coffee"], go: "home" },
-    { words: ["bookkeep", "bokkeeping", "bookeeping", "books", "accounting"], go: "bk" },
+    { words: ["toy", "kid", "baby", "pet", "dog", "cat", "lego", "shoes", "sneakers", "boots"], go: "kids" },
+    { words: ["kitchen", "kitchn", "furniture", "appliance", "fridge", "washer", "coffee"], go: "home" },
+    { words: ["bookkeep", "bokkeeping", "bookeeping", "bokkeepng", "books", "accounting"], go: "bk" },
     { words: ["buy", "deal", "worth"], go: "buy" },
     { words: ["human", "person", "call", "phone", "contact", "email", "talk", "hours"], go: "contact" },
+    { words: ["thank", "thanks", "thx"], go: "thanks" },
     { words: ["trampoline"], go: "everything" },
     { words: ["everything", "all stores", "browse"], go: "everything" }
   ]
