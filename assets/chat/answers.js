@@ -124,11 +124,11 @@ lead: {
     { words: ["cost", "price", "charge", "expensive", " fee ", "fees", "payroll", "sales tax"], go: "cost" },
     { words: ["tax", "cpa", "1099", "file"], go: "taxes" },
     { words: ["free", "review"], go: "freereview" },
-    { words: ["behind", "catch up", "messy", "backlog"], go: "behind" },
-    { words: ["include", "cover", "quickbooks", "accountant"], go: "included" },
+    { words: ["behind", "catch up", "messy", "mess", "backlog"], go: "behind" },
+    { words: ["include", "cover", "quickbooks", "accountant", "bookkeeping", "receipt"], go: "included" },
     { words: ["fast", "start", "begin", "soon", "how long"], go: "howfast" },
     { words: ["human", "person", "call", "phone", "talk", "email"], go: "person" },
-    { words: ["office", "located", "location", "where", "address", "visit", "hastings", "remote", "remotely", "online"], go: "office" },
+    { words: ["office", "located", "location", " where ", "address", "visit", "hastings", "minnesota", "twin cities", "remote", "remotely", "online"], go: "office" },
     { words: ["thank", "thanks", "thx"], go: "thanks" }
   ]
 },
@@ -318,7 +318,7 @@ store: {
       buttons: [{ label: "See everything", go: "everything" }]
     },
     shipping: {
-      say: "We don't ship anything ourselves — the retailer ships it. Free-shipping notes and their conditions are printed on each card."
+      say: "We don't ship anything ourselves — the retailer ships it. Free-shipping notes and their conditions are printed on each card. Some retailers also offer local pickup on their own product pages — the card links straight there."
     },
     returns: {
       say: "For finds bought at a retailer, returns and refunds go through that retailer — check the policy on the retailer's product page. For our own digital products on Ko-fi: if a file arrives broken or it's the wrong item, we fix it or refund you.",
@@ -340,6 +340,10 @@ store: {
       say: "This helper is automated, so nobody is watching this chat live. To reach a person: call or text (651) 314-9387, or email hello@ownersinchq.com.",
       links: [{ label: "Call or text (651) 314-9387", href: "tel:+16513149387" }]
     },
+    pay: {
+      say: "We don't take payment on this site or in chat. Finds check out at the retailer the card links to, and our own digital products check out on Ko-fi — each checkout shows its own payment options before you pay.",
+      buttons: [{ label: "Our own products", go: "products" }]
+    },
     thanks: {
       say: "You're welcome — glad to help. Anything else you're looking for?",
       buttons: [{ label: "See everything", go: "everything" }]
@@ -348,8 +352,8 @@ store: {
   keywords: [
     { words: ["pet portrait", "portrait", "doll", "santa", "bedtime story"], go: "portraits" },
     { words: ["costume", "costumes"], go: "everything" },
-    { words: ["warranty", "guarantee"], go: "returns" },
     { words: ["price match"], go: "price" },
+    { words: ["warranty", "guarantee"], go: "returns" },
     { words: ["privacy"], go: "privacy" },
     { words: ["hiring", "careers", "employment", "jobs", "job opening"], go: "contact" },
     { words: ["sell my products"], go: "launch" },
@@ -361,26 +365,29 @@ store: {
     { words: ["farm", "horse", "livestock", "saddle", "feed store", "chicken", "tractor"], go: "farm" },
     { words: ["shelter", "homeless", "sober", "recovery", "crisis", "988"], go: "resources" },
     { words: ["referral", "refer a", "referrals"], go: "referrals" },
-    { words: ["newsletter", "email list", "sign up", "deals by email", "alerts"], go: "dealsemail" },
+    { words: ["newsletter", "email list", "sign up", "deals by email", "alerts", "unsubscribe"], go: "dealsemail" },
     { words: ["bookkeeping cost", "bookkeeping price", "cleanup cost", "cleanup price", "how much is bookkeeping", "how much does bookkeeping", "bookkeeping fees"], go: "bk" },
     { words: ["tax prep", "tax return", "do my taxes"], go: "more" },
-    { words: ["refund", "refnd", "refun", "refumd", "return", "money back", "exchange", "cancel"], go: "returns" },
+    { words: ["refund", "refnd", "refun", "refumd", "retuns", "return", "money back", "exchange", "cancel"], go: "returns" },
     { words: ["order status", "tracking", "track my", "where is my order", "my package"], go: "shipping" },
     { words: ["coupon", "promo", "discount code", "voucher", "discount"], go: "buy" },
+    { words: ["board game", "board games"], go: "everything" },
+    { words: ["paypal", "payment method", "credit card", "debit card", "how do i pay", "pay for"], go: "pay" },
+    { words: ["shipping cost", "how much is shipping", "shipping fee", "free shipping"], go: "shipping" },
     { words: ["price", "cost", "how much", "expensive", "cheap"], go: "price" },
-    { words: ["ship", "deliver"], go: "shipping" },
+    { words: ["ship", "deliver", "pickup", "pick-up"], go: "shipping" },
     { words: ["gift", "christmas", "present", "holiday", "holidy", "wedding"], go: "gifts" },
-    { words: ["fishing", "golf", "hunting", "camping", "e-bike", "ebike", "grill", "pool"], go: "outdoors" },
-    { words: ["beauty", "makeup", "skincare", "skin care", "cosmetic", "treadmill", "exercise", "vitamin", "supplement", "fitness", "workout"], go: "beauty" },
+    { words: ["fishing", "golf", "hunting", "camping", "e-bike", "ebike", "grill", "pool", "kayak", "snowboard", "paddleboard"], go: "outdoors" },
+    { words: ["beauty", "makeup", "skincare", "skin care", "cosmetic", "treadmill", "exercise", "vitamin", "supplement", "fitness", "workout", "dumbbell", "yoga"], go: "beauty" },
     { words: ["office", "walmart", "temu"], go: "everyday" },
-    { words: ["tool", "drill", "safety", "snow", "winter", "lawn", "mower"], go: "tools" },
+    { words: ["tool", "drill", "safety", "snow", "winter", "lawn", "mower", "chainsaw"], go: "tools" },
     { words: ["tv", "television", "gaming", "game", "electronics", "xbox", "playstation", "laptop", "computer", "phone case"], go: "tech" },
     { words: ["travel", "vacation", "luggage", "suitcase"], go: "travel" },
     { words: ["carpet", "vacuum"], go: "home" },
     { words: ["located", "location", "address", "where are you"], go: "about" },
     { words: ["toy", "kid", "baby", "pet", "dog", "cat", "lego", "shoes", "sneakers", "boots"], go: "kids" },
-    { words: ["kitchen", "kitchn", "furniture", "appliance", "fridge", "washer", "coffee", "air conditioner", "air conditioning", "heater", "furnace"], go: "home" },
-    { words: ["bookkeep", "bokkeeping", "bookeeping", "bokkeepng", "bokkeepin", "books", "accounting"], go: "bk" },
+    { words: ["kitchen", "kitchn", "furniture", "appliance", "fridge", "washer", "coffee", "air conditioner", "air conditioning", "heater", "furnace", "air fryer", "microwave", "toaster", "blender", "sofa", "couch", "recliner"], go: "home" },
+    { words: ["bookkeep", "bokkeeping", "bookeeping", "bokkeepng", "bokkeepin", "bokeping", "tax chaos", "books", "accounting"], go: "bk" },
     { words: ["buy", "deal", "worth"], go: "buy" },
     { words: ["human", "person", "call", "phone", "contact", "email", "talk", "hours"], go: "contact" },
     { words: ["thank", "thanks", "thx"], go: "thanks" },
