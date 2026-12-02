@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<meta name="color-scheme" content="light dark"/>
+<link rel="icon" href="data:,"/>
+<title>Graduation Finds — Owners Inc.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Public+Sans:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FFFDF4; --surface:#FFFFFF; --surface2:#FFF3C4; --ink:#101E38; --muted:#4B5871; --line:#E7D48A;
+  --navy:#0E2247; --navy2:#16305F; --navy-deep:#081631; --gold:#E9A800; --gold-bright:#FFC400; --gold-bg:#FFF0B8; --gold-ink:#5C3D00;
+  --teal:#0B7A6E; --teal-bg:#CDEEE8; --rose:#C81E4E; --rose-bg:#FFDCE6; --green:#177245; --green-bg:#CDEEDB; --coral:#E85D1F;
+  --radius:16px; --shadow:0 10px 30px rgba(14,34,71,.14); --shadow-pop:0 16px 40px rgba(14,34,71,.22);
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0B1424; --surface:#16233D; --surface2:#1E3052; --ink:#F2F5FB; --muted:#AEBBD2; --line:#33477A; --gold-bg:#3A2F0E; --gold-ink:#FFD34D; --teal-bg:#0E3530; --rose-bg:#421626; --green-bg:#12351E; --shadow:0 10px 30px rgba(0,0,0,.45); --shadow-pop:0 16px 40px rgba(0,0,0,.55);}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Public Sans",system-ui,sans-serif;color:var(--ink);line-height:1.55;background-color:var(--bg);background-image:radial-gradient(circle at 12px 12px, rgba(233,168,0,.16) 2.2px, transparent 2.6px),radial-gradient(circle at 44px 40px, rgba(11,122,110,.13) 1.8px, transparent 2.2px),radial-gradient(circle at 26px 62px, rgba(200,30,78,.11) 1.6px, transparent 2px);background-size:72px 72px}
+@media (prefers-color-scheme: dark){body{background-image:radial-gradient(circle at 12px 12px, rgba(255,196,0,.10) 2.2px, transparent 2.6px),radial-gradient(circle at 44px 40px, rgba(45,212,191,.08) 1.8px, transparent 2.2px),radial-gradient(circle at 26px 62px, rgba(251,113,133,.07) 1.6px, transparent 2px)}}
+h1,h2,h3{font-family:"Lora",Georgia,serif;line-height:1.12;margin:0}
+a{color:var(--navy2);font-weight:800}
+@media(prefers-color-scheme:dark){a{color:#8FB0E8}}
+img{max-width:100%;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+.ticker{background:var(--gold-bright);color:#231a00;border-bottom:3px solid var(--navy-deep);overflow:hidden;white-space:nowrap}
+.ticker-in{display:inline-block;padding:7px 0;font-weight:900;font-size:.84rem;letter-spacing:.07em;text-transform:uppercase;animation:tick 30s linear infinite}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.topbar{position:sticky;top:0;z-index:20;background:var(--navy-deep);border-bottom:4px solid var(--gold-bright);box-shadow:0 6px 22px rgba(8,22,49,.35)}
+.topbar-in{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 0}
+.brand{font-weight:900;font-size:1.12rem;letter-spacing:-.01em;color:#fff}
+.brand span{color:var(--gold-bright)}
+.nav{display:flex;gap:16px;flex-wrap:wrap;font-size:.93rem}
+.nav a{color:#DCE6F7;text-decoration:none;font-weight:800}
+.nav a:hover{color:var(--gold-bright)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;font-weight:800;text-decoration:none;border-radius:999px;padding:12px 20px;font-size:.97rem;font-family:inherit;transition:.15s}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--navy2)}
+.btn-gold{background:var(--gold-bright);color:#231a00;box-shadow:0 6px 18px rgba(233,168,0,.45)}
+.btn-gold:hover{background:#FFD028}
+.btn-ghost{background:var(--surface);color:var(--ink);border:2px solid var(--line)}
+.btn-shop{background:var(--gold-bright);color:#231a00;font-size:1.05rem;padding:15px 26px;box-shadow:0 10px 26px rgba(0,0,0,.35);text-transform:uppercase;letter-spacing:.03em}
+.btn-shop:hover{background:#FFD028}
+.btn-outline-w{background:transparent;color:var(--navy);border:2px solid var(--navy);padding:15px 22px;font-size:1rem}
+.btn-outline-w:hover{background:rgba(14,34,71,.07)}
+@media (prefers-color-scheme: dark){.btn-outline-w{color:#DCE6F7;border-color:#8FB0E8}.btn-outline-w:hover{background:rgba(255,255,255,.08)}}
+.btn-sm{padding:8px 14px;font-size:.88rem}
+.topbar .btn-sm{background:var(--gold-bright);color:#231a00;box-shadow:none}
+.topbar .btn-sm:hover{background:#FFD028}
+.hero{width:100vw;margin-left:calc(50% - 50vw);margin-top:0;margin-bottom:8px;background-color:#F6EEDC;background-image:url("assets/hero-header.jpg");background-size:cover;background-position:center;color:var(--ink);padding:64px 0 88px;position:relative}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:110px;background:linear-gradient(rgba(255,248,226,0),rgba(255,248,226,.55));pointer-events:none}
+.hero-inner{max-width:1120px;margin:0 auto;padding:0 18px;position:relative;z-index:1}
+.hero-panel{background:rgba(255,253,244,.96);border-top:6px solid var(--gold-bright);border-radius:20px;box-shadow:var(--shadow-pop);padding:26px 28px 24px;max-width:660px}
+@media (prefers-color-scheme: dark){.hero-panel{background:rgba(22,35,61,.96)}}
+.hero-slogan{font-weight:900;font-size:1.02rem;letter-spacing:.01em;color:var(--gold-ink);margin:0 0 10px}
+.hero-brand{font-weight:900;font-size:1rem;letter-spacing:.01em;color:var(--ink);margin:0 0 14px}
+.hero-brand span{color:var(--gold-ink)}
+.hero h1{font-size:clamp(2.5rem,5.6vw,4rem);letter-spacing:-.02em;margin:0 0 16px;color:var(--ink);max-width:16ch}
+.hero h1 em{font-style:normal;color:#A96F00}
+@media (prefers-color-scheme: dark){.hero h1 em{color:var(--gold-bright)}}
+.hero p.lede{font-size:1.12rem;color:var(--ink);max-width:58ch;margin:0 0 20px}
+.hero p.lede strong{color:var(--ink)}
+.hero-meta{font-size:1rem;font-weight:700;color:var(--ink);margin:0 0 6px}
+.hero-meta b{font-family:"Lora",serif;font-size:1.25rem;color:var(--gold-ink)}
+.hero-note{font-size:.88rem;color:var(--muted);margin:0 0 22px;max-width:62ch}
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap}
+.hero-facts{font-size:.95rem;font-weight:700;color:var(--ink);margin:22px 0 0}
+.hero-facts b{color:var(--gold-ink)}
+.pitch{background:var(--surface);border:2px solid var(--gold);border-radius:var(--radius);padding:18px 20px;margin:22px 0;box-shadow:var(--shadow)}
+.pitch strong{color:var(--navy)}
+@media(prefers-color-scheme:dark){.pitch strong{color:#FFD34D}}
+.depts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0 6px}
+.dept{background:var(--surface);border:1px solid var(--line);border-top:7px solid var(--gold);border-radius:16px;padding:16px;cursor:pointer;text-align:left;font-family:inherit;color:inherit;box-shadow:var(--shadow);transition:border-color .15s, box-shadow .15s}
+.dept:nth-child(2){border-top-color:var(--teal)} .dept:nth-child(3){border-top-color:var(--rose)} .dept:nth-child(4){border-top-color:var(--navy)} .dept:nth-child(5){border-top-color:var(--green)} .dept:nth-child(6){border-top-color:var(--coral)}
+.dept:hover{box-shadow:var(--shadow-pop)}
+.dept h3{font-size:1.05rem;margin-bottom:4px;font-family:"Public Sans",sans-serif;font-weight:800}
+.dept p{margin:0;color:var(--muted);font-size:.92rem}
+.dept .tag{font-size:.74rem;font-weight:900;letter-spacing:.05em;text-transform:uppercase}
+section{padding:30px 0}
+body{overflow-x:clip}
+section#finds{background:rgba(255,240,184,.45);box-shadow:0 0 0 100vmax rgba(255,240,184,.45);clip-path:inset(0 -100vmax);border-top:3px solid var(--gold-bright);border-bottom:3px solid var(--gold-bright);margin-top:26px}
+@media (prefers-color-scheme: dark){section#finds{background:rgba(255,196,0,.05);box-shadow:0 0 0 100vmax rgba(255,196,0,.05)}}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:16px}
+.sec-head h2{font-size:clamp(1.75rem,3.2vw,2.4rem);letter-spacing:-.01em;box-shadow:inset 0 -0.42em 0 var(--gold-bg);display:inline;padding:0 4px}
+@media(prefers-color-scheme:dark){.sec-head h2{box-shadow:inset 0 -0.42em 0 rgba(233,168,0,.28)}}
+.sec-head p{color:var(--muted);margin:6px 0 0;max-width:64ch}
+.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--navy);padding:14px;border-radius:16px;margin-bottom:16px;box-shadow:var(--shadow)}
+.controls input[type=search],.controls select{border-color:transparent!important}
+.controls input[type=search]{flex:1;min-width:200px;padding:11px 14px;border-radius:999px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-weight:600}
+.controls select{padding:11px 12px;border-radius:999px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-weight:700}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.pill{border:2px solid var(--line);background:var(--surface);color:var(--ink);padding:8px 14px;border-radius:999px;font-weight:800;cursor:pointer;font-family:inherit;font-size:.92rem}
+.pill.active{background:var(--gold-bright);color:#231a00;border-color:var(--gold);box-shadow:0 4px 12px rgba(233,168,0,.4)}
+.toggle{display:inline-flex;gap:8px;align-items:center;font-weight:800;cursor:pointer;background:var(--surface2);padding:9px 12px;border-radius:999px;border:1px solid var(--line);font-size:.93rem}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-top:6px solid var(--navy);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:box-shadow .15s}
+.card:hover{box-shadow:var(--shadow-pop)}
+.card-photo{width:100%;height:200px;object-fit:cover;display:block;background:#fff}
+.card-top{padding:16px 16px 0;display:flex;justify-content:space-between;gap:10px}
+.badge{font-size:.72rem;font-weight:900;letter-spacing:.05em;text-transform:uppercase;padding:5px 9px;border-radius:999px}
+.b-gold{background:var(--gold-bg);color:var(--gold-ink)} .b-teal{background:var(--teal-bg);color:var(--teal)} .b-green{background:var(--green-bg);color:var(--green)} .b-rose{background:var(--rose-bg);color:var(--rose)} .b-navy{background:#E2E9F5;color:var(--navy)} @media(prefers-color-scheme:dark){.b-navy{background:#24365C;color:#B9CDEE}}
+.who{font-size:.82rem;font-weight:800;color:var(--muted);white-space:nowrap}
+.card h3{font-size:1.14rem;padding:8px 16px 0;font-family:"Public Sans",sans-serif;font-weight:800;line-height:1.3}
+.card .cat{padding:2px 16px 0;font-size:.8rem;font-weight:800;color:var(--gold);text-transform:uppercase;letter-spacing:.05em}
+.card p{padding:8px 16px 0;margin:0;color:var(--muted);font-size:.95rem;flex:1}
+.price{margin:12px 16px 0;padding:10px 12px;background:var(--gold-bg);border-radius:10px;font-weight:900;font-size:1.28rem;color:var(--navy-deep)}
+@media(prefers-color-scheme:dark){.price{color:#FFE9A8}}
+.price small{display:block;font-size:.8rem;color:var(--muted);font-weight:600;margin-top:2px}
+@media(prefers-color-scheme:dark){.price small{color:#C9BFA0}}
+.where{padding:6px 16px 0;font-size:.85rem;color:var(--muted);font-weight:600}
+.card-actions{display:flex;gap:8px;padding:14px 16px 16px;flex-wrap:wrap}
+.deal{display:grid;grid-template-columns:1.1fr .9fr;gap:0;background:linear-gradient(to top, rgba(255,251,240,.95), rgba(255,251,240,.86) 55%, rgba(255,251,240,.74)), url("assets/announcements.jpg") center / cover no-repeat;color:#16294f;border-radius:22px;overflow:hidden;box-shadow:var(--shadow-pop);border-bottom:8px solid var(--coral)}
+.deal-in{padding:28px}
+.deal h2{font-size:2.1rem;color:#16294f}
+.deal p{color:#3c4a63}
+.deal-price{font-family:"Lora",serif;font-size:2.3rem;font-weight:700;color:#8a6400}
+.deal-side{background:rgba(255,251,240,.92);padding:28px;color:#231a00}
+.deal-side h3{color:#1E1700}
+.deal-side ul{margin:10px 0 0;padding-left:18px}
+.guides{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.guide{background:var(--surface);border:1px solid var(--line);border-top:6px solid var(--teal);border-radius:16px;padding:18px;box-shadow:var(--shadow)}
+.guides .guide:nth-child(2){border-top-color:var(--gold)} .guides .guide:nth-child(3){border-top-color:var(--rose)}
+.guide h3{margin-bottom:8px;font-size:1.12rem}
+.guide p,.guide li{color:var(--muted);font-size:.95rem}
+.guide ul{margin:8px 0 0;padding-left:18px}
+.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+table{width:100%;border-collapse:collapse;min-width:640px}
+th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.79rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.listbox{display:grid;grid-template-columns:1.2fr .8fr;gap:16px;align-items:start}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px}
+.list-item{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.list-item button{background:none;border:0;color:var(--rose);font-weight:900;cursor:pointer}
+.total{font-family:"Lora",serif;font-size:1.4rem;margin-top:12px;font-weight:700}
+.empty{color:var(--muted)}
+.reels{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.reel{background:var(--navy);color:#E6EDF9;border:0;border-top:6px solid var(--gold-bright);border-radius:16px;padding:18px;box-shadow:var(--shadow)}
+.reel b{color:#fff}
+.reel b{display:block;margin-bottom:6px}
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+.faq summary{font-weight:800;cursor:pointer}
+.path-intro{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:16px}
+.path-box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 18px;box-shadow:var(--shadow)}
+.path-box h3{font-size:1.15rem;margin-bottom:6px}
+.path-box p{color:var(--muted);margin:0;font-size:.95rem}
+.path-box a{font-size:.92rem}
+.path-heading{grid-column:1/-1;display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:14px 4px 2px;border-bottom:3px solid var(--gold-bright)}
+.path-heading h3{font-size:1.45rem}
+.path-heading p{color:var(--muted);margin:0;font-size:.93rem;max-width:62ch}
+@media(max-width:560px){.path-intro{grid-template-columns:1fr}}
+footer{background:var(--navy-deep);border-top:6px solid var(--gold-bright);padding:32px 0 44px;color:#AFC0DE;font-size:.92rem;margin-top:20px}
+footer strong{color:#fff!important}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:18px;background:var(--navy);color:#fff;padding:11px 16px;border-radius:999px;font-weight:800;opacity:0;pointer-events:none;transition:.2s;z-index:50;max-width:92vw;text-align:center}
+.toast.show{opacity:1}
+@media(max-width:860px){.deal,.listbox{grid-template-columns:1fr}.grid,.guides,.depts,.reels{grid-template-columns:1fr 1fr}.nav{display:none}.hero{padding:60px 0 52px}}
+@media(max-width:560px){.grid,.guides,.depts,.reels{grid-template-columns:1fr}.hero{padding:46px 0 40px}.hero h1{font-size:2.35rem}.btn-shop,.btn-outline-w{width:100%} table{min-width:0} table thead{display:none} table tr{display:block;padding:8px 0;border-bottom:1px solid var(--line)} table td{display:block;border:0;padding:4px 14px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}.ticker-in{transform:none}}
+
+/* ---- Scroll-free browsing (S8): the sticky top stack (header + category chips) slides fully out of view on scroll down, eases back on scroll up ---- */
+.topbar{transition:transform .3s ease}
+.topbar.is-hidden{transform:translateY(-110%)}
+#finds,#deal,#timeline,#guides,#mylist,#faq{scroll-margin-top:10px}
+</style>
+</head>
+<body>
+<div class="ticker" aria-hidden="true"><span class="ticker-in">Class of 2027 &nbsp;★&nbsp; Shop the picks &nbsp;★&nbsp; Order announcements by early April &nbsp;★&nbsp; Gifts under $25 inside &nbsp;★&nbsp; Class of 2027 &nbsp;★&nbsp; Shop the picks &nbsp;★&nbsp; Order announcements by early April &nbsp;★&nbsp; Gifts under $25 inside &nbsp;★&nbsp; </span></div>
+<header class="topbar"><div class="wrap topbar-in"><div class="brand">Owners Inc. <span>• Graduation Finds</span></div><nav class="nav"><a href="#finds">Finds</a><a href="#deal">Bundle</a><a href="#timeline">Timeline</a><a href="#guides">Guides</a><a href="#mylist">My List</a><a href="#faq">FAQ</a></nav><a class="btn btn-sm" href="#finds">Shop the picks →</a></div></header>
+
+<main class="wrap">
+  <div class="hero"><div class="hero-inner"><div class="hero-panel">
+      <p class="hero-brand">Owners Inc. <span>• Graduation Finds</span></p>
+      <p class="hero-slogan">Owners Inc. Everybody's doing it.</p>
+      <h1>They did it. <em>Now shop like it matters.</em></h1>
+      <p class="lede"><strong>Owners Inc. — graduation gifts &amp; party gear, without the runaround.</strong> Announcements, personalized gifts, diploma frames and dorm starters — sorted for parents, family and gift-givers, with honest typical price ranges so you don't overpay in the May rush. Buying through this page once our links are live will cost you nothing extra — same price as going direct — and it keeps this page running.</p>
+      <p class="hero-meta"><b id="cd-days">—</b> days to May 15* &nbsp;·&nbsp; Peak season April–June &nbsp;·&nbsp; December grads too</p>
+      <p class="hero-note">*May 15 is the middle of graduation season — most high schools and colleges hold ceremonies mid-May to early June. Check your grad's actual date and work backwards from the timeline below. High school or college — the list is the same problem: announce it, celebrate it, frame it, and send them off with something they'll actually use.</p>
+      <div class="hero-actions"><a href="#finds" class="btn btn-shop">Shop the 13 finds ↓</a><a href="#deal" class="btn btn-outline-w">See the Announce-It Bundle</a></div>
+      <p class="hero-facts"><b>13</b> hand-picked finds &nbsp;·&nbsp; <b>From $12.99</b> — gifts under $25 &nbsp;·&nbsp; <b>Order by April</b> — beat the rush</p>
+  </div></div></div>
+
+  <div class="pitch"><strong>FTC disclosure — how this page works right now:</strong> Affiliate applications are in progress. Until they're approved, buttons go to the retailer's homepage — not an affiliate link — so you can check the real, current price yourself. Prices below are <strong>typical ranges</strong>, never fake “live” prices. When links go live they'll be labeled. One honest warning up front: Jostens, Herff Jones and GraduationSource don't run public affiliate programs — if your school requires their cap &amp; gown, you order through the school, not here.</div>
+
+  <div class="depts" id="depts">
+    <button class="dept" data-cat="Announcements & Paper"><span class="tag" style="color:var(--gold)">Order first</span><h3>Announcements &amp; Paper</h3><p>Photo announcements and thank-yous. These take printing + mailing time — start here.</p></button>
+    <button class="dept" data-cat="Personalized Gifts"><span class="tag" style="color:var(--teal)">Most gifted</span><h3>Personalized Gifts</h3><p>Name, year and school on it. The gifts that don't get returned or regifted.</p></button>
+    <button class="dept" data-cat="Party & Decor"><span class="tag" style="color:var(--rose)">Party week</span><h3>Party &amp; Decor</h3><p>Banners, backdrops and bulk party packs for the open house.</p></button>
+    <button class="dept" data-cat="Caps, Gowns & Frames"><span class="tag" style="color:var(--navy)">Check school rules</span><h3>Caps, Gowns &amp; Frames</h3><p>Regalia basics and a real frame for the diploma — not the cardboard tube.</p></button>
+    <button class="dept" data-cat="Dorm & Next Step"><span class="tag" style="color:var(--green)">Buy in summer</span><h3>Dorm &amp; Next Step</h3><p>Twin XL bedding and storage that fits an actual dorm room. Wait for the housing letter.</p></button>
+    <button class="dept" data-cat="all"><span class="tag" style="color:var(--green)">Under $25</span><h3>Keepsakes Under $25</h3><p>Money-holder cards, ornaments and small keepsakes that still feel personal.</p></button>
+  </div>
+
+  <section id="finds">
+    <div class="sec-head"><div><h2>The 13 finds — by next step</h2><p>Same 13 finds, now sorted by where your grad is headed next — so you can shop the path that fits instead of scrolling one long list. Search, filter by category, sort by price. Add picks to your list to see an estimated total before you spend — graduation costs sneak up fast when announcements, party and gifts all land in the same month.</p></div><label class="toggle"><input type="checkbox" id="under25"> Under $25 only</label></div>
+    <div class="path-intro">
+      <div class="path-box" id="college"><h3>Heading to College</h3><p>Dorm-ready and campus-ready picks — announcements and thank-yous to send now, plus bedding, storage and everyday carry items for move-in. Best for high school grads starting college or a dorm/apartment in the fall.</p><p style="margin-top:8px"><a href="#grid">See college picks below ↓</a></p></div>
+      <div class="path-box" id="work"><h3>Heading to Work</h3><p>Keepsakes and celebration picks for grads starting a job, trade, apprenticeship or training program — a keepsake box for what matters, a personalized gift they'll keep, and the party gear to celebrate the start.</p><p style="margin-top:8px"><a href="#grid">See work picks below ↓</a></p></div>
+    </div>
+    <div class="controls"><input type="search" id="search" placeholder="Search announcements, frame, dorm, tumbler…" aria-label="Search finds"><select id="sort" aria-label="Sort finds"><option value="featured">Sort: Featured</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option><option value="name">Name A–Z</option></select></div>
+    <div class="pills" id="pills"></div>
+    <div class="grid" id="grid"></div>
+    <p id="noResults" class="empty" style="display:none;padding:18px 0">No matches for that search. Try “announcement”, “frame” or clear the Under $25 filter.</p>
+  </section>
+
+  <section id="deal"><div class="deal"><div class="deal-in"><span class="badge b-gold">Deal of the Week</span><h2 style="margin-top:10px">The Announce-It Bundle</h2><p>The three things every family orders anyway, planned together instead of in three separate panics: the announcements that go in the mail, the frame that goes on the wall, and the tumbler the grad actually carries all summer.</p><div class="deal-price">$91.98 – $167.98 <span style="font-size:1rem;opacity:.85">for all 3</span></div><p style="margin:6px 0 14px">That's the three typical ranges added together — no fake bundle discount. You buy them piece by piece; ordering them in the same week is what saves you the rush-shipping fees in May.</p><button class="btn btn-gold" id="addBundle">Add all 3 to My List</button></div><div class="deal-side"><h3>What's inside</h3><ul><li><strong>Custom Photo Announcements (25)</strong> — $32.00–$58.00</li><li><strong>Solid Wood Diploma Frame</strong> — $39.99–$79.99</li><li><strong>Personalized Grad Tumbler</strong> — $19.99–$29.99</li></ul><p style="margin-top:14px"><strong>Best for:</strong> One grad, one order week in March–April • Frame size: confirm diploma size first — most are 8.5″ × 11″, some colleges use 11″ × 14″</p></div></div></section>
+
+  <section id="timeline"><div class="sec-head"><div><h2>Order-by timeline — for a mid-May graduation</h2><p>Work backwards from the ceremony. December grads: shift everything to October–November. Personalized and printed items always need the most lead time.</p></div></div>
+    <div class="table-wrap"><table><thead><tr><th>What you're ordering</th><th>Order by</th><th>Why</th></tr></thead><tbody>
+      <tr><td><strong>Cap &amp; gown through the school</strong></td><td>School deadline — often Feb–Mar</td><td>Schools set their own date and vendor (often Jostens/Herff Jones). Miss it and late fees + sizing problems start.</td></tr>
+      <tr><td><strong>Announcements</strong></td><td>Early April</td><td>Printing takes days, mailing takes a week, and people need notice if there's a party date on the card.</td></tr>
+      <tr><td><strong>Personalized gifts</strong></td><td>3–4 weeks before the party</td><td>Engraving and embroidery queues back up in late April. A name spelled wrong needs a remake window.</td></tr>
+      <tr><td><strong>Party supplies &amp; banner</strong></td><td>2 weeks before the party</td><td>Bulk packs ship fast, custom banners don't. Order both together.</td></tr>
+      <tr><td><strong>Diploma frame</strong></td><td>Any time — even after</td><td>The diploma itself arrives weeks after the ceremony at many schools. The frame can wait; the size can't be guessed.</td></tr>
+      <tr><td><strong>Dorm gear</strong></td><td>July–August, after housing assignment</td><td>Wait until you know the dorm and roommate. Twin XL is standard, but storage space varies wildly.</td></tr>
+    </tbody></table></div>
+  </section>
+
+  <section id="guides"><div class="sec-head"><div><h2>Guides that save you money</h2><p>The three places graduation spending goes sideways — announcements, gift budgets, and dorm piles.</p></div></div>
+    <div class="guides">
+      <article class="guide"><h3>Announcements, done right</h3><p>An announcement is not an invitation — it just shares the news. Send them to family and friends whether or not there's a party.</p><ul><li>Proof the name, school and year out loud — typos hide in names you've seen 1,000 times</li><li>Order 25% more than your list; you'll forget people</li><li>Use a real photo from senior year, not a screenshot</li><li>Mail 2–3 weeks before the ceremony, or right after</li></ul></article>
+      <article class="guide"><h3>Gift by budget, no guilt</h3><p><strong>Under $25:</strong> money-holder card, ornament, tumbler. <strong>$25–$50:</strong> personalized keepsake, frame. <strong>$50+:</strong> dorm starter, bedding set.</p><ul><li>Cash in a personal card is never a “lazy” gift for a grad — it's the most-used one</li><li>For other people's kids, $20–$25 is a normal, respectful range</li><li>One thoughtful personalized gift beats a bag of generic “grad” merch</li></ul></article>
+      <article class="guide"><h3>Dorm reality check</h3><p>Dorm rooms are roughly 12×14 feet for two people. Everything on this page's dorm list fits that — most “dorm hauls” online don't.</p><ul><li>Twin XL sheets are the standard — regular twin is too short</li><li>Coordinate with the roommate: one mini-fridge, one rug, not two</li><li>Skip the big stuff until move-in day shows you the space</li><li>Laundry and storage beat decor — they'll thank you in October</li></ul></article>
+    </div>
+  </section>
+
+  <section><div class="sec-head"><div><h2>More Owners Inc. occasion lanes</h2><p>This page is the graduation lane. The other two occasion lanes from the same plan live on their own pages, so each one can go deep instead of cramming three parties into one list.</p></div></div>
+    <div class="guides">
+      <article class="guide"><h3>Wedding Finds</h3><p>Dresses, rings, invitations, favors and decor — built on Azazie, Brilliant Earth and Weddingstar. Its own Owners Inc. page: <strong>Wedding Finds</strong>.</p></article>
+      <article class="guide"><h3>Anniversary Finds</h3><p>Jewelry, flowers, personalized gifts and experiences — built on Brilliant Earth, GiftTree and Tinggly. Its own Owners Inc. page: <strong>Anniversary Finds</strong>.</p></article>
+      <article class="guide"><h3>Why separate pages?</h3><p>A parent ordering announcements in April, a couple planning a wedding, and a spouse shopping an anniversary are three different shoppers. Separate pages mean the right prices and deadlines for each one — no mixing.</p></article>
+    </div>
+  </section>
+
+  <section id="reels"><div class="sec-head"><div><h2>Reel ideas we're filming for this page</h2><p>Planned short videos for Instagram &amp; Facebook — titles and hooks, so you can see what's coming. They'll be posted from the Owners Inc. accounts.</p></div></div>
+    <div class="reels">
+      <div class="reel"><b>“Don't order announcements in May”</b>The timeline in 30 seconds — print + mail + party notice, and why April is the real deadline.</div>
+      <div class="reel"><b>“3 grad gifts under $25 that don't look it”</b>Money-holder card, personalized tumbler, keepsake ornament — prices on screen.</div>
+      <div class="reel"><b>“Measure the diploma before the frame”</b>The $40 mistake families make every year, and the 10-second fix.</div>
+    </div>
+  </section>
+
+  <section id="mylist"><div class="sec-head"><div><h2>My graduation list</h2><p>Build the list here, copy it, and take it to the store. Totals use the middle of each typical range — your real total will land close.</p></div></div>
+    <div class="listbox"><div class="panel"><div id="listItems"><p class="empty">Your list is empty. Add a find above to get started.</p></div><div class="total" id="listTotal"></div></div>
+    <div class="panel"><h3 style="margin-bottom:8px">Take it with you</h3><p style="color:var(--muted)">Copy the list for a text, notes app, or a store run. Nothing is saved on a server — it lives in this tab only.</p><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px"><button class="btn btn-navy btn-sm" id="copyList">Copy my list</button><button class="btn btn-ghost btn-sm" id="clearList">Clear list</button></div><p style="margin-top:14px;font-size:.9rem;color:var(--muted)"><strong>Budget tip:</strong> Announcements + party + one gift is the core spend. Everything else can wait until after the ceremony — including the frame.</p></div></div>
+  </section>
+
+  <section><div class="sec-head"><div><h2>Where the money comes from</h2><p>Partner programs we're applying to for this lane.</p></div></div>
+    <div class="table-wrap"><table><thead><tr><th>Program</th><th>Why it fits graduation</th></tr></thead><tbody>
+      <tr><td><strong>Zazzle Ambassador</strong></td><td>Our #1 pick — announcements, banners &amp; gifts in one place; no application, no follower minimum, just a Zazzle account opt-in</td></tr>
+      <tr><td><strong>Personalization Mall</strong></td><td>7,000+ personalized gifts.</td></tr>
+      <tr><td><strong>Things Remembered</strong></td><td>Engraved keepsakes — same parent company and terms as Personalization Mall; apply to one first</td></tr>
+      <tr><td><strong>GraduationMall</strong></td><td>The only dedicated grad retailer (caps, gowns, tassels) — †one network lists it as paused, so we verify it's live before links go up</td></tr>
+      <tr><td><strong>Minted</strong></td><td>Premium announcements &amp; thank-yous — order promptly after clicking</td></tr>
+      <tr><td><strong>Etsy</strong></td><td>Independent makers for money-holder cards, ornaments &amp; one-of-one keepsakes</td></tr>
+      <tr><td><strong>Uncommon Goods</strong></td><td>Offbeat gifts for the grad who has everything</td></tr>
+      <tr><td><strong>Walmart Affiliate</strong></td><td>Party bulk packs &amp; dorm basics with in-store pickup</td></tr>
+    </tbody></table></div><p style="color:var(--muted);font-size:.88rem;margin-top:8px">No affiliate links are live on this page yet. Outbound buttons go to retailer homepages until approval. Dormify's old program is not listed — the brand was acquired by Williams-Sonoma in 2026 and the old terms no longer apply.</p>
+  </section>
+
+  <section id="faq" class="faq"><div class="sec-head"><div><h2>Questions families actually ask</h2><p>Plus a short gift-etiquette guide — the timing and card questions that come up every graduation season.</p></div></div>
+    <h3 style="margin:0 0 10px;font-size:1.15rem">Gift etiquette, in short</h3>
+    <details><summary>When should I send a graduation gift?</summary><p style="color:var(--muted)">Aim to have it arrive around the ceremony or the celebration — shortly before, on the day, or within a few weeks after is all perfectly gracious. If you hear the news late, send it when you hear it with a warm note; a kind, late congratulations is always better than skipping it because the date passed.</p></details>
+    <details><summary>Card or gift — which is right?</summary><p style="color:var(--muted)">Either one is right. A heartfelt card on its own is a complete gesture, especially for grads you know less closely. Add a gift when you know the grad well or know what would genuinely help with their next step. What matters most is a personal line inside — name something you admire about them or wish them well for what comes next — rather than a generic signature.</p></details>
+    <details><summary>Can we give a group gift?</summary><p style="color:var(--muted)">Yes — group gifts are welcome and common. Family members, coworkers, teammates or friends often pool together for one more useful item, or each contribute to a shared card everyone signs. One organizer collecting contributions and signing everyone's names clearly keeps it simple, and the grad can thank the whole group at once.</p></details>
+    <h3 style="margin:18px 0 10px;font-size:1.15rem">Ordering &amp; practical questions</h3>
+    <details><summary>When should I order announcements?</summary><p style="color:var(--muted)">Early April for a mid-May graduation. That leaves room for printing, a proofing fix if you need one, and mailing 2–3 weeks before the ceremony. Ordering in May means rush fees for the same cards.</p></details>
+    <details><summary>How much should I spend on a graduation gift?</summary><p style="color:var(--muted)">For your own grad, whatever your budget honestly allows — the personalized keepsakes in the $25–$50 range are the sweet spot. For other people's kids, $20–$25 cash or an equivalent gift is a normal, respectful range. Nobody worth knowing is scoring your gift.</p></details>
+    <details><summary>Can I buy the cap &amp; gown here?</summary><p style="color:var(--muted)">Check your school first. Most schools require ordering through their chosen vendor and set their own deadline — often February or March. The GraduationMall set on this page is for schools that let you buy your own, plus tassels and extras. Don't buy regalia until you've read the school's letter.</p></details>
+    <details><summary>What size diploma frame do I need?</summary><p style="color:var(--muted)">Measure the actual diploma. Most high school and many college diplomas are 8.5″ × 11″, but some colleges issue 11″ × 14″. The diploma often arrives weeks after the ceremony, so there's no rush — getting the size right matters more than getting it fast.</p></details>
+    <details><summary>Should I buy dorm stuff as a graduation gift?</summary><p style="color:var(--muted)">Yes, but buy it in July, not May. Wait for the housing assignment and a roommate conversation first. Twin XL bedding and storage are the safe bets; furniture and decor are how money gets wasted.</p></details>
+    <details><summary>Are these prices live?</summary><p style="color:var(--muted)">No — they're typical ranges from major retailers so you can budget and spot a markup. Tap through to the store for today's exact price.</p></details>
+  </section>
+</main>
+
+<footer><div class="wrap"><p><strong style="color:var(--ink)">Owners Inc. — Graduation Finds.</strong> Straight answers, no pressure, no jargon. We don't sell graduation gear and we don't hold stock — we point you to real retailers and tell you what things usually cost.</p><p>Questions? Email <a href="mailto:hello@ownersinchq.com" style="color:#FFC400">hello@ownersinchq.com</a> or call the Owners Inc. business line: <a href="tel:+16513149387" style="color:#FFC400">(651) 314-9387</a></p><p>Affiliate disclosure: applications are in progress. Once approved, links on this page may earn Owners Inc. a commission at no extra cost to you, and they'll be labeled as affiliate links. Prices shown are typical ranges, not live prices.</p><p>Zazzle, Personalization Mall, Things Remembered, GraduationMall, Minted, Etsy and Uncommon Goods are trademarks of their owners. This is an independent gift guide, not affiliated with or endorsed by them, or by any school.</p><p style="font-weight:900;color:#FFC400;font-size:1rem">Owners Inc. Everybody's doing it.</p></div></footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+var PRODUCTS=[
+ {id:"announcements",name:"Custom Photo Grad Announcements — 25 Pack",cat:"Announcements & Paper",low:32,high:58,mid:45,who:"For the family",badge:"Order First",badgeClass:"b-gold",desc:"Your grad's photo, school colors, name and year — printed on real card stock with envelopes. The single most time-sensitive order on this page.",where:"Zazzle • Minted"},
+ {id:"thankyous",name:"Matching Thank-You Cards — 25 Pack",cat:"Announcements & Paper",low:24,high:38,mid:31,who:"For the grad",badge:"Don't Skip",badgeClass:"b-navy",desc:"Same design as the announcements, so the set looks planned. Grads who send thank-yous within two weeks of the party are the ones people remember.",where:"Zazzle • Minted"},
+ {id:"keepsake-box",name:"Engraved Keepsake Box with Name & Year",cat:"Personalized Gifts",low:29.99,high:49.99,mid:39.99,who:"Ages 17+",badge:"Most Kept",badgeClass:"b-teal",desc:"Wood box, engraved lid, room for the tassel, tickets and the stuff that otherwise ends up in a shoebox. This is the gift still on a shelf at age 30.",where:"Personalization Mall • Things Remembered"},
+ {id:"name-necklace",name:"Personalized Name Bracelet — Class Year Charm",cat:"Personalized Gifts",low:24.99,high:44.99,mid:34.99,who:"For her / him",badge:"Personalized",badgeClass:"b-teal",desc:"Name or initials plus a 2027 charm, from independent makers and engraved-gift shops. Order 3–4 weeks out — personalization queues back up in April.",where:"Etsy • Things Remembered"},
+ {id:"tumbler",name:"Personalized Grad Tumbler — Name & School",cat:"Personalized Gifts",low:19.99,high:29.99,mid:24.99,who:"All grads",badge:"Under $30",badgeClass:"b-green",desc:"Insulated, name and school on it, used every day of the first summer and first semester. Part of the Announce-It Bundle above.",where:"Personalization Mall • Zazzle"},
+ {id:"banner-kit",name:"Grad Party Banner + Photo Backdrop Kit",cat:"Party & Decor",low:19.99,high:34.99,mid:27.49,who:"Open house",badge:"Photo Spot",badgeClass:"b-rose",desc:"Custom banner with name and year plus a backdrop for photos. Order it with the party pack, two weeks out — custom printing is the slow part.",where:"Zazzle • Walmart"},
+ {id:"party-pack",name:"Bulk Party Pack for 24 — Plates, Cups, Napkins & Cutlery",cat:"Party & Decor",low:16.99,high:24.99,mid:20.99,who:"Serves 24",badge:"Under $25",badgeClass:"b-green",desc:"Grad-themed tableware in school colors for a full open house. Priced per guest in bulk, and one less trip in party week.",where:"Walmart • Zazzle"},
+ {id:"cap-gown",name:"Cap, Gown & Tassel Set",cat:"Caps, Gowns & Frames",low:29.99,high:49.99,mid:39.99,who:"Check school first",badge:"Verify First",badgeClass:"b-rose",desc:"Matte-finish gown, cap and year tassel. ONLY for schools that let you buy your own — most require their vendor. Read the school letter before you order.",where:"GraduationMall"},
+ {id:"diploma-frame",name:"Solid Wood Diploma Frame — 8.5″ × 11″",cat:"Caps, Gowns & Frames",low:39.99,high:79.99,mid:59.99,who:"For the wall",badge:"Buy Once",badgeClass:"b-navy",desc:"Real wood, real glass, mat included. Measure the diploma before ordering — some colleges use 11″ × 14″. Part of the Announce-It Bundle.",where:"PictureFrames.com • Personalization Mall"},
+ {id:"dorm-bedding",name:"Dorm Bedding Set — Twin XL Comforter & Sheets",cat:"Dorm & Next Step",low:34.99,high:54.99,mid:44.99,who:"College-bound",badge:"Twin XL",badgeClass:"b-teal",desc:"The right size for a dorm bed — regular twin sheets are too short and will pop off all year. Buy in July, after the housing assignment lands.",where:"Walmart • Target"},
+ {id:"dorm-storage",name:"Dorm Storage & Desk Kit — Bins, Lamp & Organizer",cat:"Dorm & Next Step",low:22.99,high:39.99,mid:31.49,who:"College-bound",badge:"Fits 12×14",badgeClass:"b-teal",desc:"Under-bed bins, a desk lamp and a shower caddy — the unglamorous kit that gets used daily. Coordinate with the roommate before doubling up.",where:"Walmart • Target"},
+ {id:"money-card",name:"Money-Holder Card + Keepsake Ornament Set",cat:"Keepsakes & Money Gifts",low:12.99,high:22.99,mid:17.99,who:"Any grad",badge:"Under $25",badgeClass:"b-green",desc:"A handmade card built to hold cash or a check, plus a year ornament for the tree. The under-$25 gift that still looks like you thought about it.",where:"Etsy • Uncommon Goods"},
+ {id:"tinggly-experience",name:"Tinggly Ultimate Collection Experience Gift Box",cat:"Keepsakes & Money Gifts",low:230.30,high:230.30,mid:230.30,who:"Any grad",badge:"Experience Gift",badgeClass:"b-gold",desc:"For the grad who'd rather do something than own something: one box, 9,000+ experiences worldwide to pick from — trips, tours, spa days, dinners — perfect for 2 people. $230.30 at Tinggly (marked down from $329) — price checked Nov 16, 2026.",where:"Tinggly"}
+];
+var PATH_OF={"announcements":"college","thankyous":"college","tumbler":"college","diploma-frame":"college","dorm-bedding":"college","dorm-storage":"college","keepsake-box":"work","name-necklace":"work","banner-kit":"work","party-pack":"work","cap-gown":"work","money-card":"work","tinggly-experience":"college"};
+var PATH_LABEL={"college":"Heading to College","work":"Heading to Work"};
+var PATH_NOTE={"college":"Announcements, thank-yous, dorm starters and everyday campus carry.","work":"Keepsakes, party gear and celebration picks for a first job, trade or training program."};
+var STORE_URLS={"Zazzle":"https://www.zazzle.com","Minted":"https://www.minted.com","Personalization Mall":"https://www.personalizationmall.com","Things Remembered":"https://www.thingsremembered.com","Etsy":"https://www.etsy.com","Walmart":"https://www.walmart.com","GraduationMall":"https://www.graduationmall.com","PictureFrames.com":"https://www.pictureframes.com","Target":"https://www.target.com","Uncommon Goods":"https://www.uncommongoods.com","Tinggly":"https://tinggly.com"};
+var IMG_OF={"announcements":"assets/announcements.jpg","thankyous":"assets/thankyous.jpg","keepsake-box":"assets/keepsake-box.jpg","name-necklace":"assets/name-bracelet.jpg","tumbler":"assets/tumbler.jpg","banner-kit":"assets/banner-kit.jpg","party-pack":"assets/party-pack.jpg","cap-gown":"assets/cap-gown.jpg","diploma-frame":"assets/diploma-frame.jpg","dorm-bedding":"assets/dorm-bedding.jpg","dorm-storage":"assets/dorm-storage.jpg","money-card":"assets/money-card.jpg","tinggly-experience":"assets/tinggly-ultimate.png"};
+var ALT_OF={"announcements":"Custom photo graduation announcements — stack of photo collage cards with envelopes","thankyous":"Graduation thank-you card with cap and diploma design and envelope","keepsake-box":"Engraved wooden keepsake box with names on the lid","name-necklace":"Personalized gold name bracelet worn on a wrist","tumbler":"White insulated graduation tumbler with clear lid, blue grad cap, Senior script and Class of 2027 banner","banner-kit":"Graduation party banner and photo backdrop reading Congratulations Graduate with gold balloons","party-pack":"Graduation party pack with plates, cups, napkins and gold cutlery","cap-gown":"Black graduation cap, gown and tassel set","diploma-frame":"Solid wood diploma frame for an 8.5 by 11 inch diploma","dorm-bedding":"Twin XL dorm bedding set — striped comforter and sham on a bed","dorm-storage":"Dorm under-bed storage bins with clothes and shoes inside","money-card":"Personalized wooden graduation money-holder card holding a rolled bill","tinggly-experience":"Tinggly Ultimate Collection experience gift box with a city skyline"};
+var CATS=["All","Announcements & Paper","Personalized Gifts","Party & Decor","Caps, Gowns & Frames","Dorm & Next Step","Keepsakes & Money Gifts"];
+var activeCat="All", myList=[];
+var grid=document.getElementById('grid'), pills=document.getElementById('pills');
+CATS.forEach(function(c){var b=document.createElement('button');b.className='pill'+(c==='All'?' active':'');b.textContent=c;b.onclick=function(){activeCat=c;document.querySelectorAll('.pill').forEach(function(p){p.classList.toggle('active',p.textContent===c)});render();};pills.appendChild(b);});
+document.querySelectorAll('.dept').forEach(function(d){d.addEventListener('click',function(){var c=d.getAttribute('data-cat');if(c==='all'){document.getElementById('under25').checked=true;activeCat='All';}else{activeCat=c;}document.querySelectorAll('.pill').forEach(function(p){p.classList.toggle('active',p.textContent===activeCat)});render();document.getElementById('finds').scrollIntoView({behavior:'smooth'});});});
+function money(n){return '$'+n.toFixed(2);}
+function toast(msg){var t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');setTimeout(function(){t.classList.remove('show')},2200);}
+function render(){
+ var q=(document.getElementById('search').value||'').toLowerCase();
+ var under=document.getElementById('under25').checked;
+ var sort=document.getElementById('sort').value;
+ var list=PRODUCTS.filter(function(p){return (activeCat==='All'||p.cat===activeCat)&&(!under||p.low<=25)&&(p.name+' '+p.cat+' '+p.desc).toLowerCase().indexOf(q)>-1;});
+ if(sort==='low')list.sort(function(a,b){return a.mid-b.mid}); if(sort==='high')list.sort(function(a,b){return b.mid-a.mid});
+ if(sort==='name')list.sort(function(a,b){return a.name.localeCompare(b.name)});
+ grid.innerHTML=''; document.getElementById('noResults').style.display=list.length?'none':'block';
+ var lastPath=null;
+ // Keep grouped order: college first, then work, while preserving chosen sort within each group
+ var grouped=list.slice().sort(function(a,b){var pa=PATH_OF[a.id]==='college'?0:1;var pb=PATH_OF[b.id]==='college'?0:1;return pa-pb;});
+ if(sort==='featured'){grouped=list.slice().sort(function(a,b){var pa=PATH_OF[a.id]==='college'?0:1;var pb=PATH_OF[b.id]==='college'?0:1;if(pa!==pb)return pa-pb;return PRODUCTS.indexOf(a)-PRODUCTS.indexOf(b);});}
+ grouped.forEach(function(p){
+  var path=PATH_OF[p.id]||'college';
+  if(path!==lastPath){lastPath=path;var head=document.createElement('div');head.className='path-heading';head.innerHTML='<h3>'+PATH_LABEL[path]+'</h3><p>'+PATH_NOTE[path]+'</p>';grid.appendChild(head);}
+  var inList=myList.indexOf(p.id)>-1;
+  var primaryRetailer=(p.where||'').split('•')[0].trim();
+  var storeUrl=STORE_URLS[primaryRetailer]||'';
+  var el=document.createElement('article');el.className='card';
+  el.innerHTML='<img class="card-photo" src="'+(IMG_OF[p.id]||'')+'" alt="'+(ALT_OF[p.id]||p.name)+'" loading="lazy"><div class="card-top"><span class="badge '+p.badgeClass+'">'+p.badge+'</span><span class="who">'+p.who+'</span></div><div class="cat">'+p.cat+'</div><h3>'+p.name+'</h3><p>'+p.desc+'</p><div class="price">'+money(p.low)+' – '+money(p.high)+'<small>Typical range — check the store for today\'s price</small></div><div class="where">Find it at: '+p.where+'</div><div class="card-actions"><button class="btn '+(inList?'btn-ghost':'btn-navy')+' btn-sm" data-add="'+p.id+'">'+(inList?'✓ On my list':'＋ Add to list')+'</button>'+(storeUrl?'<a class="btn btn-ghost btn-sm" href="'+storeUrl+'" target="_blank" rel="noopener">Check at '+primaryRetailer+'</a>':'')+'</div>';
+  grid.appendChild(el);
+ });
+ grid.querySelectorAll('[data-add]').forEach(function(btn){btn.addEventListener('click',function(){toggleList(btn.getAttribute('data-add'));});});
+}
+function toggleList(id){var i=myList.indexOf(id);if(i>-1){myList.splice(i,1);toast('Removed from your list');}else{myList.push(id);toast('Added to your graduation list');}render();renderList();}
+function renderList(){
+ var box=document.getElementById('listItems'), totalEl=document.getElementById('listTotal');
+ if(!myList.length){box.innerHTML='<p class="empty">Your list is empty. Add a find above to get started.</p>';totalEl.textContent='';return;}
+ var total=0; box.innerHTML='';
+ myList.forEach(function(id){var p=PRODUCTS.find(function(x){return x.id===id});total+=p.mid;var row=document.createElement('div');row.className='list-item';row.innerHTML='<span><strong>'+p.name+'</strong><br><small style="color:var(--muted)">'+money(p.low)+' – '+money(p.high)+' • '+p.where+'</small></span><span style="white-space:nowrap;font-weight:800">~'+money(p.mid)+' <button data-rm="'+p.id+'" aria-label="Remove">✕</button></span>';box.appendChild(row);});
+ totalEl.textContent='Estimated total: ~'+money(total);
+ box.querySelectorAll('[data-rm]').forEach(function(b){b.addEventListener('click',function(){toggleList(b.getAttribute('data-rm'));});});
+}
+document.getElementById('search').addEventListener('input',render);
+document.getElementById('sort').addEventListener('change',render);
+document.getElementById('under25').addEventListener('change',render);
+document.getElementById('addBundle').addEventListener('click',function(){['announcements','diploma-frame','tumbler'].forEach(function(id){if(myList.indexOf(id)===-1)myList.push(id);});render();renderList();toast('Announce-It Bundle added');document.getElementById('mylist').scrollIntoView({behavior:'smooth'});});
+document.getElementById('clearList').addEventListener('click',function(){myList=[];render();renderList();toast('List cleared');});
+document.getElementById('copyList').addEventListener('click',function(){
+ if(!myList.length){toast('Your list is empty — add something first');return;}
+ var lines=['My Graduation List — Owners Inc. Graduation Finds',''];
+ var total=0; myList.forEach(function(id){var p=PRODUCTS.find(function(x){return x.id===id});total+=p.mid;lines.push('• '+p.name+' — '+money(p.low)+'–'+money(p.high)+' — '+p.where);});
+ lines.push('','Estimated total: ~'+money(total));
+ var txt=lines.join('\n');
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(function(){toast('List copied — paste it anywhere');},function(){fallbackCopy(txt);});}else{fallbackCopy(txt);}
+});
+function fallbackCopy(txt){var ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');toast('List copied — paste it anywhere');}catch(e){toast('Copy blocked — screenshot your list instead');}document.body.removeChild(ta);}
+(function(){var now=new Date();now.setHours(0,0,0,0);var target=new Date(now.getFullYear(),4,15);if(now>target)target=new Date(now.getFullYear()+1,4,15);var days=Math.ceil((target-now)/86400000);document.getElementById('cd-days').textContent=days;})();
+render(); renderList();
+</script>
+
+<script>
+/* Scroll-free browsing (S8) — TVs/Golf/Everything-Store pattern: the whole sticky
+   top stack slides away on scroll down and eases back on scroll up. Passive,
+   rAF-throttled listener, ~8px hysteresis, forced visible at/above the stack's
+   natural offsetTop. Category jumps hide the stack first so the category's
+   product pictures fill the screen. */
+(function(){
+  var bar=document.querySelector(".topbar");
+  if(!bar) return;
+  var natural=bar.offsetTop;
+  function remeasure(){ if(window.scrollY<=natural+2) natural=bar.offsetTop; }
+  window.addEventListener("resize",remeasure,{passive:true});
+  window.addEventListener("load",remeasure);
+  var lastY=window.scrollY, ticking=false;
+  function update(){
+    var y=window.scrollY;
+    if(y<=natural+2){ bar.classList.remove("is-hidden"); lastY=y; }
+    else if(y-lastY>=8){ bar.classList.add("is-hidden"); lastY=y; }
+    else if(lastY-y>=8){ bar.classList.remove("is-hidden"); lastY=y; }
+    ticking=false;
+  }
+  window.addEventListener("scroll",function(){ if(!ticking){ ticking=true; window.requestAnimationFrame(update); } },{passive:true});
+  document.addEventListener("click",function(e){
+    if(e.target && e.target.closest && e.target.closest('.topbar a[href^="#"]')) bar.classList.add("is-hidden");
+  });
+})();
+</script>
+</body>
+</html>
