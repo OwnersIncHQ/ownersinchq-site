@@ -263,6 +263,19 @@ footer{background:#ffffff;margin-top:28px;border-top:6px solid var(--green)}
 .capture{position:relative;border-radius:22px;overflow:hidden;margin:24px 0 6px;box-shadow:0 10px 30px rgba(20,40,25,.16);background:#e9f2ea}
 .capture-in{position:relative;padding:24px 22px}
 .missionline{font-size:1.05rem;font-weight:600;color:#243528;margin:20px 0 2px}
+.heroband{position:relative;overflow:hidden;background:#111}
+.heroband-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:0}
+.heroband-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,25,15,.85),rgba(10,25,15,.58) 62%,rgba(10,25,15,.38));z-index:1}
+.heroband-in{position:relative;z-index:2;max-width:1180px;margin:0 auto;padding:22px 18px 24px}
+.heroband .mission{color:#fff;font-size:1.28rem;font-weight:800;line-height:1.4;max-width:840px;text-shadow:0 2px 10px rgba(0,0,0,.5)}
+.heroband-btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px}
+.hb-btn{display:inline-block;font-weight:900;font-size:1.02rem;text-decoration:none;padding:13px 26px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.hb-deals{background:var(--yellow);color:#111 !important}
+.hb-merch{background:var(--green);color:#fff !important}
+.hb-book{background:#fff;color:var(--green-d) !important;border:2px solid var(--green)}
+.herowrap{max-width:1180px;margin:0 auto;padding:0 18px}
+.herowrap .capture{margin-top:16px}
+@media (max-width:640px){.heroband-in{padding:18px 16px 20px}.heroband .mission{font-size:1.1rem}.hb-btn{padding:12px 20px;font-size:.97rem}.herowrap{padding:0 14px}}
 .jumprow{max-width:1180px;margin:14px auto 0;padding:0 18px;display:flex;gap:9px;flex-wrap:wrap}
 .jump{flex:1 1 auto;text-align:center;background:var(--green);color:#fff !important;font-weight:800;font-size:.98rem;text-decoration:none;padding:12px 10px;border-radius:999px;box-shadow:0 5px 14px rgba(29,122,58,.30);white-space:nowrap}
 .jump.alt{background:#fff;color:var(--green-d) !important;border:2px solid var(--green);box-shadow:0 4px 12px rgba(20,40,25,.12)}
@@ -326,6 +339,30 @@ footer{background:#ffffff;margin-top:28px;border-top:6px solid var(--green)}
 <p class="promise">Real people. Hand-checked prices. Products worth your money.</p>
 </div>
 </header>
+<section class="heroband" aria-label="Welcome to Owners Inc.">
+<img class="heroband-bg" src="/assets/brand/logo-painting.jpg" alt="" aria-hidden="true">
+<div class="heroband-shade" aria-hidden="true"></div>
+<div class="heroband-in">
+<p class="mission">Owners Inc. is a family-owned home for the curious — where we wind down together, lift up local owners, and build something that lasts.</p>
+<div class="heroband-btns">
+<a class="hb-btn hb-deals" href="#deals">Shop Deals</a>
+<a class="hb-btn hb-merch" href="https://owners-inc-shop.fourthwall.com" target="_blank" rel="noopener">Shop Merch</a>
+<a class="hb-btn hb-book" href="https://ownersinchq.com/bookkeeping-services/">Bookkeeping</a>
+</div>
+</div>
+</section>
+<div class="herowrap">
+<section class="capture" id="deals-email">
+<div class="capture-in">
+<h2>Get the best finds by email — free</h2>
+<p>The same hand-checked deals from this page, sent as one short roundup when the deals are good. Join free on Substack, or jump into the Facebook Group where the finds land first.</p>
+<div class="capture-btns"><a class="btn-sub" href="https://ownersinc.substack.com" target="_blank" rel="noopener">Subscribe free on Substack</a><a class="btn-group" href="https://www.facebook.com/groups/1329634792542874" target="_blank" rel="noopener">Join the Facebook Group</a></div>
+<p>Hunting something specific? Tell us the product — <a href="mailto:hello@ownersinchq.com?subject=Deal%20alert%20request">email us its name</a> and we’ll email you when it goes on sale.</p>
+<p class="small">Free either way. No spam, no selling your address — unsubscribe anytime.</p>
+<script async data-uid="76a96b03eb" src="https://owners-inc.kit.com/76a96b03eb/index.js"></script>
+</div>
+</section>
+</div>
 <nav class="jumprow" aria-label="Jump to a section">
 <a class="jump" href="/store/">Shop All Stores</a>
 <a class="jump" href="#deals">Today's Top Deals</a>
@@ -475,16 +512,6 @@ footer{background:#ffffff;margin-top:28px;border-top:6px solid var(--green)}
 <a class="hub" href="/cyber-monday/"><img src="/assets/electronics/living-room-tvs.jpg" alt="Cyber Monday deals" loading="lazy"><span>Cyber Monday</span></a>
 </div>
 <p class="missionline">Owners Inc. is a family-owned home for the curious — where we wind down together, lift up local owners, and build something that lasts.</p>
-<section class="capture" id="deals-email">
-<div class="capture-in">
-<h2>Get the best finds by email — free</h2>
-<p>The same hand-checked deals from this page, sent as one short roundup when the deals are good. Join free on Substack, or jump into the Facebook Group where the finds land first.</p>
-<div class="capture-btns"><a class="btn-sub" href="https://ownersinc.substack.com" target="_blank" rel="noopener">Subscribe free on Substack</a><a class="btn-group" href="https://www.facebook.com/groups/1329634792542874" target="_blank" rel="noopener">Join the Facebook Group</a></div>
-<p>Hunting something specific? Tell us the product — <a href="mailto:hello@ownersinchq.com?subject=Deal%20alert%20request">email us its name</a> and we’ll email you when it goes on sale.</p>
-<p class="small">Free either way. No spam, no selling your address — unsubscribe anytime.</p>
-<script async data-uid="76a96b03eb" src="https://owners-inc.kit.com/76a96b03eb/index.js"></script>
-</div>
-</section>
 <div class="trustline"><span><b>Family-owned</b> in Hastings, Minnesota</span><span><b>Real people, real phone:</b> (651) 314-9387</span><span><b>Every price checked by hand</b> at the retailer</span><span><b>Was-prices shown only</b> where the store itself lists them</span></div>
 <h2 class="sec-title">Shop by store</h2>
 <div class="chips">
