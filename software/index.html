@@ -1,0 +1,974 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Software — Owners Inc.</title>
+    <meta name="description" content="Plain-English picks for business software: SEO, stores, invoicing, security and more — what each tool does, who it is for, real prices checked Dec 3, 2026, and free-trial notes." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #f2f9ec;
+        --surface: #ffffff;
+        --surface-2: #e9f5df;
+        --ink: #18230f;
+        --ink-soft: #44523b;
+        --ink-faint: #6d7c62;
+        --line: #d5e3c8;
+        --accent: #e2480a;
+        --accent-ink: #bc3a06;
+        --accent-soft: #ffe7d6;
+        --deal: #d97a06;
+        --deal-soft: #fff0cf;
+        --deal-ink: #92500a;
+        --chip: #e6efdc;
+        --sun: #ffc531;
+        --coral: #ff4b2e;
+        --sky: #2e7cf6;
+        --lime: #2fae5f;
+        --shadow: 0 1px 2px rgba(24, 35, 15, .06), 0 10px 26px rgba(24, 35, 15, .09);
+        --radius: 14px;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0d130a;
+          --surface: #171f13;
+          --surface-2: #1f2a18;
+          --ink: #f2f6ea;
+          --ink-soft: #bcc9ae;
+          --ink-faint: #8b9a7d;
+          --line: #2e3d24;
+          --accent: #ff8a50;
+          --accent-ink: #ffab85;
+          --accent-soft: #3a2312;
+          --deal: #f2b04e;
+          --deal-soft: #33260d;
+          --deal-ink: #f5c877;
+          --chip: #22301a;
+          --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 8px 24px rgba(0, 0, 0, .35);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        * { transition: none !important; animation: none !important; }
+      }
+      body {
+        margin: 0;
+        background-color: var(--bg);
+        background-image:
+          radial-gradient(rgba(255, 75, 46, .10) 1.6px, transparent 1.9px),
+          radial-gradient(rgba(46, 124, 246, .10) 1.6px, transparent 1.9px);
+        background-size: 26px 26px;
+        background-position: 0 0, 13px 13px;
+        color: var(--ink);
+        font-family: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+        line-height: 1.55;
+        -webkit-font-smoothing: antialiased;
+      }
+      .mono { font-family: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace; }
+      h1, h2, .deal-banner h3, .guide h3, .card h3, .finder-result h3, .panel h3 {
+        font-family: "Bricolage Grotesque", "IBM Plex Sans", system-ui, sans-serif;
+      }
+      a { color: var(--accent-ink); }
+      .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+
+      /* ---------- Hero ---------- */
+      .hero {
+        position: relative; overflow: hidden; margin-top: 14px;
+        border-radius: 20px; min-height: 440px;
+        display: flex; align-items: flex-end;
+        padding: 48px 44px;
+        background: #e8e2d4 url("assets/hero.jpg") center 30% / cover no-repeat;
+        color: var(--ink);
+      }
+      .hero::before {
+        content: ""; position: absolute; inset: 0; pointer-events: none;
+        background: linear-gradient(to top, rgba(255, 253, 246, .96) 0%, rgba(255, 253, 246, .88) 30%, rgba(255, 253, 246, .38) 55%, rgba(255, 253, 246, 0) 72%);
+      }
+      .hero-inner { position: relative; z-index: 1; max-width: 640px; }
+      .hero-slogan {
+        display: block;
+        font-family: "Bricolage Grotesque", "IBM Plex Sans", sans-serif; font-size: clamp(19px, 2.6vw, 24px); font-weight: 800;
+        letter-spacing: -0.01em; color: var(--accent-ink); margin-bottom: 10px;
+      }
+      .hero-brand {
+        display: block;
+        font-family: "IBM Plex Mono", monospace; font-size: 12.5px; font-weight: 600;
+        letter-spacing: .14em; text-transform: uppercase;
+        color: var(--ink-soft); margin-bottom: 12px;
+      }
+      .hero h1 {
+        font-size: clamp(32px, 5vw, 48px); line-height: 1.08; letter-spacing: -0.015em;
+        margin: 0 0 14px; font-weight: 800; color: var(--ink);
+      }
+      .hero p.lede {
+        font-size: clamp(16px, 2vw, 18.5px); line-height: 1.55; font-weight: 500;
+        color: var(--ink-soft); max-width: 58ch; margin: 0;
+      }
+      @media (max-width: 640px) {
+        .hero { padding: 40px 22px 34px; min-height: 480px; border-radius: 16px; }
+        .hero::before { background: linear-gradient(to top, rgba(255, 253, 246, .97) 0%, rgba(255, 253, 246, .92) 42%, rgba(255, 253, 246, .45) 68%, rgba(255, 253, 246, 0) 84%); }
+      }
+      .ftc-top {
+        margin-top: 26px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+        padding: 11px 16px; font-size: 13px; color: var(--ink-soft); box-shadow: var(--shadow);
+      }
+      .ftc-top strong { color: var(--ink); }
+
+      .checked-bar {
+        margin-top: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+        padding: 12px 16px; font-size: 13.5px; color: var(--ink-soft); box-shadow: var(--shadow);
+      }
+      .checked-bar strong { color: var(--ink); }
+      .team-toggle { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 14px 0 4px; }
+      .team-toggle .t-label { font-weight: 600; font-size: 14px; margin-right: 4px; }
+      .team-toggle .t-note { flex-basis: 100%; font-size: 13px; color: var(--ink-faint); }
+      .card .detail { font-size: 13.5px; border-radius: 9px; padding: 9px 11px; margin: 0; }
+      .card .detail strong { display: block; font-size: 12px; letter-spacing: .04em; text-transform: uppercase; margin-bottom: 2px; }
+      .card .detail.free { background: color-mix(in srgb, var(--lime) 11%, var(--surface)); color: var(--ink-soft); }
+      .card .detail.free strong { color: color-mix(in srgb, var(--lime) 62%, var(--ink)); }
+      .card .detail.watch { background: var(--deal-soft); color: var(--ink-soft); }
+      .card .detail.watch strong { color: var(--deal-ink); }
+      .checklist { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+      .checklist li { display: flex; gap: 10px; font-size: 14.5px; color: var(--ink-soft); }
+      .checklist li::before { content: "☐"; flex: none; font-size: 17px; line-height: 1.3; color: var(--accent-ink); }
+      .checklist li strong { color: var(--ink); }
+
+      /* ---------- Sections ---------- */
+      section { padding: 40px 0 8px; }
+      .sec-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 6px; }
+      h2 {
+        font-size: clamp(25px, 3.4vw, 33px); letter-spacing: -0.015em; margin: 0; line-height: 1.15; font-weight: 800;
+        background-image: linear-gradient(transparent 66%, color-mix(in srgb, var(--sun) 60%, transparent) 66%);
+        background-repeat: no-repeat; padding: 0 5px; margin-left: -5px;
+      }
+      .sec-sub { color: var(--ink-soft); max-width: 66ch; margin: 8px 0 20px; font-size: 15.5px; }
+
+      /* ---------- Deal of the week / stack builder ---------- */
+      .deal {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 18px;
+        box-shadow: var(--shadow); overflow: hidden;
+      }
+      .deal-banner {
+        background: linear-gradient(100deg, #ffc531 0%, #ff8a3c 100%); border-bottom: 2px solid #241a05;
+        padding: 18px 22px; display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: baseline; justify-content: space-between;
+      }
+      .deal-banner .tag {
+        font-family: "IBM Plex Mono", monospace; font-size: 12px; font-weight: 600; letter-spacing: .08em;
+        text-transform: uppercase; color: #ffe9b0; background: #18230f;
+        padding: 4px 10px; border-radius: 999px; display: inline-block; transform: rotate(-1deg);
+      }
+      .deal-banner h3 { margin: 6px 0 0; font-size: 23px; letter-spacing: -0.01em; color: #241a05; font-weight: 800; }
+      .deal-banner .deal-note { font-size: 14px; color: #4a3608; font-weight: 500; max-width: 46ch; }
+      .deal-body { padding: 8px 22px 22px; }
+      .stack-item {
+        display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px;
+        padding: 14px 0; border-bottom: 1px dashed var(--line);
+      }
+      .stack-item:last-of-type { border-bottom: none; }
+      .stack-item .who { flex: 1 1 220px; min-width: 200px; }
+      .stack-item .who strong { display: block; font-size: 16px; }
+      .stack-item .who span { font-size: 13.5px; color: var(--ink-soft); }
+      .stack-item .price { font-family: "IBM Plex Mono", monospace; font-size: 15px; white-space: nowrap; }
+      .stack-item .price small { display: block; font-size: 11.5px; color: var(--ink-faint); font-family: "IBM Plex Sans", sans-serif; }
+      /* Priced stack rows: the tool's own photo is the backdrop, copy floats over a light bottom shade */
+      .stack-item.photo-item { position: relative; overflow: hidden; align-items: flex-end; min-height: 132px; margin-top: 12px; padding: 20px 16px 16px; border: 1px solid var(--line); border-radius: 14px; color: #241a05; }
+      .stack-item.photo-item > .stack-photo { position: absolute; inset: 0; z-index: 0; width: 100%; height: 100%; object-fit: cover; }
+      .stack-item.photo-item > .stack-shade { position: absolute; inset: 0; z-index: 1; background: linear-gradient(to top, rgba(255,253,246,.94) 0%, rgba(255,253,246,.82) 52%, rgba(255,253,246,0) 84%); }
+      .stack-item.photo-item > * { position: relative; z-index: 2; }
+      .stack-item.photo-item .who span { color: #4a4234; }
+      .stack-item.photo-item .price small { color: #5a5142; }
+      .btn {
+        appearance: none; border: 1px solid var(--line); background: var(--surface-2); color: var(--ink);
+        font: 600 13.5px "IBM Plex Sans", sans-serif; padding: 8px 14px; border-radius: 999px; cursor: pointer;
+        transition: background .15s ease, border-color .15s ease;
+      }
+      .btn:hover { border-color: var(--accent); }
+      .btn.in { background: var(--accent); border-color: var(--accent); color: #fff; }
+      @media (prefers-color-scheme: dark) { .btn.in { color: #08130c; } }
+      .stack-totals {
+        display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px;
+      }
+      .total-box {
+        flex: 1 1 200px; background: var(--surface-2); border-radius: 12px; padding: 12px 16px;
+      }
+      .total-box .t-num { font-family: "IBM Plex Mono", monospace; font-size: 21px; font-weight: 600; }
+      .total-box .t-lbl { font-size: 12.5px; color: var(--ink-soft); }
+      .deal-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; align-items: center; }
+      .btn.primary { background: var(--ink); border-color: var(--ink); color: var(--sun); padding: 10px 18px; font-size: 14px; box-shadow: 3px 3px 0 var(--coral); }
+      @media (prefers-color-scheme: dark) { .btn.primary { background: #000000; border-color: #000000; } }
+      .copy-msg { font-size: 13.5px; color: var(--accent-ink); font-weight: 600; }
+      #stackText {
+        width: 100%; margin-top: 12px; border: 1px solid var(--line); border-radius: 10px;
+        background: var(--bg); color: var(--ink); font: 13px "IBM Plex Mono", monospace; padding: 10px 12px;
+      }
+
+      /* ---------- Finder ---------- */
+      .finder {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--shadow);
+        padding: 22px;
+      }
+      .q-block { margin-bottom: 20px; }
+      .q-block:last-of-type { margin-bottom: 6px; }
+      .q-label { font-weight: 600; font-size: 15.5px; margin-bottom: 10px; }
+      .q-label .q-num { font-family: "IBM Plex Mono", monospace; color: var(--accent-ink); margin-right: 8px; }
+      .opts { display: flex; flex-wrap: wrap; gap: 8px; }
+      .opt {
+        appearance: none; cursor: pointer; border: 1px solid var(--line); background: var(--bg);
+        color: var(--ink); padding: 9px 15px; border-radius: 999px; font: 500 14px "IBM Plex Sans", sans-serif;
+        transition: border-color .15s ease, background .15s ease;
+      }
+      .opt:hover { border-color: var(--accent); }
+      .opt.sel { background: var(--accent-soft); border-color: var(--accent); color: var(--accent-ink); font-weight: 600; }
+      .finder-result {
+        margin-top: 18px; border-top: 1px dashed var(--line); padding-top: 16px; display: none;
+      }
+      .finder-result.show { display: block; }
+      .finder-result .fr-tag { font-family: "IBM Plex Mono", monospace; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent-ink); }
+      .finder-result h3 { margin: 4px 0 6px; font-size: 21px; }
+      .finder-result p { margin: 0 0 12px; color: var(--ink-soft); max-width: 62ch; }
+
+      /* ---------- Finds ---------- */
+      .controls {
+        display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 14px;
+      }
+      .search-box {
+        flex: 1 1 220px; display: flex; align-items: center; gap: 8px;
+        background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 0 16px;
+      }
+      .search-box input {
+        border: none; background: transparent; color: var(--ink); width: 100%;
+        font: 15px "IBM Plex Sans", sans-serif; padding: 11px 0; outline: none;
+      }
+      .search-box input::placeholder { color: var(--ink-faint); }
+      select.sort {
+        border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+        font: 500 14px "IBM Plex Sans", sans-serif; border-radius: 999px; padding: 10px 14px; cursor: pointer;
+      }
+      .toggle {
+        display: inline-flex; align-items: center; gap: 9px; cursor: pointer; user-select: none;
+        font-size: 14px; font-weight: 500;
+      }
+      .toggle .track {
+        width: 42px; height: 24px; border-radius: 999px; background: var(--chip); border: 1px solid var(--line);
+        position: relative; transition: background .15s ease; flex: none;
+      }
+      .toggle .track::after {
+        content: ""; position: absolute; top: 2px; left: 2px; width: 18px; height: 18px; border-radius: 50%;
+        background: var(--surface); border: 1px solid var(--line); transition: left .15s ease;
+      }
+      .toggle.on .track { background: var(--accent); }
+      .toggle.on .track::after { left: 20px; }
+      .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+      .chip-btn {
+        appearance: none; cursor: pointer; border: 1px solid var(--line); background: var(--surface);
+        color: var(--ink-soft); padding: 7px 14px; border-radius: 999px; font: 500 13.5px "IBM Plex Sans", sans-serif;
+      }
+      .chip-btn.sel { background: var(--ink); color: var(--bg); border-color: var(--ink); font-weight: 600; }
+      .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+      .card {
+        background: var(--surface); border: 1px solid var(--line); border-top: 5px solid var(--coral); border-radius: var(--radius);
+        box-shadow: var(--shadow); padding: 18px; display: flex; flex-direction: column; gap: 10px;
+      }
+      .grid .card:nth-child(4n+2) { border-top-color: var(--sky); }
+      .grid .card:nth-child(4n+3) { border-top-color: var(--lime); }
+      .grid .card:nth-child(4n) { border-top-color: var(--sun); }
+      .card-photo {
+        display: block; width: calc(100% + 36px); max-width: none; margin: -18px -18px 2px;
+        aspect-ratio: 16 / 10; object-fit: cover; object-position: top center;
+        background: var(--surface-2); border-bottom: 1px solid var(--line);
+      }
+      .card-top { display: flex; gap: 12px; align-items: flex-start; }
+      .tile {
+        width: 46px; height: 46px; flex: none; border-radius: 11px; display: grid; place-items: center;
+        background: color-mix(in srgb, var(--coral) 16%, var(--surface)); color: var(--accent-ink);
+        font-family: "IBM Plex Mono", monospace; font-weight: 600; font-size: 17px;
+      }
+      .grid .card:nth-child(4n+2) .tile { background: color-mix(in srgb, var(--sky) 18%, var(--surface)); color: color-mix(in srgb, var(--sky) 72%, var(--ink)); }
+      .grid .card:nth-child(4n+3) .tile { background: color-mix(in srgb, var(--lime) 18%, var(--surface)); color: color-mix(in srgb, var(--lime) 68%, var(--ink)); }
+      .grid .card:nth-child(4n) .tile { background: color-mix(in srgb, var(--sun) 26%, var(--surface)); color: color-mix(in srgb, var(--sun) 52%, var(--ink)); }
+      .card h3 { margin: 0; font-size: 18px; line-height: 1.2; }
+      .card .dept { font-size: 12px; font-family: "IBM Plex Mono", monospace; letter-spacing: .05em; text-transform: uppercase; color: var(--ink-faint); }
+      .card .what { margin: 0; font-size: 14.5px; color: var(--ink-soft); }
+      .card .rows { border-top: 1px dashed var(--line); padding-top: 10px; display: grid; gap: 6px; font-size: 13.5px; }
+      .card .rows .r { display: flex; justify-content: space-between; gap: 12px; }
+      .card .rows .r span:first-child { color: var(--ink-faint); }
+      .card .rows .r span:last-child { font-family: "IBM Plex Mono", monospace; font-weight: 500; text-align: right; }
+      .card .note { margin: 0; font-size: 13px; color: var(--ink-soft); background: var(--surface-2); border-radius: 9px; padding: 9px 11px; }
+      .card .card-actions { margin-top: auto; display: flex; gap: 8px; flex-wrap: wrap; padding-top: 4px; }
+      .visit {
+        display: inline-block; text-decoration: none; font-weight: 700; font-size: 14px;
+        border: 2px solid var(--accent); color: var(--accent-ink); padding: 8px 16px; border-radius: 999px;
+      }
+      .visit:hover { background: var(--accent); color: #ffffff; }
+      @media (prefers-color-scheme: dark) { .visit:hover { color: #1c0d02; } }
+      .add-btn.in { background: var(--accent); border-color: var(--accent); color: #fff; }
+      @media (prefers-color-scheme: dark) { .add-btn.in { color: #08130c; } }
+      .empty-msg { display: none; color: var(--ink-soft); padding: 24px 0; font-size: 15px; }
+      .result-count { font-size: 13.5px; color: var(--ink-faint); margin: 0 0 12px; font-family: "IBM Plex Mono", monospace; }
+
+      /* ---------- Guides ---------- */
+      .guides { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+      .guide { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; box-shadow: var(--shadow); }
+      .guides .guide:nth-child(1) { background: color-mix(in srgb, var(--sun) 13%, var(--surface)); }
+      .guides .guide:nth-child(2) { background: color-mix(in srgb, var(--sky) 10%, var(--surface)); }
+      .guides .guide:nth-child(3) { background: color-mix(in srgb, var(--lime) 11%, var(--surface)); }
+      .guide .g-num { font-family: "IBM Plex Mono", monospace; color: var(--accent-ink); font-size: 13px; font-weight: 600; }
+      .guide h3 { margin: 6px 0 8px; font-size: 18px; line-height: 1.25; }
+      .guide p { margin: 0; font-size: 14.5px; color: var(--ink-soft); }
+      .guide p + p { margin-top: 8px; }
+
+      /* ---------- Table ---------- */
+      .table-wrap { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
+      table { width: 100%; border-collapse: collapse; font-size: 14px; }
+      th, td { text-align: left; padding: 11px 14px; vertical-align: top; }
+      thead th { font-family: "IBM Plex Mono", monospace; font-size: 12px; letter-spacing: .05em; text-transform: uppercase; color: var(--ink-faint); border-bottom: 1px solid var(--line); background: var(--surface-2); }
+      tbody tr + tr td { border-top: 1px solid var(--line); }
+      td.num, td .num { font-family: "IBM Plex Mono", monospace; white-space: nowrap; }
+      td.prog { font-weight: 600; white-space: nowrap; }
+      .flag { color: var(--deal-ink); font-weight: 600; }
+      @media (max-width: 720px) {
+        .table-wrap { border: none; box-shadow: none; background: transparent; overflow: visible; }
+        table, tbody, tr, td { display: block; width: 100%; }
+        thead { display: none; }
+        tbody tr {
+          background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+          box-shadow: var(--shadow); padding: 12px 14px; margin-bottom: 12px;
+        }
+        tbody tr + tr td { border-top: none; }
+        td { padding: 3px 0; }
+        td::before {
+          content: attr(data-lbl); display: block; font-family: "IBM Plex Mono", monospace;
+          font-size: 11px; letter-spacing: .05em; text-transform: uppercase; color: var(--ink-faint); margin-bottom: 1px;
+        }
+        td.prog { font-size: 16px; }
+        td.prog::before { display: none; }
+      }
+
+      /* ---------- Skip list / honest math ---------- */
+      .two-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+      .panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 20px; }
+      .panel h3 { margin: 0 0 10px; font-size: 18px; }
+      .panel ul { margin: 0; padding-left: 18px; color: var(--ink-soft); font-size: 14.5px; display: grid; gap: 7px; }
+      .panel ul strong { color: var(--ink); }
+      .panel p { margin: 0; color: var(--ink-soft); font-size: 14.5px; }
+      .panel p + p { margin-top: 9px; }
+
+      footer { padding: 44px 0 56px; margin-top: 36px; border-top: 1px solid var(--line); }
+      footer p { font-size: 13.5px; color: var(--ink-faint); max-width: 72ch; margin: 0 0 10px; }
+      footer .foot-brand { font-family: "IBM Plex Mono", monospace; font-weight: 600; color: var(--ink-soft); font-size: 13px; letter-spacing: .04em; }
+      footer .foot-slogan {
+        font-family: "Bricolage Grotesque", "IBM Plex Sans", sans-serif; font-size: 19px; font-weight: 800;
+        color: var(--accent-ink); margin-top: 18px;
+      }
+      @media (max-width: 640px) {
+        .stack-item .price { white-space: normal; flex: 1 1 140px; }
+        .stack-item .who { flex-basis: 100%; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+
+      <!-- ================= FTC DISCLOSURE (TOP) ================= -->
+      <p class="ftc-top"><strong>Affiliate disclosure:</strong> Owners Inc. is an information site — we don't sell software. We may earn a commission if you buy through links on this page, at no extra cost to you. Prices shown were checked Dec 3, 2026 on each company's own pricing page; the price on the company's site is the one that counts.</p>
+
+      <!-- ================= HERO ================= -->
+      <div class="hero">
+        <div class="hero-inner">
+          <span class="hero-slogan">Owners Inc. Everybody's doing it.</span>
+          <span class="hero-brand">Owners Inc. — Software Picks</span>
+          <h1>Grab the right tool the first time — price and fine print up front.</h1>
+          <p class="lede">
+            Software is where one good pick pays for a year of everything else. These are the tools we'd
+            hand a friend starting a store, a site, or a one-person business — what each one does, who it's
+            for, what it costs, and what the free version actually gets you. No jargon, no runaround.
+          </p>
+        </div>
+      </div>
+
+      <p class="checked-bar"><strong>Checked Dec 3, 2026.</strong> Every price below was checked Dec 3, 2026 on the company's own pricing page, and every button goes straight to that pricing page. The price on the company's own site is the one that counts.</p>
+
+      <!-- ================= DEAL OF THE WEEK ================= -->
+      <section id="deal">
+        <div class="sec-head"><h2>Deal of the Week</h2></div>
+        <p class="sec-sub">One stack, four tools, everything a one-person business needs to sell online, get subscribers, write clean copy, and stay secure. Swap pieces in and out — the totals update as you build. Use the team-size toggle inside the builder to see the same stack priced for 3 or 5 people.</p>
+        <div class="deal">
+          <div class="deal-banner">
+            <div>
+              <span class="tag">Deal of the Week</span>
+              <h3>The One-Person Business Stack</h3>
+            </div>
+            <p class="deal-note">Pre-loaded below at the paid starting tiers. Free tiers exist for Kit and Grammarly; NordVPN's lowest price is a 2-year term paid up front.</p>
+          </div>
+          <div class="deal-body" id="stackBody"><!-- stack items rendered by JS --></div>
+        </div>
+      </section>
+
+      <!-- ================= FINDER ================= -->
+      <section id="finder">
+        <div class="sec-head"><h2>Tool Finder</h2></div>
+        <p class="sec-sub">Three questions, one honest recommendation. Answer all three and we'll point you at the tool that fits — free version first whenever there is one.</p>
+        <div class="finder">
+          <div class="q-block" data-q="goal">
+            <div class="q-label"><span class="q-num">Q1</span>What are you trying to do?</div>
+            <div class="opts">
+              <button class="opt" data-val="sell">Sell stuff online</button>
+              <button class="opt" data-val="found">Get found on Google</button>
+              <button class="opt" data-val="run">Run customers &amp; sales</button>
+              <button class="opt" data-val="money">Invoices &amp; books</button>
+              <button class="opt" data-val="secure">Stay private &amp; secure</button>
+              <button class="opt" data-val="write">Write &amp; get help</button>
+            </div>
+          </div>
+          <div class="q-block" data-q="budget">
+            <div class="q-label"><span class="q-num">Q2</span>What's the monthly budget?</div>
+            <div class="opts">
+              <button class="opt" data-val="free">Free only, for now</button>
+              <button class="opt" data-val="low">Under $25/mo</button>
+              <button class="opt" data-val="mid">$25–$75/mo</button>
+              <button class="opt" data-val="high">Whatever works</button>
+            </div>
+          </div>
+          <div class="q-block" data-q="style">
+            <div class="q-label"><span class="q-num">Q3</span>How do you want to start?</div>
+            <div class="opts">
+              <button class="opt" data-val="trial">Free trial first</button>
+              <button class="opt" data-val="simple">Simplest thing that works</button>
+              <button class="opt" data-val="grow">Room to grow into</button>
+            </div>
+          </div>
+          <div class="finder-result" id="finderResult">
+            <span class="fr-tag">Your match</span>
+            <h3 id="frName"></h3>
+            <p id="frWhy"></p>
+            <a class="visit" id="frLink" href="#" target="_blank" rel="noopener">Visit the site</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= CATEGORY FINDER ================= -->
+      <section id="categories">
+        <div class="sec-head"><h2>Find it by category</h2></div>
+        <p class="sec-sub">Every tool on this page, sorted by the job it does. The current price lives on each tool's card below and on the company's own site — plan prices checked Dec 3, 2026.</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Category</th><th>Best for</th><th>Tools on this page</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="prog" data-lbl="Category">SEO &amp; Marketing</td>
+                <td data-lbl="Best for">Getting found on Google, and growing an email list that actually buys</td>
+                <td data-lbl="Tools on this page">Semrush · Kit</td>
+              </tr>
+              <tr>
+                <td class="prog" data-lbl="Category">Websites &amp; Stores</td>
+                <td data-lbl="Best for">Launching a first website or online store without hiring a developer</td>
+                <td data-lbl="Tools on this page">Shopify · Bluehost · WordPress.com · Wix · Squarespace</td>
+              </tr>
+              <tr>
+                <td class="prog" data-lbl="Category">Customers &amp; Sales</td>
+                <td data-lbl="Best for">Keeping track of customers, emails, and deals in one place</td>
+                <td data-lbl="Tools on this page">HubSpot</td>
+              </tr>
+              <tr>
+                <td class="prog" data-lbl="Category">Money &amp; Admin</td>
+                <td data-lbl="Best for">Invoices and simple books for freelancers and small crews</td>
+                <td data-lbl="Tools on this page">FreshBooks</td>
+              </tr>
+              <tr>
+                <td class="prog" data-lbl="Category">Security &amp; Privacy</td>
+                <td data-lbl="Best for">Staying private and secure on public Wi-Fi and everyday browsing</td>
+                <td data-lbl="Tools on this page">NordVPN</td>
+              </tr>
+              <tr>
+                <td class="prog" data-lbl="Category">Writing &amp; Hiring Help</td>
+                <td data-lbl="Best for">Cleaner writing, and hiring a freelancer instead of learning everything yourself</td>
+                <td data-lbl="Tools on this page">Grammarly · Fiverr</td>
+              </tr>
+              <tr>
+                <td class="prog" data-lbl="Category">Lifetime deals</td>
+                <td data-lbl="Best for">One single payment instead of a monthly subscription — sold through deal marketplaces, not on the tools above</td>
+                <td data-lbl="Tools on this page">None of the twelve featured tools is a lifetime deal</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ================= FINDS ================= -->
+      <section id="finds">
+        <div class="sec-head"><h2>The finds</h2></div>
+        <p class="sec-sub">Twelve tools worth your time, checked Dec 3, 2026. Each card shows what the tool does, who it's for, what you'd pay, what the free version gets you, and one watch-out — and its button goes straight to the company's own pricing page.</p>
+        <div class="controls">
+          <label class="search-box">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input type="search" id="searchInput" placeholder="Search tools — try “invoice” or “VPN”" aria-label="Search tools" />
+          </label>
+          <select class="sort" id="sortSelect" aria-label="Sort finds">
+            <option value="featured">Sort: Featured</option>
+            <option value="priceAsc">Price: low to high</option>
+            <option value="priceDesc">Price: high to low</option>
+            <option value="nameAsc">Name: A to Z</option>
+          </select>
+          <button class="toggle" id="cheapToggle" aria-pressed="false"><span class="track"></span>Starts under $50/mo</button>
+        </div>
+        <div class="chips" id="deptChips"><!-- rendered by JS --></div>
+        <p class="result-count" id="resultCount"></p>
+        <div class="grid" id="findsGrid"><!-- rendered by JS --></div>
+        <p class="empty-msg" id="emptyMsg">Nothing matches that. Clear the search or pick a different department.</p>
+      </section>
+
+      <!-- ================= GUIDES ================= -->
+      <section id="guides">
+        <div class="sec-head"><h2>Three things to know before you pay for software</h2></div>
+        <p class="sec-sub">Short version of everything we wish someone had told us first.</p>
+        <div class="guides">
+          <article class="guide">
+            <span class="g-num">GUIDE 01</span>
+            <h3>Start on the free tier, upgrade when it pinches</h3>
+            <p>Most tools on this page start free or with a free trial: HubSpot's CRM, Kit, and Grammarly all have real free versions, and the rest offer trials or a cheap first month. Start there, with your real work — not a demo project you invented for the test.</p>
+            <p>Upgrade only when the free version actually stops you: a feature you need is locked, a limit keeps getting in the way, or you're spending more time working around the tool than working in it. Paying early for headroom you might never use is the most common software overspend there is.</p>
+          </article>
+          <article class="guide">
+            <span class="g-num">GUIDE 02</span>
+            <h3>Monthly first, annual when you're sure</h3>
+            <p>Annual billing is almost always cheaper per month — Grammarly Pro is $12/mo billed yearly against $30 month-to-month, and WordPress.com's Personal plan is $4/mo billed yearly against $9 monthly. That discount is real, but only if you're still using the tool in month six.</p>
+            <p>Practical upshot: pay monthly for the first month or two, even at the higher rate. Once a tool is part of your weekly routine, switch to annual and pocket the difference.</p>
+          </article>
+          <article class="guide">
+            <span class="g-num">GUIDE 03</span>
+            <h3>Free first, annual never (until you're sure)</h3>
+            <p>Almost everything on this page has a free tier or a trial: HubSpot's CRM is free forever, Shopify trials run cheap, Grammarly and Kit both start at $0. Use them. A tool you haven't tested with your real work is a guess.</p>
+            <p>And pay monthly at first, even though annual billing is cheaper per month. Two months of monthly tells you whether you'll actually open the thing — then switch to annual and pocket the discount.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ================= LIFETIME DEAL GUIDE ================= -->
+      <section id="lifetime">
+        <div class="sec-head"><h2>Lifetime deal — read this first</h2></div>
+        <p class="sec-sub">Sooner or later a deal site will offer you a tool "for life" for one payment instead of a monthly bill. Some of those deals are genuinely great. Some are a countdown. Run these four checks before any lifetime deal gets your money.</p>
+        <div class="two-col">
+          <div class="panel">
+            <h3>What "lifetime" really means</h3>
+            <ul>
+              <li><strong>It's the life of the product, not your life.</strong> If the company shuts the tool down, gets bought and sunsets it, or folds, the "lifetime" ends with it — no refunds years later.</li>
+              <li><strong>Check the refund window before you pay.</strong> Lifetime deals usually come with a short try-it window. Put the last refund day on your calendar the day you buy, and actually test the tool before it passes.</li>
+            </ul>
+          </div>
+          <div class="panel">
+            <h3>Seats, limits &amp; staying power</h3>
+            <ul>
+              <li><strong>Count the seats and limits.</strong> How many users, sites, projects, or how much usage does the deal actually include? Are future updates part of it, or just the version that exists today? A cheap deal that's capped below what you need is no deal.</li>
+              <li><strong>Weigh the company's longevity.</strong> How long has it been around, and does it have paying monthly customers beyond deal buyers? A lifetime deal from a brand-new company is a bet, so only pay what you could shrug off losing — and never make a lifetime-deal tool the one thing your business can't run without.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="panel" style="margin-top:16px">
+          <h3>Before you pay: the lifetime-deal checklist</h3>
+          <ul class="checklist">
+            <li><span><strong>Check the refund window.</strong> How many days do you have to change your mind? Put the last refund day on your calendar the day you buy, and test the tool on real work before it passes.</span></li>
+            <li><span><strong>Read the tier table for contradictions.</strong> Compare the deal page's tier table line by line — seats, limits, and features. If the headline promises more than the tier table delivers, the tier table is the one that counts.</span></li>
+            <li><span><strong>Watch for add-on fees.</strong> What costs extra after the one payment — extra seats, extra sites or projects, storage, or features held back for a monthly plan?</span></li>
+            <li><span><strong>Count bring-your-own-key costs.</strong> If the deal makes you bring your own API key or pay a third-party service to make it work, add that running cost to the deal price before you judge it.</span></li>
+            <li><span><strong>Ask: “will I still use this in a year?”</strong> If the honest answer is maybe not, a monthly plan you can cancel beats a lifetime payment you can't get back.</span></li>
+          </ul>
+        </div>
+        <p class="sec-sub" style="margin-top:14px">And one mix-up to avoid: none of the twelve subscription tools on this page is a lifetime deal. A discounted annual or multi-year plan — like a 2-year VPN term paid up front — is still a term that renews, not a lifetime. The word on the checkout page is the one that counts.</p>
+      </section>
+
+      <!-- ================= SKIP / HONEST MATH ================= -->
+      <section id="honest">
+        <div class="two-col">
+          <div class="panel">
+            <h3>Don't fall for these</h3>
+            <ul>
+              <li><strong>Paying annual before you've tried it.</strong> The yearly discount is only a saving if you're still using the tool in month six — start monthly or on the free tier.</li>
+              <li><strong>Buying the top tier first.</strong> Start on the cheapest plan that does the job. Every tool here lets you upgrade later; downgrading is the painful direction.</li>
+              <li><strong>Ignoring the renewal price.</strong> Intro prices — Bluehost's especially — renew higher. Check the renewal rate on the pricing page before you check out, not after year one.</li>
+              <li><strong>Paying for seats you don't have.</strong> Per-seat tools like HubSpot add up fast. Count the people who will actually log in before you pick a tier.</li>
+              <li><strong>Skipping the watch-outs.</strong> Every card above has one — client limits, template lock-in, list-size pricing. Two minutes reading them beats a month of buyer's remorse.</li>
+            </ul>
+          </div>
+          <div class="panel">
+            <h3>The simple way to choose</h3>
+            <p>Pick the one job you need done this month, start the free tier or trial of the tool built for that job, and run your real work through it for a week. If it saves you time every time you open it, it's worth paying for. If you have to remind yourself to use it, it isn't — no matter how good the deal looks.</p>
+            <p>One tool at a time beats a stack of five you half-use. Add the next one only when the first is earning its keep.</p>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        <p class="foot-brand">OWNERS INC.</p>
+        <p>Questions about a pick on this page? Email us at <a href="mailto:hello@ownersinchq.com">hello@ownersinchq.com</a> or call or text Owners Inc. at <a href="tel:+16513149387">(651) 314-9387</a>.</p>
+        <p><strong>Affiliate disclosure:</strong>
+          Owners Inc. is an information site — we don't sell software. The tools above are sold by the companies
+          themselves. We may earn a commission if you buy through links on this page, at no extra cost to you.
+          Prices shown were checked Dec 3, 2026 on each company's own pricing page; the price on the company's
+          site is the one that counts.
+        </p>
+        <p>Prices and plans change without notice. If a number here decides anything for you, confirm it on the company's own pricing page first — we do the same before we list one.</p>
+        <p class="foot-slogan">Owners Inc. Everybody's doing it.</p>
+      </footer>
+    </main>
+
+    <script>
+      // ---------------- Data ----------------
+      var FINDS = [
+        {
+          id: "semrush", img: "semrush.webp", name: "Semrush", initials: "Se", dept: "SEO & Marketing",
+          what: "The all-in-one toolkit for getting found on Google — keyword research, site audits, and a clear view of what competitors rank for.",
+          priceLabel: "$139–$299/mo", priceFrom: 139,
+          url: "https://www.semrush.com/pricing/",
+          free: "A limited free plan and a free trial are available — start there with a real list of keywords you want to rank for.",
+          watch: "It's the priciest tool on this page — run the free trial on a real keyword list before you pay a cent.",
+          note: "Check first: it's the priciest tool on this page — run the free trial on a real keyword list before you pay a cent."
+        },
+        {
+          id: "hubspot", img: "hubspot.jpg", name: "HubSpot", initials: "Hs", dept: "Customers & Sales",
+          what: "A CRM that tracks customers, emails, and deals in one place. The free version is genuinely useful — most one-person businesses never outgrow it.",
+          priceLabel: "Free · paid from $20/mo/seat", priceFrom: 0, stackMonthly: 20,
+          url: "https://www.hubspot.com/pricing",
+          free: "The CRM is free forever — track customers, emails, and deals in one place. Most one-person businesses never outgrow the free version.",
+          watch: "Per-seat pricing adds up as you add people — price the tier above, too, before you commit.",
+          note: "Check first: per-seat pricing adds up as you add people — price the tier above, too, before you commit."
+        },
+        {
+          id: "kit", img: "kit.png", name: "Kit", initials: "Ki", dept: "SEO & Marketing",
+          what: "Email marketing built for creators — newsletters, sign-up forms, and automated sequences without the enterprise bloat. (Formerly ConvertKit.)",
+          priceLabel: "Free · paid from $39/mo", priceFrom: 0, stackMonthly: 39,
+          url: "https://kit.com/pricing",
+          free: "Free plan covers up to 10,000 subscribers, with Kit branding.",
+          watch: "Paid price scales with your list size — the bill grows as your subscribers do.",
+          note: "Check first: the free plan covers up to 10,000 subscribers with Kit branding. Paid price scales with your list size."
+        },
+        {
+          id: "shopify", img: "shopify.jpg", name: "Shopify", initials: "Sh", dept: "Websites & Stores",
+          what: "The store platform that just works — products, payments, shipping, and checkout handled. If you're selling physical goods, start here.",
+          priceLabel: "$39–$399/mo", priceFrom: 39,
+          url: "https://www.shopify.com/pricing",
+          free: "No free plan — a cheap trial lets you build the store before you pay full price.",
+          watch: "Apps and themes add monthly costs on top of the plan. Budget for one or two paid apps, not ten.",
+          note: "Check first: apps and themes add monthly costs on top of the plan. Budget for one or two paid apps, not ten."
+        },
+        {
+          id: "bluehost", img: "bluehost.jpg", name: "Bluehost", initials: "Bl", dept: "Websites & Stores",
+          what: "Web hosting with one-click WordPress installs and a free domain for the first year. The standard first home for a WordPress site.",
+          priceLabel: "From $4.24/mo intro", priceFrom: 4.24,
+          url: "https://www.bluehost.com/pricing/web-hosting",
+          free: "No free plan — the intro price includes a free domain for the first year.",
+          watch: "Intro prices renew higher — check the renewal rate before you check out.",
+          note: "Check first: intro prices renew higher — check the renewal rate before you check out, not after year one."
+        },
+        {
+          id: "wordpress", img: "wordpress.jpg", name: "WordPress.com", initials: "Wp", dept: "Websites & Stores",
+          what: "Managed WordPress hosting — the world's most-used site platform without the server headaches. Good for blogs, portfolios, and business sites.",
+          priceLabel: "$4–$45/mo, billed yearly", priceFrom: 4,
+          url: "https://wordpress.com/pricing",
+          free: "Free plan available — it carries WordPress.com ads.",
+          watch: "The free plan carries WordPress.com ads and a WordPress.com address — a paid plan is what makes it look like your own site.",
+          note: "Check first: the free plan carries WordPress.com ads. Paid plans run $4–$45/mo billed yearly."
+        },
+        {
+          id: "wix", img: "wix.webp", name: "Wix", initials: "Wi", dept: "Websites & Stores",
+          what: "Drag-and-drop site builder with strong templates for restaurants, portfolios, and local businesses. Fastest path from nothing to a decent-looking site.",
+          priceLabel: "$17–$159/mo", priceFrom: 17,
+          url: "https://www.wix.com/plans",
+          free: "A free plan is available with Wix branding and a Wix subdomain. Premium plans run from $17/mo billed yearly.",
+          watch: "You can't switch templates later without rebuilding, and moving a Wix site elsewhere means starting over.",
+          note: "Check first: you can't switch templates later without rebuilding, and moving a Wix site elsewhere means starting over."
+        },
+        {
+          id: "squarespace", img: "squarespace.webp", name: "Squarespace", initials: "Sq", dept: "Websites & Stores",
+          what: "The designer's website builder — polished templates, built-in scheduling and stores. A favorite for photographers, coaches, and service businesses.",
+          priceLabel: "$19–$99/mo, billed yearly", priceFrom: 19,
+          url: "https://www.squarespace.com/pricing",
+          free: "No free plan — a 14-day free trial is available. Plans run $19–$99/mo billed yearly.",
+          watch: "Fewer third-party integrations than WordPress.",
+          note: "Check first: fewer third-party integrations than WordPress."
+        },
+        {
+          id: "freshbooks", img: "freshbooks.png", name: "FreshBooks", initials: "Fb", dept: "Money & Admin",
+          what: "Invoicing and simple accounting built for freelancers and small crews — send an invoice in a minute, track expenses from your phone.",
+          priceLabel: "$23–$70/mo", priceFrom: 23,
+          url: "https://www.freshbooks.com/pricing",
+          free: "No free plan — a 30-day free trial is available. Paid plans run $23–$70/mo.",
+          watch: "The cheapest tier limits how many clients you can bill — count your active clients before picking a plan.",
+          note: "Check first: the cheapest tier limits how many clients you can bill. Count your active clients before picking a plan."
+        },
+        {
+          id: "nordvpn", img: "nordvpn.png", name: "NordVPN", initials: "Nv", dept: "Security & Privacy",
+          what: "A fast, well-known VPN that encrypts your connection on public Wi-Fi and keeps your browsing private. One account covers 10 devices at once.",
+          priceLabel: "$3.49/mo on a 2-yr plan · $14.99/mo monthly", priceFrom: 3.49,
+          url: "https://nordvpn.com/pricing/",
+          free: "No free version — one account covers 10 devices at once on a paid plan.",
+          watch: "The lowest price needs a 2-year plan paid up front. The monthly plan costs several times more per month.",
+          note: "Check first: the lowest price needs a 2-year plan paid up front. The monthly plan costs several times more per month."
+        },
+        {
+          id: "grammarly", img: "grammarly.png", name: "Grammarly", initials: "Gr", dept: "Writing & Hiring Help",
+          what: "A writing assistant that catches grammar, tone, and clarity issues everywhere you type — email, docs, listings. The free version is already useful.",
+          priceLabel: "Free · Pro $12/mo billed yearly", priceFrom: 0, stackMonthly: 12,
+          url: "https://www.grammarly.com/plans",
+          free: "The free version is already useful — it catches grammar, tone, and clarity issues everywhere you type.",
+          watch: "Pro at $12/mo requires annual billing; month-to-month is $30. Start free — upgrade only if you write for work daily.",
+          note: "Check first: Pro at $12/mo requires annual billing; month-to-month is $30. Start free — upgrade only if you write for work daily."
+        },
+        {
+          id: "fiverr", img: "fiverr.webp", name: "Fiverr", initials: "Fi", dept: "Writing & Hiring Help",
+          what: "A marketplace for freelance help — logos, product photos, listings, voiceovers, bookkeeping — from $5 a job. Cheaper than learning everything yourself.",
+          priceLabel: "Services from $5", priceFrom: 5,
+          url: "https://www.fiverr.com/",
+          free: "No subscription to start — you pay per job, with services from $5.",
+          watch: "Read recent reviews, not just star ratings, and start any new seller with one small job before a big order.",
+          note: "Check first: read recent reviews, not just star ratings, and start any new seller with one small job before a big order."
+        }
+      ];
+
+      var DEPTS = ["All", "SEO & Marketing", "Websites & Stores", "Customers & Sales", "Money & Admin", "Security & Privacy", "Writing & Hiring Help"];
+
+      // Deal of the Week default stack
+      var DEFAULT_STACK = ["shopify", "kit", "grammarly", "nordvpn"];
+      var stack = DEFAULT_STACK.slice();
+      var teamSize = 1;
+
+      function byId(id) { return FINDS.filter(function (f) { return f.id === id; })[0]; }
+      function money(n) { return "$" + n.toFixed(2).replace(/\.00$/, "").replace(/(\.\d)0$/, "$1"); }
+
+      // Monthly cost used for stack totals: the paid starting tier. (Free tiers
+      // exist for Kit, Grammarly and HubSpot.)
+      function stackPrice(f) { return f.stackMonthly != null ? f.stackMonthly : f.priceFrom; }
+
+      // ---------------- Stack builder ----------------
+      var stackBody = document.getElementById("stackBody");
+
+      function renderStack() {
+        // Build rows: items in the stack, then an "add more" row with the rest
+        var shown = {};
+        var rows = '<div class="team-toggle" role="group" aria-label="Team size">' +
+          '<span class="t-label">Team size:</span>' +
+          [1, 3, 5].map(function (n) {
+            return '<button class="btn' + (teamSize === n ? " in" : "") + '" data-team="' + n + '">' + (n === 1 ? "Just me (×1)" : n + " people (×" + n + ")") + '</button>';
+          }).join("") +
+          '<span class="t-note">Team view multiplies each tool\'s paid starting price above by the team size — same prices already shown on the cards, no new prices added. Totals below update with it.</span></div>';
+        var order = DEFAULT_STACK.concat(stack).concat(FINDS.map(function (f) { return f.id; }));
+        var seen = [];
+        order.forEach(function (id) { if (seen.indexOf(id) === -1) seen.push(id); });
+        // Show: items in stack first, then a compact "add more" row list of remaining finds
+        stack.forEach(function (id) {
+          var f = byId(id); shown[id] = true;
+          rows += '<div class="stack-item photo-item">' +
+            '<img class="stack-photo" src="assets/' + f.img + '" alt="" loading="eager" decoding="sync"><span class="stack-shade" aria-hidden="true"></span>' +
+            '<div class="who"><strong>' + f.name + '</strong><span>' + f.what.split("—")[0].split(".")[0].trim() + '.</span></div>' +
+            '<div class="price">' + money(stackPrice(f) * teamSize) + '/mo<small>paid starting tier' + (teamSize > 1 ? " × " + teamSize + " people" : "") + '</small></div>' +
+            '<button class="btn in" data-stack="' + f.id + '">In your stack ✓</button>' +
+            '</div>';
+        });
+        var rest = FINDS.filter(function (f) { return !shown[f.id]; });
+        if (rest.length) {
+          rows += '<div class="stack-item"><div class="who"><strong>Add another tool</strong><span>Any find below can join the stack.</span></div>' +
+            rest.map(function (f) {
+              return '<button class="btn" data-stack="' + f.id + '">+ ' + f.name + '</button>';
+            }).join("") + '</div>';
+        }
+        var monthly = stack.reduce(function (s, id) { return s + stackPrice(byId(id)); }, 0) * teamSize;
+        rows += '<div class="stack-totals">' +
+          '<div class="total-box"><span class="t-num">' + (monthly === 0 ? "$0" : "from " + money(monthly) + "/mo") + '</span><div class="t-lbl">Stack cost at paid starting tiers — ' + stack.length + ' tool' + (stack.length === 1 ? "" : "s") + (teamSize > 1 ? ", for " + teamSize + " people (×" + teamSize + ")" : ", just you") + ' (free tiers cost less)</div></div>' +
+          '<div class="total-box"><span class="t-num">Free tiers</span><div class="t-lbl">Kit, Grammarly and HubSpot all start free — try those first and pay only when a free tier limits you</div></div>' +
+          '</div>';
+        rows += '<div class="deal-actions">' +
+          '<button class="btn primary" id="copyStackBtn">Copy my stack list</button>' +
+          '<button class="btn" id="resetStackBtn">Reset to the Deal of the Week</button>' +
+          '<span class="copy-msg" id="copyMsg" role="status"></span>' +
+          '</div>' +
+          '<textarea id="stackText" rows="6" readonly style="display:none" aria-label="Your stack list as text"></textarea>';
+        stackBody.innerHTML = rows;
+
+        stackBody.querySelectorAll("[data-team]").forEach(function (b) {
+          b.addEventListener("click", function () {
+            teamSize = parseInt(b.getAttribute("data-team"), 10) || 1;
+            renderStack(); syncCardButtons();
+          });
+        });
+        stackBody.querySelectorAll("[data-stack]").forEach(function (b) {
+          b.addEventListener("click", function () {
+            var id = b.getAttribute("data-stack");
+            var i = stack.indexOf(id);
+            if (i === -1) stack.push(id); else stack.splice(i, 1);
+            renderStack(); syncCardButtons();
+          });
+        });
+        document.getElementById("resetStackBtn").addEventListener("click", function () {
+          stack = DEFAULT_STACK.slice(); renderStack(); syncCardButtons();
+        });
+        document.getElementById("copyStackBtn").addEventListener("click", copyStack);
+      }
+
+      function stackText() {
+        var lines = ["My software stack (via Owners Inc. — Software picks):"];
+        stack.forEach(function (id) {
+          var f = byId(id);
+          lines.push("• " + f.name + " — " + f.priceLabel + " — " + f.url);
+        });
+        var monthly = stack.reduce(function (s, id) { return s + stackPrice(byId(id)); }, 0) * teamSize;
+        lines.push("Team size: " + (teamSize === 1 ? "Just me (×1)" : teamSize + " people (×" + teamSize + ")"));
+        lines.push("Total at paid starting tiers: " + (monthly === 0 ? "$0" : "from " + money(monthly) + "/mo"));
+        return lines.join("\n");
+      }
+
+      function copyStack() {
+        var msg = document.getElementById("copyMsg");
+        var ta = document.getElementById("stackText");
+        var text = stackText();
+        function done(ok) {
+          if (ok) { msg.textContent = "Copied — paste it anywhere."; ta.style.display = "none"; }
+          else { ta.value = text; ta.style.display = "block"; ta.select(); msg.textContent = "Copy didn't work — the list is in the box, ready to copy by hand."; }
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(false); });
+        } else { done(false); }
+      }
+
+      // ---------------- Finds grid ----------------
+      var grid = document.getElementById("findsGrid");
+      var chipsEl = document.getElementById("deptChips");
+      var activeDept = "All";
+      var cheapOnly = false;
+
+      DEPTS.forEach(function (d) {
+        var b = document.createElement("button");
+        b.className = "chip-btn" + (d === "All" ? " sel" : "");
+        b.textContent = d;
+        b.addEventListener("click", function () {
+          activeDept = d;
+          chipsEl.querySelectorAll(".chip-btn").forEach(function (c) { c.classList.remove("sel"); });
+          b.classList.add("sel");
+          renderFinds();
+        });
+        chipsEl.appendChild(b);
+      });
+
+      function cardHTML(f) {
+        var inStack = stack.indexOf(f.id) !== -1;
+        return '<article class="card">' +
+          '<img class="card-photo" src="assets/' + f.img + '" alt="' + f.name + ' — the actual product" width="640" height="400" loading="eager" decoding="sync" fetchpriority="high">' +
+          '<div class="card-top"><div class="tile" aria-hidden="true">' + f.initials + '</div>' +
+          '<div><h3>' + f.name + '</h3><span class="dept">' + f.dept + '</span></div></div>' +
+          '<p class="what">' + f.what + '</p>' +
+          '<div class="rows">' +
+          '<div class="r"><span>Typical price</span><span>' + f.priceLabel + '</span></div>' +
+          '</div>' +
+          '<p class="detail free"><strong>Free version gets you…</strong>' + f.free + '</p>' +
+          '<p class="detail watch"><strong>Watch-out</strong>' + f.watch + '</p>' +
+          '<p class="note">' + f.note + '</p>' +
+          '<div class="card-actions">' +
+          '<a class="visit" href="' + f.url + '" target="_blank" rel="noopener">Visit ' + f.name + '</a>' +
+          '<button class="btn add-btn' + (inStack ? " in" : "") + '" data-add="' + f.id + '">' + (inStack ? "In your stack ✓" : "+ Add to stack") + '</button>' +
+          '</div></article>';
+      }
+
+      function syncCardButtons() {
+        grid.querySelectorAll("[data-add]").forEach(function (b) {
+          var inStack = stack.indexOf(b.getAttribute("data-add")) !== -1;
+          b.classList.toggle("in", inStack);
+          b.textContent = inStack ? "In your stack ✓" : "+ Add to stack";
+        });
+      }
+
+      function renderFinds() {
+        var q = document.getElementById("searchInput").value.trim().toLowerCase();
+        var sort = document.getElementById("sortSelect").value;
+        var list = FINDS.filter(function (f) {
+          if (activeDept !== "All" && f.dept !== activeDept) return false;
+          if (cheapOnly && !(f.priceFrom < 50)) return false;
+          if (q) {
+            var hay = (f.name + " " + f.dept + " " + f.what + " " + f.note + " " + (f.free || "") + " " + (f.watch || "")).toLowerCase();
+            if (hay.indexOf(q) === -1) return false;
+          }
+          return true;
+        });
+        if (sort === "priceAsc") list.sort(function (a, b) { return a.priceFrom - b.priceFrom; });
+        if (sort === "priceDesc") list.sort(function (a, b) { return b.priceFrom - a.priceFrom; });
+        if (sort === "nameAsc") list.sort(function (a, b) { return a.name < b.name ? -1 : 1; });
+
+        grid.innerHTML = list.map(cardHTML).join("");
+        document.getElementById("resultCount").textContent = "Showing " + list.length + " of " + FINDS.length + " tools";
+        document.getElementById("emptyMsg").style.display = list.length ? "none" : "block";
+        grid.querySelectorAll("[data-add]").forEach(function (b) {
+          b.addEventListener("click", function () {
+            var id = b.getAttribute("data-add");
+            var i = stack.indexOf(id);
+            if (i === -1) stack.push(id); else stack.splice(i, 1);
+            renderStack(); syncCardButtons();
+            document.getElementById("deal").scrollIntoView({ behavior: "smooth", block: "start" });
+          });
+        });
+      }
+
+      document.getElementById("searchInput").addEventListener("input", renderFinds);
+      document.getElementById("sortSelect").addEventListener("change", renderFinds);
+      var toggle = document.getElementById("cheapToggle");
+      toggle.addEventListener("click", function () {
+        cheapOnly = !cheapOnly;
+        toggle.classList.toggle("on", cheapOnly);
+        toggle.setAttribute("aria-pressed", cheapOnly ? "true" : "false");
+        renderFinds();
+      });
+
+      // ---------------- Tool Finder ----------------
+      var answers = { goal: null, budget: null, style: null };
+      var MATCHES = {
+        sell:    { id: "shopify",   why: "You want to sell online — Shopify handles products, payments, and checkout in one place, and the trial lets you build the store before you pay full price." },
+        found:   { id: "semrush",   why: "Getting found on Google is Semrush's whole job: it shows the exact searches your customers type and what competitors rank for. Start with the trial and a real keyword list." },
+        run:     { id: "hubspot",   why: "HubSpot's free CRM tracks customers, emails, and deals in one place — and the free version is strong enough that most one-person businesses never need to pay." },
+        money:   { id: "freshbooks", why: "FreshBooks was built for exactly this: send an invoice in about a minute, track expenses from your phone, and see who still owes you at a glance." },
+        secure:  { id: "nordvpn",   why: "NordVPN encrypts your connection on any Wi-Fi and covers 10 devices on one account — the simplest real step up in privacy for the price of a coffee." },
+        write:   { id: "grammarly", why: "Grammarly's free version already catches the mistakes that make listings and emails look sloppy. If the job is bigger than writing — a logo, photos, a whole listing — that's Fiverr, also in the finds below." }
+      };
+
+      document.querySelectorAll(".q-block").forEach(function (block) {
+        var q = block.getAttribute("data-q");
+        block.querySelectorAll(".opt").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            block.querySelectorAll(".opt").forEach(function (o) { o.classList.remove("sel"); });
+            btn.classList.add("sel");
+            answers[q] = btn.getAttribute("data-val");
+            showMatch();
+          });
+        });
+      });
+
+      function showMatch() {
+        if (!answers.goal || !answers.budget || !answers.style) return;
+        var m = MATCHES[answers.goal];
+        var f = byId(m.id);
+        var why = m.why;
+        if (answers.budget === "free" && f.priceFrom > 0) {
+          why += " Budget note: you picked free-only — start with its free trial, and don't enter a card until you've tested it on real work.";
+        }
+        if (answers.budget === "free" && f.priceFrom === 0) {
+          why += " It starts free, which fits your budget — stay on the free tier until it actually limits you.";
+        }
+        if (answers.style === "simple") why += " Of the options, it's also the one with the least setup between you and working.";
+        if (answers.style === "grow") why += " It has room to grow, so you won't be moving house in a year.";
+        document.getElementById("frName").textContent = f.name + " — " + f.priceLabel;
+        document.getElementById("frWhy").textContent = why;
+        var link = document.getElementById("frLink");
+        link.href = f.url; link.textContent = "Visit " + f.name;
+        document.getElementById("finderResult").classList.add("show");
+      }
+
+      // ---------------- Init ----------------
+      renderStack();
+      renderFinds();
+    </script>
+  </body>
+</html>
