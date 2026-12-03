@@ -269,6 +269,14 @@ footer{background:#ffffff;margin-top:28px;border-top:6px solid var(--green)}
 .heroband-in{position:relative;z-index:2;max-width:1180px;margin:0 auto;padding:22px 18px 24px}
 .heroband .mission{color:#fff;font-size:1.28rem;font-weight:800;line-height:1.4;max-width:840px;text-shadow:0 2px 10px rgba(0,0,0,.5)}
 .heroband-btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px}
+.sleepband{position:relative;overflow:hidden;border-radius:22px;margin:18px 0 6px;box-shadow:0 12px 30px rgba(20,40,25,.2)}
+.sleepband-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:0}
+.sleepband-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,25,15,.88),rgba(10,25,15,.66) 65%,rgba(10,25,15,.5));z-index:1}
+.sleepband-in{position:relative;z-index:2;padding:20px 22px 22px;max-width:760px}
+.sleepband h3{color:#fff;font-size:1.45rem;font-weight:900;margin-bottom:6px}
+.sleepband p{color:#eef5ee;font-size:1rem;max-width:60ch}
+.sleepband .sample-label{color:var(--yellow);font-weight:700;font-size:.92rem;margin:12px 0 8px}
+.sleepband audio{width:100%;max-width:520px;display:block}
 .hb-btn{display:inline-block;font-weight:900;font-size:1.02rem;text-decoration:none;padding:13px 26px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.35)}
 .hb-deals{background:var(--yellow);color:#111 !important}
 .hb-merch{background:var(--green);color:#fff !important}
@@ -509,6 +517,16 @@ footer{background:#ffffff;margin-top:28px;border-top:6px solid var(--green)}
   <img src="/assets/family-gift-finds/band-home-v6.jpg" alt="Gift Guides — shop by who it's for" loading="lazy">
   <div class="sb-in"><h3>Shop by Who It's For</h3><p>Gift ideas by the person, not the aisle — Mom, Dad, Grandma, the kids and the grandkids, plus straight price lines at under $25 and under $50. Every price checked by hand.</p></div>
 </a>
+<section class="sleepband" aria-label="Listen to a sleep story sample">
+<img class="sleepband-bg" src="/assets/brand/logo-painting.jpg" alt="" aria-hidden="true">
+<div class="sleepband-shade" aria-hidden="true"></div>
+<div class="sleepband-in">
+<h3>Wind down with a Sleep Story</h3>
+<p>Every night we read a slow, quiet mystery for sleeping — Sleep Mysteries, read in a calm, steady voice. Press play for a taste; nothing starts until you tap it.</p>
+<p class="sample-label">Sample: The Hinterkaifeck Mystery — Sleep Mysteries (60-second sample)</p>
+<audio controls preload="none" src="/files/sleep-sample.mp3"></audio>
+</div>
+</section>
 <h2 class="sec-title" id="holiday">Holiday Headquarters</h2>
 <div class="hubrow">
 <a class="hub" href="/black-friday/"><img src="/assets/christmas-finds/hub-blackfriday-v5.jpg" alt="Black Friday deals" loading="lazy"><span>Black Friday</span></a>
