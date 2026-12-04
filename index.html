@@ -205,7 +205,7 @@ a{color:var(--green-d)}
 .topnav a{text-decoration:none;font-weight:700;font-size:.92rem;color:var(--ink)}
 .topnav a:hover{color:var(--green)}
 .hero{position:relative;background:#fff}
-.hero-photo-wrap{position:relative;overflow:hidden;padding:38px 18px;background:#111}
+.hero-photo-wrap{position:relative;overflow:hidden;height:clamp(210px,32vw,350px);background:#111}
 .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:0}
 .hero-photo{position:relative;z-index:2;display:block;margin:0 auto;width:min(620px,74%);height:auto;object-fit:contain;filter:drop-shadow(0 16px 26px rgba(0,0,0,.55))}
 .hero-lights{position:absolute;top:0;left:0;width:100%;height:auto;mix-blend-mode:screen;z-index:1;pointer-events:none}
@@ -306,6 +306,15 @@ footer{background:#ffffff;margin-top:28px;border-top:6px solid var(--green)}
 .badge{display:inline-block;background:var(--green);color:#fff;font-weight:800;font-size:.95rem;padding:3px 11px;border-radius:999px;margin-bottom:8px;letter-spacing:.2px}
 .searchrow{margin:2px 0 6px}
 .searchrow label{font-weight:700;display:block;margin-bottom:8px}
+.searchsite{position:relative}
+.sresults{position:absolute;left:0;right:0;top:calc(100% + 6px);background:#fff;border:2px solid #cfe0d2;border-radius:16px;box-shadow:0 18px 40px rgba(10,25,15,.25);z-index:60;overflow:hidden;display:none;text-align:left}
+.sresults .sgroup{font-size:.78rem;font-weight:900;letter-spacing:.6px;color:#4a554d;padding:9px 16px 3px;text-transform:uppercase}
+.sresults a.srow{display:flex;justify-content:space-between;gap:10px;padding:10px 16px;text-decoration:none;color:var(--ink);font-weight:700;min-height:44px;align-items:center}
+.sresults a.srow:hover,.sresults a.srow:focus{background:#eef6ee}
+.sresults a.srow .cat{font-size:.82rem;color:#4a554d;font-weight:700;white-space:nowrap}
+.sresults .zero{padding:14px 16px}
+.sresults .zero p{margin:4px 0 8px}
+.sresults .zero a{color:var(--green-d);font-weight:700}
 .searchbox{width:100%;max-width:520px;padding:13px 18px;border:2px solid #cfe0d2;border-radius:999px;font-size:1rem;font-family:inherit;background:#fff;color:var(--ink)}
 .searchbox:focus{outline:none;border-color:var(--green)}
 .nomatch{display:none;color:#7a2d1d;font-weight:700;margin-top:10px}
@@ -338,7 +347,6 @@ footer{background:#ffffff;margin-top:28px;border-top:6px solid var(--green)}
 <div class="hero-glow" aria-hidden="true"></div>
 <div class="hero-corner left" aria-hidden="true"><div class="strip"></div></div>
 <div class="hero-corner right" aria-hidden="true"><div class="strip"></div></div>
-<img class="hero-photo" src="/assets/tools/product-p1-cutout.webp" alt="Milwaukee M18 FUEL Drill &amp; Impact Driver Combo Kit" fetchpriority="high">
 <img class="hero-ribbon-bow" src="/assets/brand/ribbon-bow.webp" alt="" aria-hidden="true">
 </div>
 <div class="hero-in">
@@ -513,10 +521,30 @@ footer{background:#ffffff;margin-top:28px;border-top:6px solid var(--green)}
     <a class="buy" href="https://www.uncommongoods.com/product/intersection-of-love-photo-print/222720000005" target="_blank" rel="sponsored noopener">Get Deal at Uncommon Goods</a>
   </div>
 </section>
+<h2 class="sec-title" id="who">Shop by Who It's For</h2>
+<p class="sec-sub">Gift ideas by the person, not the aisle. Tap a name to jump straight to their gift guide, every price checked by hand.</p>
 <a class="storeband sb-hero" href="/gift-guides/">
   <img src="/assets/family-gift-finds/band-home-v6.jpg" alt="Gift Guides - shop by who it's for" loading="lazy">
-  <div class="sb-in"><h3>Shop by Who It's For</h3><p>Gift ideas by the person, not the aisle, Mom, Dad, Grandma, the kids and the grandkids, plus straight price lines at under $25 and under $50. Every price checked by hand.</p></div>
+  <div class="sb-in"><h3>All the Gift Guides</h3><p>Mom, Dad, Grandma, Grandpa, the kids and the grandkids, teens and gamers, a new home, plus straight price lines at under $25 and under $50.</p></div>
 </a>
+<div class="hubrow">
+<a class="hub" href="/gift-guides/#for-mom"><img src="/assets/family-gift-finds/card-roses.jpg" alt="Gifts for Mom" loading="lazy"><span>For Mom</span></a>
+<a class="hub" href="/gift-guides/#for-dad"><img src="/assets/tools/band-home-v6.jpg" alt="Gifts for Dad" loading="lazy"><span>For Dad</span></a>
+<a class="hub" href="/gift-guides/#for-grandma"><img src="/assets/faith-finds/band-home-v6.jpg" alt="Gifts for Grandma" loading="lazy"><span>For Grandma</span></a>
+</div>
+<div class="hubrow">
+<a class="hub" href="/family-gift-finds/"><img src="/assets/family-gift-finds/card-tinggly.jpg" alt="Gifts for Grandpa" loading="lazy"><span>For Grandpa</span></a>
+<a class="hub" href="/gift-guides/#for-kids"><img src="/assets/kids-toys/band-home-v6.jpg" alt="Gifts for Kids" loading="lazy"><span>For Kids</span></a>
+<a class="hub" href="/gift-guides/#for-grandkids"><img src="/assets/family-gift-finds/card-kiwico-magnetic.jpg" alt="Gifts for Grandkids" loading="lazy"><span>For Grandkids</span></a>
+</div>
+<div class="hubrow">
+<a class="hub" href="/gift-guides/#for-teens-gamers"><img src="/assets/gaming/hero-header-bright.jpg" alt="Gifts for Teens and Gamers" loading="lazy"><span>For Teens &amp; Gamers</span></a>
+<a class="hub" href="/gift-guides/#for-new-home"><img src="/assets/smart-home-finds/nest-thermostat.jpg" alt="Gifts for a New Home" loading="lazy"><span>For a New Home</span></a>
+<a class="hub" href="/gift-guides/#under-25"><img src="/assets/christmas-finds/hero-hero-photo.jpg" alt="Gifts under $25" loading="lazy"><span>Under $25</span></a>
+</div>
+<div class="hubrow">
+<a class="hub" style="grid-column:1/-1" href="/gift-guides/#under-50"><img style="height:120px" src="/assets/coffee-tea-finds/prod-07.jpg" alt="Gifts under $50" loading="lazy"><span>Under $50</span></a>
+</div>
 <section class="sleepband" aria-label="Listen to a sleep story sample">
 <img class="sleepband-bg" src="/assets/brand/logo-painting.jpg" alt="" aria-hidden="true">
 <div class="sleepband-shade" aria-hidden="true"></div>
@@ -604,7 +632,7 @@ footer{background:#ffffff;margin-top:28px;border-top:6px solid var(--green)}
 <a class="chip" href="/hot-tubs-spa-finds/"><img src="/assets/hot-tubs-spa-finds/band-home-v6.jpg" alt="" loading="lazy">Hot Tubs & Spa</a>
 <a class="chip" href="/mini-fridges-compact-finds/"><img src="/assets/mini-fridges-compact-finds/band-home-v6.jpg" alt="" loading="lazy">Mini Fridges & Compact Appliances</a>
 </div>
-<div class="searchrow"><label for="q">Search this page, deals and stores</label><input class="searchbox" id="q" type="search" placeholder="Try &quot;drill&quot;, &quot;LEGO&quot;, &quot;TVs&quot;, &quot;dog&quot;…" autocomplete="off"><p class="nomatch" id="nomatch">Nothing on this page matches that, try a store name, a brand, or a product.</p></div>
+<div class="searchrow searchsite"><label for="q">Search every store and product</label><input class="searchbox" id="q" type="search" placeholder="Try &quot;crayons&quot;, &quot;beanie&quot;, &quot;drill&quot;, &quot;dog&quot;…" autocomplete="off"><div class="sresults" id="sresults"></div></div>
 
 <h2 class="sec-title" id="stores">Shop the stores</h2>
 <p class="sec-sub">Every store is its own specialty shop, and every find shows its price, its store, and the date we checked it.</p>
@@ -899,10 +927,28 @@ window.addEventListener('scroll',function(){var y=window.scrollY||0;
 if(y>140&&y>last+4){bar.classList.add('hide');}else if(y<last-4||y<140){bar.classList.remove('hide');}
 last=y;},{passive:true});})();
 (function(){var q=document.getElementById('q');if(!q)return;
-var items=document.querySelectorAll('.band,.storeband');var nm=document.getElementById('nomatch');
-q.addEventListener('input',function(){var t=q.value.trim().toLowerCase();var vis=0;
-items.forEach(function(el){var show=!t||el.textContent.toLowerCase().indexOf(t)>-1;el.style.display=show?'':'none';if(show)vis++;});
-if(nm)nm.style.display=(t&&vis===0)?'block':'none';});})();
+var panel=document.getElementById('sresults');var ready=false,loading=false;
+function load(cb){if(ready){cb();return;}if(loading){setTimeout(function(){load(cb);},150);return;}loading=true;
+var a=document.createElement('script');a.src='/assets/search-index.js';
+a.onload=function(){var b=document.createElement('script');b.src='/assets/search.js';b.onload=function(){ready=true;cb();};b.onerror=function(){cb();};document.head.appendChild(b);};
+a.onerror=function(){cb();};document.head.appendChild(a);}
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');}
+function render(){var raw=q.value.trim();
+if(!raw){panel.style.display='none';panel.innerHTML='';return;}
+if(!window.OISearch){panel.innerHTML='<div class="zero"><p>Loading search...</p></div>';panel.style.display='block';load(render);return;}
+var r=window.OISearch.search(raw);var list=r.full.length?r.full:r.partial;var html='',count=0;
+function row(e){return '<a class="srow" href="'+e.u+'"><span>'+esc(e.t)+'</span><span class="cat">'+esc(e.c)+'</span></a>';}
+function group(name,items){if(!items.length||count>=9)return;html+='<div class="sgroup">'+name+'</div>';items.forEach(function(e){if(count<9){html+=row(e);count++;}});}
+group('Gift ideas',list.filter(function(e){return e.c.indexOf('Gift')===0;}));
+group('Stores',list.filter(function(e){return !e.p&&e.c.indexOf('Gift')!==0;}));
+group('Products',list.filter(function(e){return e.p;}));
+if(!count){var dym=window.OISearch.didYouMean(raw);
+html='<div class="zero"><p><strong>No exact match for &quot;'+esc(raw)+'&quot;.</strong>'+(dym?' Did you mean <a href="#" id="dymlink">'+esc(dym)+'</a>?':'')+'</p><p>Try one of these: <a href="/gift-guides/">Gift Guides</a> &middot; <a href="/crafts-art-finds/">Crafts &amp; Art</a> &middot; <a href="/kids-toys/">Kids Toys</a> &middot; <a href="/tools/">Tools</a> &middot; <a href="/store/">All Stores</a></p><p>Or tell us the product, <a href="mailto:hello@ownersinchq.com?subject=Deal%20alert%20request">email us its name</a> and we will email you when it goes on sale.</p></div>';}
+panel.innerHTML=html;panel.style.display='block';
+var dl=document.getElementById('dymlink');if(dl)dl.addEventListener('click',function(ev){ev.preventDefault();q.value=dl.textContent;render();q.focus();});}
+q.addEventListener('input',render);
+q.addEventListener('focus',function(){if(q.value.trim())render();});
+document.addEventListener('click',function(ev){if(!panel.contains(ev.target)&&ev.target!==q)panel.style.display='none';});})();
 </script>
 
 <script>

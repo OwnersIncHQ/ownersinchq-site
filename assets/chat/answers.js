@@ -8,7 +8,7 @@
 window.OI_ANSWERS = {
 config: {
   endpoint: "https://formsubmit.co/ajax/hello@ownersinchq.com",
-  subject: "New bookkeeping lead, Owners Inc. website chat",
+  subject: "New bookkeeping lead - Owners Inc. website chat",
   phoneDisplay: "(651) 314-9387",
   phoneHref: "tel:+16513149387",
   email: "hello@ownersinchq.com"
@@ -138,6 +138,7 @@ store: {
   rootSay: "Looking for something? I can point you to the right page. What are you shopping for?",
   rootButtons: [
     { label: "Gifts & holidays", go: "gifts" },
+    { label: "Gift guides by person", go: "giftguides" },
     { label: "Home & kitchen", go: "home" },
     { label: "Tools & outdoors", go: "tools" },
     { label: "TVs, tech & gaming", go: "tech" },
@@ -151,6 +152,7 @@ store: {
     gifts: {
       say: "Gift shopping, start with these pages:",
       links: [
+        { label: "Gift Guides, shop by who it's for", href: "/gift-guides/" },
         { label: "Christmas Finds", href: "/christmas-finds/" },
         { label: "Black Friday", href: "/black-friday/" },
         { label: "Family Gift Finds", href: "/family-gift-finds/" },
@@ -215,10 +217,11 @@ store: {
       links: [{ label: "Farm & Animal Finds", href: "/farm-animal-finds/" }]
     },
     products: {
-      say: "Besides the finds, we make our own digital products, sold on our Ko-fi shop: Clean Up Your Own Books, our bookkeeping workbook, $37 · Bookkeeping Templates Pack $19 · the Workbook + Templates bundle $47 · Landlord Starter Pack $24. Plus made-for-you portraits and stories (next button). Every price there is ours, so what you see is what you pay.",
+      say: "Besides the finds, we make our own digital products, sold on our Ko-fi shop: Clean Up Your Own Books, our bookkeeping workbook, $37 · Bookkeeping Templates Pack $19 · the Workbook + Templates bundle $47 · Landlord Starter Pack $24 · and our newest, the Train Your Muse Starter Kit, $37, plus its Trades Edition, $37. Plus made-for-you portraits and stories (next button). Every price there is ours, so what you see is what you pay.",
       links: [{ label: "Our Ko-fi shop", href: "https://ko-fi.com/ownersinchq/shop" }],
       buttons: [
         { label: "Portraits & Santa videos", go: "portraits" },
+        { label: "Owners Inc. hats & beanie", go: "merch" },
         { label: "Sleep Club", go: "sleepclub" }
       ]
     },
@@ -233,8 +236,28 @@ store: {
       buttons: [{ label: "Our own products", go: "products" }]
     },
     merch: {
-      say: "Owners Inc. hats and shirts are in the works, a print-on-demand store is being built now (no inventory, printed when you order). It isn't open yet, so there's nothing to buy today. Want first word when it opens? Join the free deals-by-email list:",
-      links: [{ label: "Deals by email, free", href: "/#deals-email" }]
+      say: "Our own merch store is open: Owners Inc. snapback hats are $29.99 and the striped knit beanie is $39.99, printed when you order (no inventory sitting around). Those prices are ours, set in our own shop:",
+      links: [
+        { label: "Shop Owners Inc. merch", href: "https://owners-inc-shop.fourthwall.com" },
+        { label: "Gift guides, shop by person", href: "/gift-guides/" }
+      ],
+      buttons: [{ label: "Gift guides by person", go: "giftguides" }]
+    },
+    giftguides: {
+      say: "Gift guides, organized by who the gift is for. Tap a person to jump straight to their section:",
+      links: [
+        { label: "Gifts for Mom", href: "/gift-guides/#for-mom" },
+        { label: "Gifts for Dad", href: "/gift-guides/#for-dad" },
+        { label: "Gifts for Grandma", href: "/gift-guides/#for-grandma" },
+        { label: "Gifts for Grandpa", href: "/family-gift-finds/" },
+        { label: "Gifts for Kids", href: "/gift-guides/#for-kids" },
+        { label: "Gifts for Grandkids", href: "/gift-guides/#for-grandkids" },
+        { label: "Gifts for Teens & Gamers", href: "/gift-guides/#for-teens-gamers" },
+        { label: "Gifts for a New Home", href: "/gift-guides/#for-new-home" },
+        { label: "Gifts Under $25", href: "/gift-guides/#under-25" },
+        { label: "Gifts Under $50", href: "/gift-guides/#under-50" }
+      ],
+      buttons: [{ label: "Owners Inc. hats & beanie", go: "merch" }]
     },
     launch: {
       say: "Own a business? We sell the whole setup we built for ourselves: Merch Only $349 (your logo on merch, print-on-demand) · Store Launch $849 · Full Business Launch $1,299, with optional managed service from $99/month. You own your store and keep 100% of your product margin. Call or text (651) 314-9387 or email hello@ownersinchq.com and we'll walk you through it.",
@@ -384,6 +407,7 @@ store: {
     { words: ["shipping cost", "how much is shipping", "shipping fee", "free shipping", "shiping cost", "shiping fee", "shiping"], go: "shipping" },
     { words: ["price", "cost", "how much", "expensive", "cheap"], go: "price" },
     { words: ["ship", "deliver", "pickup", "pick-up"], go: "shipping" },
+    { words: ["gift guide", "gift guides", "gift for mom", "gift for dad", "gift for grandma", "gift for grandpa", "gifts for mom", "gifts for dad", "gifts for grandma", "gifts for grandpa", "gifts for kids", "gifts for teens", "who it's for", "shop by person", "under $25", "under $50"], go: "giftguides" },
     { words: ["gift", "christmas", "present", "holiday", "holidy", "wedding", "wrapping paper", "stocking stuffer"], go: "gifts" },
     { words: ["fishing", "golf", "hunting", "camping", "e-bike", "ebike", "grill", "pool", "kayak", "snowboard", "paddleboard", "tent", "bike", "bicycle", "skateboard", "baseball", "lantern", "cooler", "water bottle", "paddle board", "hammock", "fire pit"], go: "outdoors" },
     { words: ["beauty", "makeup", "skincare", "skin care", "cosmetic", "treadmill", "exercise", "vitamin", "supplement", "fitness", "workout", "dumbbell", "yoga", "hearing aid", "hearing aids"], go: "beauty" },
