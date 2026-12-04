@@ -710,7 +710,7 @@ function cardHTML(f){
       '</div>' +
       '<div class="actions">' +
         '<button class="btn btn-add" data-add="' + f.id + '" aria-pressed="' + inList + '">' + (inList ? '✓ In shortlist' : '+ Shortlist') + '</button>' +
-        '<a class="btn btn-shop" href="https://www.tirerack.com" target="_blank" rel="noopener">Shop at Tire Rack<small>Affiliate link coming soon</small></a>' +
+        '<a class="btn btn-shop" href="https://www.tirerack.com/content/tirerack/desktop/en/search.html?q=' + encodeURIComponent(f.brand + ' ' + f.name) + '" target="_blank" rel="noopener">Shop at Tire Rack<small>Exact model search</small></a>' +
       '</div>' +
     '</div></article>';
 }
