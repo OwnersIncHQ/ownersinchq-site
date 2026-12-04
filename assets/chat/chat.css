@@ -1,4 +1,4 @@
-/* Owners Inc. chat helper — loaded only after the visitor taps the
+/* Owners Inc. chat helper, loaded only after the visitor taps the
    chat button. Brand: green #1d7a3a / dark green #145c2b / yellow
    #ffd21f / ink #14201a (same tokens as the fleet pages). */
 #oiChatPanel{position:fixed;right:16px;bottom:16px;z-index:9991;width:min(380px,calc(100vw - 24px));height:min(580px,calc(100dvh - 92px));display:none;flex-direction:column;background:#fff;border-radius:18px;box-shadow:0 18px 48px rgba(8,25,12,.38);overflow:hidden;font-family:Arial,Helvetica,sans-serif;color:#14201a;border:1px solid #d7e2d8}

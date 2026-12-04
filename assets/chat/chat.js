@@ -1,4 +1,4 @@
-/* Owners Inc. chat helper — engine. Canned answers only (answers.js);
+/* Owners Inc. chat helper, engine. Canned answers only (answers.js);
    no text is generated, no conversation leaves the device. Only a
    voluntarily submitted lead form is sent, to the endpoint in
    answers.js config. Loaded on first tap of the chat button. */
@@ -35,7 +35,7 @@
     var tWrap = el("div");
     tWrap.style.flex = "1 1 auto";
     tWrap.appendChild(el("div", "oi-title", "Owners Inc. helper"));
-    tWrap.appendChild(el("div", "oi-sub", "Automated helper — not a person"));
+    tWrap.appendChild(el("div", "oi-sub", "Automated helper, not a person"));
     row.appendChild(tWrap);
     var close = el("button", "oi-close", "×");
     close.type = "button";
@@ -45,7 +45,7 @@
     head.appendChild(row);
     if (MODE === "store") {
       head.appendChild(el("div", "oi-ftc",
-        "We check deals by hand. Links on our pages may be affiliate links — we may earn a commission at no extra cost to you."));
+        "We check deals by hand. Links on our pages may be affiliate links, we may earn a commission at no extra cost to you."));
     }
     panel.appendChild(head);
 

@@ -1,24 +1,24 @@
-/* Owners Inc. chat helper — canned answers only. No generated text.
+/* Owners Inc. chat helper, canned answers only. No generated text.
    Bookkeeping prices/terms are the approved wording from
    /bookkeeping-services/ verbatim. Store mode never lists products or
-   prices in chat — it links to the store page, where the checked card
+   prices in chat, it links to the store page, where the checked card
    price and check date live. Every non-root node automatically gets a
    "Main menu" button from chat.js. The daily website-quality rail
    re-checks this file for freshness. */
 window.OI_ANSWERS = {
 config: {
   endpoint: "https://formsubmit.co/ajax/hello@ownersinchq.com",
-  subject: "New bookkeeping lead — Owners Inc. website chat",
+  subject: "New bookkeeping lead, Owners Inc. website chat",
   phoneDisplay: "(651) 314-9387",
   phoneHref: "tel:+16513149387",
   email: "hello@ownersinchq.com"
 },
 lead: {
-  rootSay: "Hi — this is the Owners Inc. helper, an automated helper (not a person). I can answer the common questions about our bookkeeping and take your info for the free review. Please don't share bank details, account numbers, or passwords here — we'll never ask for them in chat. What can I help with?",
+  rootSay: "Hi, this is the Owners Inc. helper, an automated helper (not a person). I can answer the common questions about our bookkeeping and take your info for the free review. Please don't share bank details, account numbers, or passwords here, we'll never ask for them in chat. What can I help with?",
   rootButtons: [
     { label: "What does cleanup cost?", go: "cost" },
     { label: "What's in the free review?", go: "freereview" },
-    { label: "I'm behind — where do I start?", go: "behind" },
+    { label: "I'm behind, where do I start?", go: "behind" },
     { label: "Do you do taxes?", go: "taxes" },
     { label: "Build my whole business setup", go: "launch" },
     { label: "Talk to a person", go: "person" }
@@ -33,7 +33,7 @@ lead: {
       ]
     },
     freereview: {
-      say: "The free 30-minute books review looks at how far behind your books are. You get the cleanup price in writing — no work and no charges before you approve it. One fence, stated plainly: the first month of ongoing bookkeeping is free only after a completed paid cleanup and a committed ongoing term. The cleanup itself is not free.",
+      say: "The free 30-minute books review looks at how far behind your books are. You get the cleanup price in writing, no work and no charges before you approve it. One fence, stated plainly: the first month of ongoing bookkeeping is free only after a completed paid cleanup and a committed ongoing term. The cleanup itself is not free.",
       buttons: [
         { label: "What's included?", go: "included" },
         { label: "How fast do we start?", go: "howfast" },
@@ -41,35 +41,35 @@ lead: {
       ]
     },
     included: {
-      say: "Your records organized, invoices and receipts sorted as part of the monthly books, and tidy monthly books you can hand straight to your tax preparer — kept current month after month, by phone and online.",
+      say: "Your records organized, invoices and receipts sorted as part of the monthly books, and tidy monthly books you can hand straight to your tax preparer, kept current month after month, by phone and online.",
       buttons: [
         { label: "Request the free review", go: "FORM" },
         { label: "What does cleanup cost?", go: "cost" }
       ]
     },
     howfast: {
-      say: "It starts with a short call or text, then the free 30-minute books review. You get the cleanup price in writing, and the cleanup begins once you approve the quote — no work and no charges before that.",
+      say: "It starts with a short call or text, then the free 30-minute books review. You get the cleanup price in writing, and the cleanup begins once you approve the quote, no work and no charges before that.",
       buttons: [
         { label: "Request the free review", go: "FORM" },
         { label: "Talk to a person", go: "person" }
       ]
     },
     behind: {
-      say: "That's exactly who this is for — there's no cutoff; the price just follows how far behind you are. Want me to take your info for the free review?",
+      say: "That's exactly who this is for, there's no cutoff; the price just follows how far behind you are. Want me to take your info for the free review?",
       buttons: [
-        { label: "Yes — take my info", go: "FORM" },
+        { label: "Yes, take my info", go: "FORM" },
         { label: "What does cleanup cost?", go: "cost" }
       ]
     },
     taxes: {
-      say: "Bookkeeping only — not tax filing, tax advice, or CPA services. We keep the monthly books tidy so your tax preparer gets clean books to work from.",
+      say: "Bookkeeping only, not tax filing, tax advice, or CPA services. We keep the monthly books tidy so your tax preparer gets clean books to work from.",
       buttons: [
         { label: "What's in the free review?", go: "freereview" },
         { label: "Request the free review", go: "FORM" }
       ]
     },
     launch: {
-      say: "Beyond bookkeeping, we build whole business setups for other companies — the same build we did for ourselves. Three packages: Merch Only $349 (your logo on merch, print-on-demand, no inventory) · Store Launch $849 (merch plus your online store) · Full Business Launch $1,299 (the whole setup). Optional managed service is $99/month on the first two, $199/month on the full launch. You own your store and keep 100% of your product margin — our money is the setup fee. To talk it over, call or text (651) 314-9387 or email hello@ownersinchq.com.",
+      say: "Beyond bookkeeping, we build whole business setups for other companies, the same build we did for ourselves. Three packages: Merch Only $349 (your logo on merch, print-on-demand, no inventory) · Store Launch $849 (merch plus your online store) · Full Business Launch $1,299 (the whole setup). Optional managed service is $99/month on the first two, $199/month on the full launch. You own your store and keep 100% of your product margin, our money is the setup fee. To talk it over, call or text (651) 314-9387 or email hello@ownersinchq.com.",
       buttons: [
         { label: "Talk to a person", go: "person" },
         { label: "What does cleanup cost?", go: "cost" }
@@ -84,14 +84,14 @@ lead: {
       ]
     },
     office: {
-      say: "We're phone and online only for Hastings-area businesses — there's no walk-in office. Call or text (651) 314-9387.",
+      say: "We're phone and online only for Hastings-area businesses, there's no walk-in office. Call or text (651) 314-9387.",
       buttons: [
         { label: "Request the free review", go: "FORM" },
         { label: "Talk to a person", go: "person" }
       ]
     },
     thanks: {
-      say: "You're welcome — glad to help. Anything else about the bookkeeping?",
+      say: "You're welcome, glad to help. Anything else about the bookkeeping?",
       buttons: [
         { label: "What does cleanup cost?", go: "cost" },
         { label: "Request the free review", go: "FORM" }
@@ -104,20 +104,20 @@ lead: {
     askContact: "Thanks. What's the best phone number or email to reach you?",
     contactPlaceholder: "Phone or email",
     askBehind: "How far behind are your books?",
-    behindOptions: ["Not behind — just want monthly help", "Up to 6 months", "7–12 months", "More than 12 months", "Not sure"],
-    privacy: "We only use this to reply about your free review — nothing else. And a reminder: never share bank details, account numbers, or passwords here.",
+    behindOptions: ["Not behind, just want monthly help", "Up to 6 months", "7–12 months", "More than 12 months", "Not sure"],
+    privacy: "We only use this to reply about your free review, nothing else. And a reminder: never share bank details, account numbers, or passwords here.",
     askConsent: "Is it okay to contact you about the free review?",
-    consentYes: "Yes — contact me about the free review",
+    consentYes: "Yes, contact me about the free review",
     consentNo: "Not now",
-    declined: "No problem — nothing was sent. If you'd rather reach out yourself, call or text (651) 314-9387 or email hello@ownersinchq.com.",
+    declined: "No problem, nothing was sent. If you'd rather reach out yourself, call or text (651) 314-9387 or email hello@ownersinchq.com.",
     summaryIntro: "Here's what I'll send:",
     sendLabel: "Request my free review",
     startOver: "Start over",
     sending: "Sending…",
-    success: "Got it — thanks. We'll reach out to set up your free 30-minute review. We reply within one business day. Need us sooner? Call or text (651) 314-9387.",
-    error: "Something went wrong and your info was not sent. Please call or text (651) 314-9387, or email hello@ownersinchq.com — or tap below to try again.",
+    success: "Got it, thanks. We'll reach out to set up your free 30-minute review. We reply within one business day. Need us sooner? Call or text (651) 314-9387.",
+    error: "Something went wrong and your info was not sent. Please call or text (651) 314-9387, or email hello@ownersinchq.com, or tap below to try again.",
     retry: "Try sending again",
-    badContact: "That phone or email looks incomplete — mind checking it and typing it once more?"
+    badContact: "That phone or email looks incomplete, mind checking it and typing it once more?"
   },
   keywords: [
     { words: ["launch", "merch", "my own store", "store setup", "build my business", "website for my business"], go: "launch" },
@@ -149,7 +149,7 @@ store: {
   ],
   nodes: {
     gifts: {
-      say: "Gift shopping — start with these pages:",
+      say: "Gift shopping, start with these pages:",
       links: [
         { label: "Christmas Finds", href: "/christmas-finds/" },
         { label: "Black Friday", href: "/black-friday/" },
@@ -160,7 +160,7 @@ store: {
       ]
     },
     home: {
-      say: "For the home — pick a department:",
+      say: "For the home, pick a department:",
       links: [
         { label: "Home & Kitchen Finds", href: "/home-kitchen-finds/" },
         { label: "Furniture Finds", href: "/furniture-finds/" },
@@ -171,7 +171,7 @@ store: {
       buttons: [{ label: "Appliances", go: "appliances" }]
     },
     appliances: {
-      say: "Appliances — each page has prices checked at the retailer:",
+      say: "Appliances, each page has prices checked at the retailer:",
       links: [
         { label: "Refrigerators", href: "/refrigerators/" },
         { label: "Freezers", href: "/freezers/" },
@@ -181,7 +181,7 @@ store: {
       ]
     },
     tools: {
-      say: "Tools and the outdoors — pick a lane:",
+      say: "Tools and the outdoors, pick a lane:",
       links: [
         { label: "Tools", href: "/tools/" },
         { label: "Work Safety hub", href: "/safety-equipment-finds/" }
@@ -211,11 +211,11 @@ store: {
       ]
     },
     farm: {
-      say: "Feed, tack, fencing, dairy, poultry, beekeeping and the rest of the working-animal catalog — checked the same way as everything else here:",
+      say: "Feed, tack, fencing, dairy, poultry, beekeeping and the rest of the working-animal catalog, checked the same way as everything else here:",
       links: [{ label: "Farm & Animal Finds", href: "/farm-animal-finds/" }]
     },
     products: {
-      say: "Besides the finds, we make our own digital products, sold on our Ko-fi shop: Clean Up Your Own Books — our bookkeeping workbook, $37 · Bookkeeping Templates Pack $19 · the Workbook + Templates bundle $47 · Landlord Starter Pack $24. Plus made-for-you portraits and stories (next button). Every price there is ours, so what you see is what you pay.",
+      say: "Besides the finds, we make our own digital products, sold on our Ko-fi shop: Clean Up Your Own Books, our bookkeeping workbook, $37 · Bookkeeping Templates Pack $19 · the Workbook + Templates bundle $47 · Landlord Starter Pack $24. Plus made-for-you portraits and stories (next button). Every price there is ours, so what you see is what you pay.",
       links: [{ label: "Our Ko-fi shop", href: "https://ko-fi.com/ownersinchq/shop" }],
       buttons: [
         { label: "Portraits & Santa videos", go: "portraits" },
@@ -223,41 +223,41 @@ store: {
       ]
     },
     portraits: {
-      say: "Made from your own photo, delivered digitally: AI Doll Portraits — 3 portraits, $12 · AI Pet Portraits $15 · Couples Portraits $20 · Family Cartoon Portraits $25 · Memorial Pet Portraits $20 · a Personalized Bedtime Story for your kid, $18. And through Christmas: a personalized Santa video message, $19.99 standard or $29.99 deluxe — order by December 20 for Christmas delivery.",
+      say: "Made from your own photo, delivered digitally: AI Doll Portraits, 3 portraits, $12 · AI Pet Portraits $15 · Couples Portraits $20 · Family Cartoon Portraits $25 · Memorial Pet Portraits $20 · a Personalized Bedtime Story for your kid, $18. And through Christmas: a personalized Santa video message, $19.99 standard or $29.99 deluxe, order by December 20 for Christmas delivery.",
       links: [{ label: "Order on our Ko-fi shop", href: "https://ko-fi.com/ownersinchq/shop" }],
       buttons: [{ label: "Our own products", go: "products" }]
     },
     sleepclub: {
-      say: "Sleep Club is our members' podcast feed — $5 a month on Ko-fi. Members get the Premium Library (10 full sleep episodes, 10 hours 44 minutes, on a podcast feed for the first time), 8-hour All-Night rain and ocean cuts. It works in the podcast app you already use — join, and the welcome post gives you a private feed link to add. Nothing that's free now is ever taken away.",
+      say: "Sleep Club is our members' podcast feed, $5 a month on Ko-fi. Members get the Premium Library (10 full sleep episodes, 10 hours 44 minutes, on a podcast feed for the first time), 8-hour All-Night rain and ocean cuts. It works in the podcast app you already use, join, and the welcome post gives you a private feed link to add. Nothing that's free now is ever taken away.",
       links: [{ label: "Sleep Club on Ko-fi", href: "https://ko-fi.com/ownersinchq/tiers" }],
       buttons: [{ label: "Our own products", go: "products" }]
     },
     merch: {
-      say: "Owners Inc. hats and shirts are in the works — a print-on-demand store is being built now (no inventory, printed when you order). It isn't open yet, so there's nothing to buy today. Want first word when it opens? Join the free deals-by-email list:",
-      links: [{ label: "Deals by email — free", href: "/#deals-email" }]
+      say: "Owners Inc. hats and shirts are in the works, a print-on-demand store is being built now (no inventory, printed when you order). It isn't open yet, so there's nothing to buy today. Want first word when it opens? Join the free deals-by-email list:",
+      links: [{ label: "Deals by email, free", href: "/#deals-email" }]
     },
     launch: {
       say: "Own a business? We sell the whole setup we built for ourselves: Merch Only $349 (your logo on merch, print-on-demand) · Store Launch $849 · Full Business Launch $1,299, with optional managed service from $99/month. You own your store and keep 100% of your product margin. Call or text (651) 314-9387 or email hello@ownersinchq.com and we'll walk you through it.",
       buttons: [{ label: "Bookkeeping instead", go: "bk" }]
     },
     resources: {
-      say: "Our free Resources page lists help around Hastings and the Twin Cities — housing and shelter help, recovery resources, and crisis lines — for people in sober houses, shelters, or a hard spot. If it's an emergency, call 911. In a crisis, call or text 988 any time.",
-      links: [{ label: "Resources — free help page", href: "/resources/" }]
+      say: "Our free Resources page lists help around Hastings and the Twin Cities, housing and shelter help, recovery resources, and crisis lines, for people in sober houses, shelters, or a hard spot. If it's an emergency, call 911. In a crisis, call or text 988 any time.",
+      links: [{ label: "Resources, free help page", href: "/resources/" }]
     },
     referrals: {
-      say: "Run a contracting business? We pay referral fees — 5–10% of the paid job, by trade — when a customer you send us hires a contractor through us. The full terms and disclosure are on the Referrals page:",
+      say: "Run a contracting business? We pay referral fees, 5–10% of the paid job, by trade, when a customer you send us hires a contractor through us. The full terms and disclosure are on the Referrals page:",
       links: [{ label: "Referrals", href: "/referrals/" }]
     },
     privacy: {
-      say: "Our privacy policy is on its own page — what we collect, what we never collect, and how to reach us about it:",
+      say: "Our privacy policy is on its own page, what we collect, what we never collect, and how to reach us about it:",
       links: [{ label: "Privacy policy", href: "/privacy/" }]
     },
     dealsemail: {
-      say: "The best finds by email — free, no spam, unsubscribe any time. The sign-up is on the homepage:",
+      say: "The best finds by email, free, no spam, unsubscribe any time. The sign-up is on the homepage:",
       links: [{ label: "Get the best finds by email", href: "/#deals-email" }]
     },
     tech: {
-      say: "Tech — pick a page:",
+      say: "Tech, pick a page:",
       links: [
         { label: "TVs", href: "/tvs/" },
         { label: "Electronics", href: "/electronics/" },
@@ -275,7 +275,7 @@ store: {
       ]
     },
     more: {
-      say: "More stores — pick a lane:",
+      say: "More stores, pick a lane:",
       links: [{ label: "Tax Prep", href: "/tax-prep/" }],
       buttons: [
         { label: "Beauty & health", go: "beauty" },
@@ -312,26 +312,26 @@ store: {
       ]
     },
     bk: {
-      say: "We do bookkeeping for Hastings-area businesses — paid cleanups priced by how far behind the books are, then tidy monthly books. It starts with a free 30-minute books review. The details are on the bookkeeping page:",
+      say: "We do bookkeeping for Hastings-area businesses, paid cleanups priced by how far behind the books are, then tidy monthly books. It starts with a free 30-minute books review. The details are on the bookkeeping page:",
       links: [{ label: "Bookkeeping Services", href: "/bookkeeping-services/" }]
     },
     price: {
-      say: "Prices change fast, so we don't quote them in chat — the card on each page shows the price we last checked at the retailer, with the check date. Tap through to the store page to see today's price at the retailer.",
+      say: "Prices change fast, so we don't quote them in chat, the card on each page shows the price we last checked at the retailer, with the check date. Tap through to the store page to see today's price at the retailer.",
       buttons: [{ label: "See everything", go: "everything" }]
     },
     shipping: {
-      say: "We don't ship anything ourselves — the retailer ships it. Free-shipping notes and their conditions are printed on each card. Some retailers also offer local pickup on their own product pages — the card links straight there."
+      say: "We don't ship anything ourselves, the retailer ships it. Free-shipping notes and their conditions are printed on each card. Some retailers also offer local pickup on their own product pages, the card links straight there."
     },
     returns: {
-      say: "For finds bought at a retailer, returns and refunds go through that retailer — check the policy on the retailer's product page. For our own digital products on Ko-fi: if a file arrives broken or it's the wrong item, we fix it or refund you.",
+      say: "For finds bought at a retailer, returns and refunds go through that retailer, check the policy on the retailer's product page. For our own digital products on Ko-fi: if a file arrives broken or it's the wrong item, we fix it or refund you.",
       buttons: [{ label: "Our own products", go: "products" }]
     },
     travel: {
-      say: "Travel — trip gear, bags and on-the-road finds:",
+      say: "Travel, trip gear, bags and on-the-road finds:",
       links: [{ label: "Travel Finds", href: "/travel-finds/" }]
     },
     buy: {
-      say: "We don't push anyone to buy through our links — the page shows what we verified (the price we checked, the retailer, and the date) so you can judge for yourself. Here's where to look:",
+      say: "We don't push anyone to buy through our links, the page shows what we verified (the price we checked, the retailer, and the date) so you can judge for yourself. Here's where to look:",
       buttons: [{ label: "See everything", go: "everything" }]
     },
     everything: {
@@ -343,11 +343,11 @@ store: {
       links: [{ label: "Call or text (651) 314-9387", href: "tel:+16513149387" }]
     },
     pay: {
-      say: "We don't take payment on this site or in chat. Finds check out at the retailer the card links to, and our own digital products check out on Ko-fi — each checkout shows its own payment options before you pay.",
+      say: "We don't take payment on this site or in chat. Finds check out at the retailer the card links to, and our own digital products check out on Ko-fi, each checkout shows its own payment options before you pay.",
       buttons: [{ label: "Our own products", go: "products" }]
     },
     thanks: {
-      say: "You're welcome — glad to help. Anything else you're looking for?",
+      say: "You're welcome, glad to help. Anything else you're looking for?",
       buttons: [{ label: "See everything", go: "everything" }]
     }
   },
@@ -405,9 +405,9 @@ store: {
 },
 shared: {
   hello: ["hi", "hello", "hey"],
-  sensitive: "Stop there — please don't share that here. We never ask for bank details, account numbers, passwords, or Social Security numbers in chat, and nothing you type here needs them. If you were trying to reach us about your books or an order, call or text (651) 314-9387 instead.",
-  fallback1: "I can't find that item in what I can look up here — I only answer from a short list, and I don't want to guess wrong. The whole store is searchable on one page — try the store search:\nOr pick a topic:",
-  fallback2: "Still not one I can answer — I don't want to guess and give you something wrong. The fastest route to a person is call or text (651) 314-9387, or email hello@ownersinchq.com. Or pick a topic:",
+  sensitive: "Stop there, please don't share that here. We never ask for bank details, account numbers, passwords, or Social Security numbers in chat, and nothing you type here needs them. If you were trying to reach us about your books or an order, call or text (651) 314-9387 instead.",
+  fallback1: "I can't find that item in what I can look up here, I only answer from a short list, and I don't want to guess wrong. The whole store is searchable on one page, try the store search:\nOr pick a topic:",
+  fallback2: "Still not one I can answer, I don't want to guess and give you something wrong. The fastest route to a person is call or text (651) 314-9387, or email hello@ownersinchq.com. Or pick a topic:",
   inputPlaceholder: "Or type a word…",
   sendLabel: "Send"
 }
