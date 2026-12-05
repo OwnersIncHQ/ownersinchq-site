@@ -75,11 +75,11 @@ a{color:var(--green-d)}
 .storeband{display:block;position:relative;border-radius:22px;overflow:hidden;margin:10px 0;text-decoration:none;box-shadow:0 12px 30px rgba(20,40,25,.2)}
 .storeband img{width:100%;height:190px;object-fit:cover}
 .storeband.sb-hero img{height:240px}.storeband.sb-tall img{height:215px}.storeband.sb-short img{height:160px}.storeband.sb-finale img{height:225px}
-.storeband .sb-in{position:absolute;left:0;right:0;bottom:0;padding:18px 22px;background:linear-gradient(to top,rgba(255,255,255,.95),rgba(255,255,255,0))}
+.storeband .sb-in{position:absolute;left:0;right:0;bottom:0;padding:18px 22px;background:linear-gradient(to top,rgba(255,255,255,.97) 65%,rgba(255,255,255,.86))}
 .storeband h3{font-size:1.6rem;font-weight:900;color:var(--ink)}
 .storeband p{color:#33453a;font-size:1rem}
 footer{background:#ffffff;margin-top:28px;border-top:6px solid var(--green)}
-.foot-in{max-width:1180px;margin:0 auto;padding:28px 18px 34px}
+.foot-in{max-width:1180px;margin:0 auto;padding:28px 18px 120px}
 .foot-in .slogan{margin:0 0 12px}
 .fine{font-size:.85rem;color:#5a665d;max-width:820px;margin-top:10px}
 .foot-links{display:flex;gap:16px;flex-wrap:wrap;margin:14px 0}
@@ -106,7 +106,7 @@ footer{background:#ffffff;margin-top:28px;border-top:6px solid var(--green)}
 .chips{display:flex;gap:10px;overflow-x:auto;padding:8px 2px 12px;-webkit-overflow-scrolling:touch}
 .chip{flex:0 0 auto;display:flex;align-items:center;gap:9px;background:#fff;border-radius:999px;padding:5px 16px 5px 5px;text-decoration:none;color:var(--ink);font-weight:700;font-size:.92rem;box-shadow:0 4px 12px rgba(20,40,25,.12)}
 .chip img{width:40px;height:40px;border-radius:50%;object-fit:cover}
-.badge{display:inline-block;background:var(--green);color:#fff;font-weight:800;font-size:.95rem;padding:3px 11px;border-radius:999px;margin-bottom:8px;letter-spacing:.2px}
+.badge{display:inline-block;background:var(--green);color:#fff;font-weight:800;font-size:.95rem;padding:3px 11px;border-radius:999px;margin-bottom:8px;margin-right:8px;letter-spacing:.2px}
 .searchrow{margin:2px 0 6px}
 .searchrow label{font-weight:700;display:block;margin-bottom:8px}
 .searchbox{width:100%;max-width:520px;padding:13px 18px;border:2px solid #cfe0d2;border-radius:999px;font-size:1rem;font-family:inherit;background:#fff;color:var(--ink)}
@@ -123,7 +123,7 @@ footer{background:#ffffff;margin-top:28px;border-top:6px solid var(--green)}
 .tilegrid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:8px 0 6px}
 .tile{position:relative;border-radius:16px;overflow:hidden;text-decoration:none;box-shadow:0 8px 20px rgba(20,40,25,.16);display:block;background:#dce8dc}
 .tile img{width:100%;height:118px;object-fit:cover}
-.tile span{position:absolute;left:0;right:0;bottom:0;padding:20px 12px 9px;background:linear-gradient(to top,rgba(255,255,255,.96),rgba(255,255,255,0));font-weight:900;font-size:1.02rem;color:var(--ink);line-height:1.15}
+.tile span{position:absolute;left:0;right:0;bottom:0;padding:20px 12px 9px;background:linear-gradient(to top,rgba(255,255,255,.97) 70%,rgba(255,255,255,.84));font-weight:900;font-size:1.02rem;color:var(--ink);line-height:1.15}
 .tile:hover{outline:3px solid var(--yellow)}
 .tilegrid:not(.open) .tile.extra{display:none}
 .morebtn{align-self:flex-start;margin:4px 0 10px;background:#fff;color:var(--green-d);font-weight:800;font-size:.98rem;padding:12px 22px;border-radius:999px;border:2px solid var(--green);cursor:pointer;min-height:44px}
@@ -158,6 +158,21 @@ footer{background:#ffffff;margin-top:28px;border-top:6px solid var(--green)}
 .howcheck p{color:#33453a;max-width:860px}
 @media (max-width:900px){.tilegrid{grid-template-columns:repeat(3,1fr)}.pickgrid{grid-template-columns:1fr 1fr}}
 @media (max-width:640px){.tilegrid{grid-template-columns:repeat(2,1fr);gap:9px}.tile img{height:96px}.tile span{font-size:.93rem;padding:16px 9px 7px}.hubsearch{padding:14px}.pickgrid{grid-template-columns:1fr}.pick img{height:170px}.topnav{display:flex !important;gap:10px}.topnav a:nth-child(n+5){display:none}}
+.dealgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:10px 0 4px}
+.dealgrid .band{margin:0}
+.dealgrid .photo-wrap{height:170px}
+.dealgrid .band-body{padding:11px 16px 13px}
+.dealgrid .band h3{font-size:1.14rem}
+.dealgrid .note,.dealgrid .verdict,.dealgrid .prov.ship{display:none}
+.dealgrid .prov{margin-top:6px;font-size:.88rem}
+.dealgrid .price-pop{left:12px;bottom:10px;padding:6px 12px 7px;border-width:2px;gap:8px}
+.dealgrid .price-pop .price{font-size:1.5rem}
+.dealgrid .buy{margin-top:10px;padding:10px 20px;font-size:.97rem}
+@media (max-width:640px){.dealgrid{gap:9px}.dealgrid .photo-wrap{height:118px}.dealgrid .band h3{font-size:.99rem}.dealgrid .band-body{padding:9px 11px 11px}.dealgrid .buy{padding:9px 12px;font-size:.9rem}.dealgrid .price-pop .price{font-size:1.25rem}}
+/* hero fix: the drill kit photo sits right so it no longer covers the painted OWNERS INC lettering */
+.hero-bg{object-position:22% center}
+.hero-photo{width:min(430px,42%);margin:0 2% 0 auto}
+@media (max-width:640px){.hero-photo{width:54%;margin:0 2% 0 auto}}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-V7BY95H3C7"></script>
 <script>
@@ -208,6 +223,7 @@ footer{background:#ffffff;margin-top:28px;border-top:6px solid var(--green)}
 <section id="deals-sec">
 <h2 class="sec-title" id="deals">Today's top deals</h2>
 <p class="sec-sub">Checked by Owners Inc., a short, hard-capped front page of the biggest verified savings on the site. Every price was checked at the retailer on the date stamped on its card. Amazon finds never show a typed price here, you check the live price at Amazon, per Amazon's rules.</p>
+<div class="dealgrid">
 <section class="band h-sm">
   <div class="photo-wrap"><img class="photo" src="/assets/smart-home-finds/nest-thermostat.jpg" alt="Google Nest Thermostat - Snow" loading="lazy"><div class="photo-shade"></div><div class="price-pop"><span class="price">$89.99</span></div></div>
   <div class="band-body">
@@ -286,52 +302,12 @@ footer{background:#ffffff;margin-top:28px;border-top:6px solid var(--green)}
     <a class="buy" href="http://www.homedepot.com/p/DEWALT-20-Volt-Max-Lithium-Ion-1-2-in-Cordless-Drill-Driver-Kit-DCD771C2/204279858" target="_blank" rel="sponsored noopener">Get Deal at Home Depot</a>
   </div>
 </section>
-</section>
-<section id="dotd-sec">
-<h2 class="sec-title" id="deal-of-the-day">Deal of the Day</h2>
-<p class="sec-sub">One find, picked fresh, the strongest verified saving on the site today, Dec 2, 2026.</p>
-<section class="band h-sm">
-  <div class="photo-wrap"><img class="photo" src="/assets/smart-home-finds/nest-thermostat.jpg" alt="Google Nest Thermostat - Snow" loading="lazy"><div class="photo-shade"></div><div class="price-pop"><span class="price">$89.99</span><span class="was">$129.99</span><span class="save">Save 31%</span></div></div>
-  <div class="band-body">
-    <span class="badge">DEAL OF THE DAY, Dec 2, 2026</span>
-    <h3>Google Nest Thermostat - Snow - $89.99 (was $129.99, Save 31%) at Home Depot</h3>
-    <p class="note">The programmable Wi-Fi thermostat that turns itself down when you are away and takes settings from the Google Home app or your voice. Home Depot's listing says it is designed to install in 30 minutes or less.</p>
-    <div class="verdict">
-<p><strong>Why we picked it:</strong> $89.99 at Home Depot against the $129.99 list price on the same listing, save $40, checked Dec 2, 2026. The name-brand smart thermostat under ninety dollars.</p>
 </div>
-    <p class="prov">at Home Depot, checked Dec 2, 2026 · today · from <a href="/smart-home-finds/">Smart Home Finds</a></p>
-    <a class="buy" href="https://www.homedepot.com/p/Google-Nest-Thermostat-Smart-Programmable-Wi-Fi-Thermostat-Snow-GA01334-US/314573006" target="_blank" rel="sponsored noopener">Get Deal at Home Depot</a>
-  </div>
 </section>
-</section>
-<section id="under50-sec">
-<h2 class="sec-title" id="under-50">Best Deals Under $50</h2>
-<p class="sec-sub">Real finds under fifty dollars, every price checked at the retailer today, Dec 2, 2026.</p>
-<section class="band h-md">
-  <div class="photo-wrap"><img class="photo" src="/assets/kids-toys/lego-classic.jpg" alt="LEGO Classic Creative Brick Box - 484 Pieces" loading="lazy"><div class="photo-shade"></div><div class="price-pop"><span class="price">$21.49</span></div></div>
-  <div class="band-body">
-    <h3>LEGO Classic Creative Brick Box - 484 Pieces - $21.49 at Target</h3>
-    <p class="note">No instructions needed, no franchise required, the safest toy buy on this page.</p>
-    <div class="verdict">
-<p><strong>Why we picked it:</strong> 484 open-ended pieces, no instructions and no franchise required, the best value per hour of play.</p>
-</div>
-    <p class="prov">at Target, checked Dec 2, 2026 · today · from <a href="/kids-toys/">Kids Toys Finds</a></p>
-    <a class="buy" href="https://www.target.com/p/lego-classic-medium-creative-brick-box-building-toys-for-creative-play-kids-creative-kit-10696/-/A-16747750" target="_blank" rel="sponsored noopener">Get Deal at Target</a>
-  </div>
-</section>
-<section class="band h-sm">
-  <div class="photo-wrap"><img class="photo" src="/assets/gaming/find-xbox-controller.jpg" alt="Xbox Wireless Controller - Robot White" loading="lazy"><div class="photo-shade"></div><div class="price-pop"><span class="price">$49.06</span></div></div>
-  <div class="band-body">
-    <h3>Xbox Wireless Controller - Robot White - $49.06 at Microsoft</h3>
-    <p class="note">Hybrid D-pad, a dedicated Share button, and textured grips. Works with Xbox Series X|S, Windows PC, and mobile over Bluetooth.</p>
-    <div class="verdict">
-<p><strong>Why we picked it:</strong> The standard Xbox pad, hybrid D-pad, a dedicated Share button, textured grips, Bluetooth for PC and mobile, at $49.06 in Microsoft's own store, checked Dec 2, 2026.</p>
-</div>
-    <p class="prov">at Microsoft, checked Dec 2, 2026 · today · from <a href="/gaming/">Gaming Finds</a></p>
-    <a class="buy" href="https://www.microsoft.com/en-us/d/Xbox-Wireless-Controller--Robot-White--Robot-White/8XN59CRBSQGZ/KPRJ" target="_blank" rel="sponsored noopener">Get Deal at Microsoft</a>
-  </div>
-</section>
-</section>
+<a class="storeband sb-short" href="https://owners-inc-shop.fourthwall.com" target="_blank" rel="noopener">
+  <img src="/assets/brand/logo-painting.jpg" alt="Owners Inc. Merch - baseball hats and the striped knit beanie" loading="lazy">
+  <span class="sb-in"><h3>Owners Inc. Merch - Baseball Hats &amp; Beanie</h3><p>Our own gear: the Owners Inc. snapback baseball hats and the striped knit beanie, in our Fourthwall merch shop.</p></span>
+</a>
 
 <nav class="jumprow" aria-label="Jump to a category" style="max-width:1180px;margin-left:0;padding:0">
 <a class="jump" href="#gifts">Gifts & Holidays</a>
@@ -348,8 +324,6 @@ footer{background:#ffffff;margin-top:28px;border-top:6px solid var(--green)}
 <a class="jump" href="#business">Business & Office</a>
 <a class="jump" href="#guides">Gift Guides</a>
 <a class="jump alt" href="#deals">Today's Top Deals</a>
-<a class="jump alt" href="#deal-of-the-day">Deal of the Day</a>
-<a class="jump alt" href="#under-50">Under $50</a>
 </nav>
 <nav class="jumprow services" aria-label="Our services" style="max-width:1180px;margin-left:0;padding:0">
 <span class="jumplabel">Our services</span>
@@ -975,7 +949,7 @@ footer{background:#ffffff;margin-top:28px;border-top:6px solid var(--green)}
 <div class="howcheck"><h3>How we check</h3>
 <p>A person on our team opens the retailer's own page for every find and writes down the price and the date, that's the date stamped on every card on this page. When a price moves, the card gets re-checked and re-stamped; when a deal dies, it comes down the same day. Was-prices only ever come from the retailer's own listing, never from us.</p>
 <p style="margin-top:8px"><strong>Hub updated Nov 28, 2026.</strong></p></div>
-<div class="trustline"><span><b>Family-owned</b> in Hastings, Minnesota</span><span><b>Real people, real phone:</b> (651) 314-9387</span><span><b>Every price checked by hand</b> at the retailer</span><span><b>Was-prices shown only</b> where the store itself lists them</span></div>
+<div class="trustline"><span><b>Family-owned</b>&nbsp;in Hastings, Minnesota</span><span><b>Real people, real phone:</b>&nbsp;(651) 314-9387</span><span><b>Every price checked by hand</b>&nbsp;at the retailer</span><span><b>Was-prices shown only</b>&nbsp;where the store itself lists them</span></div>
 <section class="capture" id="deals-email">
 <div class="capture-in">
 <h2>Get the best finds by email - free</h2>
