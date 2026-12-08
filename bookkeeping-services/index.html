@@ -243,6 +243,23 @@ footer{background:#ffffff;margin-top:28px;border-top:6px solid var(--green)}
 .ship-callout{display:none}
 .h-offer .photo-wrap{height:520px}
 @media (max-width:640px){.h-offer .photo-wrap{height:480px}}
+.estimator{background:#fff;border-radius:18px;box-shadow:0 10px 26px rgba(20,40,25,.12);padding:22px;margin:6px 0 10px}
+.est-q{border:0;margin:0 0 18px;padding:0}
+.est-q legend{font-weight:900;font-size:1.05rem;margin-bottom:10px;padding:0;color:var(--ink)}
+.est-q label{display:flex;align-items:center;gap:10px;background:var(--paper);border:2px solid #dfe8df;border-radius:12px;padding:12px 14px;margin:0 0 8px;font-weight:600;cursor:pointer;font-size:1rem}
+.est-q label:hover{border-color:var(--green)}
+.est-q input{width:20px;height:20px;accent-color:var(--green);flex:0 0 auto;margin:0}
+.est-missing{color:#7a2d1d;font-weight:700;margin:0 0 12px}
+.est-btn{border:0;cursor:pointer;font-family:inherit}
+.est-result{margin-top:20px;border-top:3px solid var(--yellow);padding-top:18px}
+.est-tier{font-weight:900;font-size:1.15rem;color:var(--ink)}
+.est-range{font-size:2rem;font-weight:900;color:var(--green-d);line-height:1.15;margin:4px 0 8px}
+.est-result p{margin:0 0 10px;color:#243528}
+.est-honest{font-size:.95rem;color:#435347}
+.est-kit{margin-top:18px;background:#eef6ee;border:1px solid #cfe3cf;border-radius:16px;padding:16px 18px}
+.est-kit h3{margin:0 0 6px;color:var(--green-d);font-size:1.1rem}
+.est-kit p{margin:0 0 8px;color:#33463a}
+@media (max-width:640px){.estimator{padding:16px}.est-range{font-size:1.7rem}}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-V7BY95H3C7"></script>
@@ -271,7 +288,7 @@ footer{background:#ffffff;margin-top:28px;border-top:6px solid var(--green)}
 <div class="hero-in">
 <p class="kicker">Hastings-area bookkeeping</p>
 <h1>Bookkeeping for Hastings-area businesses, done by phone and online.</h1>
-<p class="tag">No office visits and no walk-ins, just tidy monthly books, handled remotely. Owners Inc. organizes your records, invoices, and receipts so you can hand clean books to your tax preparer.</p>
+<p class="tag">Tidy monthly books, handled remotely from start to finish. Owners Inc. organizes your records, invoices, and receipts so you can hand clean books to your tax preparer.</p>
 <span class="slogan">Owners Inc. Everybody's doing it.</span>
 </div>
 </header>
@@ -279,6 +296,7 @@ footer{background:#ffffff;margin-top:28px;border-top:6px solid var(--green)}
 <a class="jump" href="tel:+16513149387">Call or text (651) 314-9387</a>
 <a class="jump" href="#offer">The offer</a>
 <a class="jump" href="#pricing">Cleanup pricing</a>
+<a class="jump alt" href="#estimator">Estimate my cleanup</a>
 <a class="jump" href="#covers">What it covers</a>
 <a class="jump" href="#how">How it works</a>
 <a class="jump alt" href="mailto:hello@ownersinchq.com">Email us</a>
@@ -310,6 +328,69 @@ footer{background:#ffffff;margin-top:28px;border-top:6px solid var(--green)}
 <div class="pcard"><img class="bg" src="/assets/bookkeeping-services/strip-desk2.jpg" alt="" loading="lazy"><div class="shade"></div><div class="in"><h3>More than 12 months behind - from $5,000</h3><p>Multiple years or a serious backlog. The free review sizes the job honestly, and the quote is in writing before you decide.</p></div></div>
 <div class="pcard"><img class="bg" src="/assets/bookkeeping-services/strip-letters.jpg" alt="" loading="lazy"><div class="shade"></div><div class="in"><h3>After the cleanup - from $300/month</h3><p>Ongoing monthly bookkeeping keeps the books tidy from there. Your books are reviewed and reconciled every week, so you’re never more than a week behind, month-end is a formality, not a project. Your first month of ongoing bookkeeping is free, it applies only after a completed paid cleanup and a committed ongoing term.</p></div></div>
 </div>
+<h2 class="sec-title" id="estimator">Not sure which cleanup fits you?</h2>
+<p class="sec-sub">Six quick questions, about a minute. You get an instant estimate range based on the same pricing shown above. No email needed to see your number.</p>
+<form class="estimator" id="est-form">
+<fieldset class="est-q">
+<legend>1. How far behind are your books right now?</legend>
+<label><input type="radio" name="months" value="light"> Up to 6 months behind</label>
+<label><input type="radio" name="months" value="mid"> 7 to 12 months behind</label>
+<label><input type="radio" name="months" value="heavy"> More than 12 months behind</label>
+<label><input type="radio" name="months" value="unsure"> I honestly do not know</label>
+</fieldset>
+<fieldset class="est-q">
+<legend>2. How many bank and credit card accounts need reconciling?</legend>
+<label><input type="radio" name="accounts" value="0"> Just 1 account</label>
+<label><input type="radio" name="accounts" value="1"> 2 or 3 accounts</label>
+<label><input type="radio" name="accounts" value="2"> 4 or 5 accounts</label>
+<label><input type="radio" name="accounts" value="3"> 6 or more accounts</label>
+</fieldset>
+<fieldset class="est-q">
+<legend>3. Roughly how many transactions run through the business in a month?</legend>
+<label><input type="radio" name="volume" value="0"> Under 50</label>
+<label><input type="radio" name="volume" value="1"> 50 to 200</label>
+<label><input type="radio" name="volume" value="2"> 200 to 500</label>
+<label><input type="radio" name="volume" value="3"> More than 500</label>
+</fieldset>
+<fieldset class="est-q">
+<legend>4. Is payroll part of the mess?</legend>
+<label><input type="radio" name="payroll" value="0"> No employees</label>
+<label><input type="radio" name="payroll" value="1"> Yes, 1 to 5 people on payroll</label>
+<label><input type="radio" name="payroll" value="2"> Yes, 6 or more people on payroll</label>
+</fieldset>
+<fieldset class="est-q">
+<legend>5. Are sales tax filings tangled up in this too?</legend>
+<label><input type="radio" name="salestax" value="0"> No</label>
+<label><input type="radio" name="salestax" value="1"> Yes</label>
+</fieldset>
+<fieldset class="est-q">
+<legend>6. Where do your records live right now?</legend>
+<label><input type="radio" name="start" value="0"> In QuickBooks, mostly in order, just behind</label>
+<label><input type="radio" name="start" value="1"> In QuickBooks, but messy</label>
+<label><input type="radio" name="start" value="1"> In spreadsheets</label>
+<label><input type="radio" name="start" value="2"> Shoebox, receipts, and bank statements</label>
+</fieldset>
+<p class="est-missing" id="est-missing" role="alert" hidden>Please answer all six questions so we can size up your cleanup.</p>
+<button type="button" class="buy est-btn" id="est-btn">See my estimate</button>
+<div class="est-result" id="est-result" aria-live="polite" hidden>
+<p class="est-tier" id="est-tier"></p>
+<p class="est-range" id="est-range"></p>
+<p id="est-why"></p>
+<p id="est-addons" hidden></p>
+<p>After the cleanup, ongoing bookkeeping is from $300/month, so the books stay current instead of falling behind again.</p>
+<p class="est-honest">This is an estimate, not a quote. The free 30-minute books review confirms your exact price in writing, before any work starts and before you pay anything.</p>
+<h3>Next step: book your free 30-minute review</h3>
+<div class="cbtns">
+<a class="cbtn" href="tel:+16513149387">Call or text (651) 314-9387</a>
+<a class="cbtn alt" href="mailto:hello@ownersinchq.com">hello@ownersinchq.com</a>
+</div>
+<div class="est-kit">
+<h3>Want the free bookkeeping cleanup checklist while you decide?</h3>
+<p>Join the email list and we will send it over. It is the same list as the bottom of this page.</p>
+<div id="est-kit-slot"></div>
+</div>
+</div>
+</form>
 <h2 class="sec-title" id="addons">Add-ons - flat prices, no surprises</h2>
 <p class="sec-sub">Extras on top of the monthly books, at published flat prices, no custom negotiation. Every add-on is confirmed in writing with your quote before it starts.</p>
 <div class="pcards">
@@ -404,7 +485,7 @@ footer{background:#ffffff;margin-top:28px;border-top:6px solid var(--green)}
 <footer><div class="foot-in">
 <span class="slogan">Owners Inc. Everybody's doing it.</span> <p class="fine mission">Owners Inc. is a family-owned home for the curious, where we wind down together, lift up local owners, and build something that lasts.</p>
 <p class="fine">Service note: This page describes Owners Inc.'s own bookkeeping service. There are no affiliate links or commissions on this page. Bookkeeping only, not tax filing, tax advice, or CPA services. Cleanup is a paid one-time job priced by how far behind the books are (up to 6 months behind: $1,200–$1,500; 7–12 months behind: $3,500–$5,000; more than 12 months behind: from $5,000), quoted in writing after a free 30-minute books review. Ongoing bookkeeping from $300/month after a completed paid cleanup; the first month of ongoing bookkeeping is free only after a completed paid cleanup and a committed ongoing term.</p>
-<p class="fine">Owners Inc. bookkeeping is provided by phone and online only. There is no walk-in office. Questions? Call or text (651) 314-9387 or email hello@ownersinchq.com. Mailing address: Owners Inc., 2136 Ford Parkway, Suite B #5470, Saint Paul, MN 55116. Serving Hastings, Prescott, Cottage Grove, Rosemount, Farmington, Inver Grove Heights, South St. Paul, Woodbury, Red Wing, Cannon Falls, Hampton, Vermillion, Miesville, New Trier and Welch.</p>
+<p class="fine">Owners Inc. bookkeeping is provided by phone and online only. Questions? Call or text (651) 314-9387 or email hello@ownersinchq.com. Mailing address: Owners Inc., 2136 Ford Parkway, Suite B #5470, Saint Paul, MN 55116. Serving Hastings, Prescott, Cottage Grove, Rosemount, Farmington, Inver Grove Heights, South St. Paul, Woodbury, Red Wing, Cannon Falls, Hampton, Vermillion, Miesville, New Trier and Welch.</p>
 <p class="fine">Enjoying the finds? <a href="https://ko-fi.com/ownersinchq" target="_blank" rel="noopener">Tip us on Ko-fi, keep the lights on</a> · <a href="/privacy/">Privacy</a> · <a href="/share/">Share Owners Inc.</a></p>
 </div></footer>
 
@@ -413,6 +494,70 @@ footer{background:#ffffff;margin-top:28px;border-top:6px solid var(--green)}
 window.addEventListener('scroll',function(){var y=window.scrollY||0;
 if(y>140&&y>last+4){bar.classList.add('hide');}else if(y<last-4||y<140){bar.classList.remove('hide');}
 last=y;},{passive:true});})();
+</script>
+
+<script>
+(function(){
+  function computeEstimate(monthsKey, accounts, volume, payroll, tax, start){
+    var baseMap = {light:0, mid:1, heavy:2, unsure:1};
+    var base = baseMap[monthsKey];
+    var complexity = accounts + volume + payroll + tax + start;
+    var tier = base, bumped = false;
+    if (complexity >= 6 && tier < 2) { tier = tier + 1; bumped = true; }
+    var names = ["Light cleanup", "Full cleanup", "Deep cleanup"];
+    var ranges = ["$1,200\u2013$1,500", "$3,500\u2013$5,000", "from $5,000"];
+    return {tier:tier, name:names[tier], range:ranges[tier], bumped:bumped, complexity:complexity};
+  }
+  window.__estCompute = computeEstimate;
+  var btn = document.getElementById('est-btn');
+  if (!btn) return;
+  var kitLoaded = false;
+  function val(name){
+    var el = document.querySelector('input[name="' + name + '"]:checked');
+    return el ? el.value : null;
+  }
+  btn.addEventListener('click', function(){
+    var monthsRaw = val('months');
+    var accounts = val('accounts'), volume = val('volume'), payroll = val('payroll'), tax = val('salestax'), start = val('start');
+    var missing = document.getElementById('est-missing');
+    if (monthsRaw === null || accounts === null || volume === null || payroll === null || tax === null || start === null) {
+      missing.hidden = false;
+      missing.scrollIntoView({behavior:'smooth', block:'center'});
+      return;
+    }
+    missing.hidden = true;
+    var est = computeEstimate(monthsRaw, parseInt(accounts,10), parseInt(volume,10), parseInt(payroll,10), parseInt(tax,10), parseInt(start,10));
+    var phrases = {
+      light: "up to 6 months behind",
+      mid: "7 to 12 months behind",
+      heavy: "more than 12 months behind",
+      unsure: "an unknown backlog, so we sized it at the middle level until the free review pins it down"
+    };
+    var why = "You told us your books are " + phrases[monthsRaw] + ".";
+    if (est.bumped) {
+      why += " The accounts, transaction volume, and extras you listed add enough work to push the estimate up one level from the months alone.";
+    }
+    document.getElementById('est-tier').textContent = "Your estimate: " + est.name;
+    document.getElementById('est-range').textContent = est.range;
+    document.getElementById('est-why').textContent = why;
+    var addons = [];
+    if (parseInt(payroll,10) > 0) addons.push("Payroll management is available as an add-on from $120/month once the books are clean.");
+    if (parseInt(tax,10) > 0) addons.push("Sales-tax filing is available as an add-on at $90/month once the books are clean.");
+    var addonsEl = document.getElementById('est-addons');
+    if (addons.length) { addonsEl.textContent = addons.join(" "); addonsEl.hidden = false; } else { addonsEl.hidden = true; }
+    var result = document.getElementById('est-result');
+    result.hidden = false;
+    if (!kitLoaded) {
+      kitLoaded = true;
+      var s = document.createElement('script');
+      s.async = true;
+      s.setAttribute('data-uid', '76a96b03eb');
+      s.src = 'https://owners-inc.kit.com/76a96b03eb/index.js';
+      document.getElementById('est-kit-slot').appendChild(s);
+    }
+    result.scrollIntoView({behavior:'smooth', block:'start'});
+  });
+})();
 </script>
 
 <script>
