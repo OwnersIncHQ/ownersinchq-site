@@ -70,7 +70,7 @@
    "url": "https://ownersinchq.com/bookkeeping-services/",
    "telephone": "(651) 314-9387",
    "email": "hello@ownersinchq.com",
-   "priceRange": "Cleanups $1,200 to $1,500 up to 6 months behind, $3,500 to $5,000 for 7 to 12 months behind, from $5,000 for more than 12 months behind; ongoing from $300/month",
+   "priceRange": "Cleanups $1,200-$5,000+; ongoing from $300/month",
    "parentOrganization": {"@id": "https://ownersinchq.com/#organization"},
    "address": {"@type": "PostalAddress", "streetAddress": "2136 Ford Parkway, Suite B #5470", "addressLocality": "Saint Paul", "addressRegion": "MN", "postalCode": "55116", "addressCountry": "US"},
    "areaServed": [
@@ -96,10 +96,12 @@
     "itemListElement": [
      {"@type": "Offer", "name": "Free 30-minute books review", "price": "0", "priceCurrency": "USD", "itemOffered": {"@type": "Service", "name": "Free 30-minute books review"}},
      {"@type": "Offer", "name": "Bookkeeping cleanup - up to 6 months behind", "priceSpecification": {"@type": "PriceSpecification", "minPrice": "1200", "maxPrice": "1500", "priceCurrency": "USD"}, "itemOffered": {"@type": "Service", "name": "Bookkeeping cleanup (up to 6 months behind)"}},
-     {"@type": "Offer", "name": "Bookkeeping cleanup, 7 to 12 months behind", "priceSpecification": {"@type": "PriceSpecification", "minPrice": "3500", "maxPrice": "5000", "priceCurrency": "USD"}, "itemOffered": {"@type": "Service", "name": "Bookkeeping cleanup (7 to 12 months behind)"}},
+     {"@type": "Offer", "name": "Bookkeeping cleanup, 7 to 12 months behind ($3,500-$5,000)", "priceSpecification": {"@type": "PriceSpecification", "minPrice": "3500", "maxPrice": "5000", "priceCurrency": "USD"}, "itemOffered": {"@type": "Service", "name": "Bookkeeping cleanup (7 to 12 months behind)"}},
      {"@type": "Offer", "name": "Bookkeeping cleanup, more than 12 months behind", "priceSpecification": {"@type": "PriceSpecification", "minPrice": "5000", "priceCurrency": "USD"}, "itemOffered": {"@type": "Service", "name": "Bookkeeping cleanup (more than 12 months behind)"}},
      {"@type": "Offer", "name": "Ongoing bookkeeping - from $300/month", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "300", "priceCurrency": "USD", "unitText": "MON"}, "itemOffered": {"@type": "Service", "name": "Ongoing bookkeeping (from $300/month)"}},
      {"@type": "Offer", "name": "Payroll management - from $120/month", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "120", "priceCurrency": "USD", "unitText": "MON"}, "itemOffered": {"@type": "Service", "name": "Payroll management (from $120/month)"}},
+     {"@type": "Offer", "name": "Sales-tax records: $90/month", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "90", "priceCurrency": "USD", "unitText": "MON"}, "itemOffered": {"@type": "Service", "name": "Sales-tax records ($90/month)"}},
+     {"@type": "Offer", "name": "1099 readiness pack: from $150/year", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "150", "priceCurrency": "USD", "unitText": "ANN"}, "itemOffered": {"@type": "Service", "name": "1099 readiness pack (from $150/year)"}},
      {"@type": "Offer", "name": "Extra account - $35/month", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "35", "priceCurrency": "USD", "unitText": "MON"}, "itemOffered": {"@type": "Service", "name": "Extra account ($35/month)"}}
     ]
    }
@@ -304,7 +306,7 @@ footer{background:#ffffff;margin-top:28px;border-top:6px solid var(--green)}
   <div class="photo-wrap"><img class="photo" src="/assets/tax-prep/hero.jpg" alt="A tidy desk with a laptop and paperwork - bookkeeping done by phone and online" fetchpriority="high"><div class="band-shade"></div>
   <div class="band-body">
     <h2>Behind on your books? Start with a paid cleanup.</h2>
-    <p>Start with a free 30-minute books review, we look at how far behind your books are, and you get the cleanup price in writing before any work starts. Cleanup is a paid one-time job, priced by how far behind the books are: up to 6 months behind, $1,200 to $1,500; 7 to 12 months behind, $3,500 to $5,000; more than 12 months behind, from $5,000. After a completed paid cleanup, ongoing bookkeeping is from $300/month. Your first month of ongoing bookkeeping is free, it applies only after a completed paid cleanup and a committed ongoing term. Owners Inc. never prepares or files taxes. Your tax preparer prepares and files. Call or text (651) 314-9387.</p>
+    <p>Start with a free 30-minute books review, we look at how far behind your books are, and you get the cleanup price in writing before any work starts. Cleanup is a paid one-time job, priced by how far behind the books are: up to 6 months behind, $1,200 to $1,500; 7 to 12 months behind, $3,500 to $5,000; more than 12 months behind, from $5,000, quoted in writing after the free review. After a completed paid cleanup, ongoing bookkeeping is from $300/month. Your first month of ongoing bookkeeping is free, it applies only after a completed paid cleanup and a committed ongoing term. Owners Inc. never prepares or files taxes. Your tax preparer prepares and files. Call or text (651) 314-9387.</p>
     <div class="price-pills">
 <span class="pp">Free 30-min books review</span>
 <span class="pp">Cleanup from $1,200</span>
@@ -326,7 +328,7 @@ footer{background:#ffffff;margin-top:28px;border-top:6px solid var(--green)}
 <p class="sec-sub">Last updated Dec 20, 2026. Messy books are a one-time problem, so they get a one-time price, separate from the monthly service. Every cleanup starts with the free 30-minute books review, and the exact price is quoted in writing after the review, before any work starts and before you pay anything.</p>
 <div class="pcards">
 <div class="pcard"><img class="bg" src="/assets/bookkeeping-services/strip-desk1.jpg" alt="" loading="lazy"><div class="shade"></div><div class="in"><h3>Up to 6 months behind - $1,200–$1,500</h3><p>A few messy months, caught up and reconciled: records, invoices, and receipts sorted into tidy books your tax preparer can use.</p></div></div>
-<div class="pcard"><img class="bg" src="/assets/bookkeeping-services/strip-wedge.jpg" alt="" loading="lazy"><div class="shade"></div><div class="in"><h3>7 to 12 months behind: $3,500 to $5,000</h3><p>A deeper backlog, rebuilt month by month until the books are current and clean. The exact price is quoted in writing after the free review.</p></div></div>
+<div class="pcard"><img class="bg" src="/assets/bookkeeping-services/strip-wedge.jpg" alt="" loading="lazy"><div class="shade"></div><div class="in"><h3>7 to 12 months behind: $3,500 to $5,000</h3><p>A deeper backlog, rebuilt month by month until the books are current and clean, reconciled and ready for your tax preparer. Exact price in writing after the free review.</p></div></div>
 <div class="pcard"><img class="bg" src="/assets/bookkeeping-services/strip-desk2.jpg" alt="" loading="lazy"><div class="shade"></div><div class="in"><h3>More than 12 months behind: from $5,000</h3><p>Multiple years or a serious backlog. The free review sizes the job honestly, and the exact quote is in writing before you decide.</p></div></div>
 <div class="pcard"><img class="bg" src="/assets/bookkeeping-services/strip-letters.jpg" alt="" loading="lazy"><div class="shade"></div><div class="in"><h3>After the cleanup - from $300/month</h3><p>Ongoing monthly bookkeeping keeps the books tidy from there. Your books are reviewed and reconciled every week, so you’re never more than a week behind, month-end is a formality, not a project. Your first month of ongoing bookkeeping is free, it applies only after a completed paid cleanup and a committed ongoing term.</p></div></div>
 </div>
@@ -400,9 +402,9 @@ footer{background:#ffffff;margin-top:28px;border-top:6px solid var(--green)}
 <h2 class="sec-title" id="addons">Add-ons - flat prices, no surprises</h2>
 <p class="sec-sub">Extras on top of the monthly books, at published flat prices, no custom negotiation. Every add-on is confirmed in writing with your quote before it starts.</p>
 <div class="pcards">
-<div class="pcard"><img class="bg" src="/assets/bookkeeping-services/strip-desk1.jpg" alt="" loading="lazy"><div class="shade"></div><div class="in"><h3>Sales tax records</h3><p>Sales tax records organized from your reconciled books for your tax preparer. Owners Inc. never prepares or files taxes. Your preparer files.</p></div></div>
+<div class="pcard"><img class="bg" src="/assets/bookkeeping-services/strip-desk1.jpg" alt="" loading="lazy"><div class="shade"></div><div class="in"><h3>Sales-tax records: $90/month</h3><p>We keep sales records reconciled and ready for whoever files your sales tax. We do not file it. Owners Inc. never prepares or files taxes.</p></div></div>
 <div class="pcard"><img class="bg" src="/assets/bookkeeping-services/strip-wedge.jpg" alt="" loading="lazy"><div class="shade"></div><div class="in"><h3>Payroll management - from $120/month</h3><p>Payroll run and managed for your crew, priced by headcount, from $120/month for small crews, with the exact price confirmed in your written quote.</p></div></div>
-<div class="pcard"><img class="bg" src="/assets/bookkeeping-services/strip-desk2.jpg" alt="" loading="lazy"><div class="shade"></div><div class="in"><h3>1099 readiness pack</h3><p>W-9s, payees, and totals organized from your books for your tax preparer. Owners Inc. never prepares or files taxes. Your preparer prepares and files. Order by January 15 for the February 1, 2027 due date.</p></div></div>
+<div class="pcard"><img class="bg" src="/assets/bookkeeping-services/strip-desk2.jpg" alt="" loading="lazy"><div class="shade"></div><div class="in"><h3>1099 readiness pack: from $150/year</h3><p>We sort contractor payments and W-9s into a packet your preparer or filing service can file from. We do not prepare or file the forms. Order by January 15 for the February 1, 2027 due date.</p></div></div>
 <div class="pcard"><img class="bg" src="/assets/bookkeeping-services/strip-letters.jpg" alt="" loading="lazy"><div class="shade"></div><div class="in"><h3>Extra account - $35/month</h3><p>Each bank or card account beyond the ones covered in your monthly quote, kept reconciled right along with the rest, $35/month per account.</p></div></div>
 </div>
 <h2 class="sec-title" id="covers">What the bookkeeping covers</h2>
@@ -554,7 +556,7 @@ last=y;},{passive:true});})();
     document.getElementById('est-why').textContent = why;
     var addons = [];
     if (parseInt(payroll,10) > 0) addons.push("Payroll management is available as an add-on from $120/month once the books are clean.");
-    if (parseInt(tax,10) > 0) addons.push("Sales tax records can be organized for your tax preparer once the books are clean. Owners Inc. never prepares or files taxes.");
+    if (parseInt(tax,10) > 0) addons.push("Sales-tax records are available as an add-on at $90/month once the books are clean. We do not file it.");
     var addonsEl = document.getElementById('est-addons');
     if (addons.length) { addonsEl.textContent = addons.join(" "); addonsEl.hidden = false; } else { addonsEl.hidden = true; }
     var result = document.getElementById('est-result');
